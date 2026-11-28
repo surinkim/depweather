@@ -194,11 +194,6 @@
   "severity": "MEDIUM",
   "checked": "2026-11-28"
  },
- "CVE-2026-118662": {
-  "cvss": 6.9,
-  "severity": "MEDIUM",
-  "checked": "2026-10-30"
- },
  "CVE-2026-119170": {
   "cvss": 8.2,
   "severity": "HIGH",
