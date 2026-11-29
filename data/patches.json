@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T10:40:50Z",
+ "generated_at": "2026-11-29T19:26:07Z",
  "summary": {
   "new_patches_7d": 0,
   "images_pending": 2,
@@ -935,7 +935,7 @@
        ],
        "image_status": {
         "state": "pending",
-        "hours": 217,
+        "hours": 226,
         "approx": false,
         "built_at": null
        },
@@ -1140,7 +1140,7 @@
        ],
        "image_status": {
         "state": "pending",
-        "hours": 229,
+        "hours": 238,
         "approx": false,
         "built_at": null
        },
