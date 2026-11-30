@@ -28,6 +28,9 @@
   },
   "2026-11-05": {
    "packages": {
+    "go/github.com/gofiber/fiber/v2": {
+     "m": 1
+    },
     "go/github.com/labstack/echo/v4": {
      "c": 1,
      "h": 4,
@@ -41,7 +44,7 @@
     "go": {
      "c": 1,
      "h": 4,
-     "m": 9
+     "m": 10
     },
     "pypi": {
      "c": 1
