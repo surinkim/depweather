@@ -262,7 +262,7 @@
  "CVE-2026-121649": {
   "cvss": null,
   "severity": null,
-  "checked": "2026-11-30"
+  "checked": "2026-12-01"
  },
  "CVE-2026-121810": {
   "cvss": 8.1,
@@ -502,7 +502,7 @@
  "CVE-2026-132166": {
   "cvss": null,
   "severity": null,
-  "checked": "2026-11-30"
+  "checked": "2026-12-01"
  },
  "CVE-2026-132825": {
   "cvss": 7.4,

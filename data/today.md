@@ -1,19 +1,19 @@
-# depweather forecast, 2026-11-30
+# depweather forecast, 2026-12-01
 
-Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-11-30T19:06:31Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
+Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-01T08:32:20Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
 
 ## Numbers
 
 - Popular packages with a new advisory this week: 9 of 149
 - Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 18
-- New CVEs in NVD today (UTC): 1532
-- CVEs published in 2026-11 so far: 17,124 (same month last year: 3,021)
+- New CVEs in NVD today (UTC): 114
+- CVEs published in 2026-12 so far: 114 (same month last year: 5,491)
 
 ## By ecosystem
 
 ### Packagist
 
-- **Drupal core (drupal/core)**: 2 advisories, worst actively exploited (CISA KEV); fixed in 10.6.23, 11.3.23, 11.4.14, 10.6.22 and more. Example: [DRUPAL-CORE-2026-019](https://osv.dev/vulnerability/DRUPAL-CORE-2026-019) Drupal core ships with an `install.php` file for installing Drupal core.
+- **Drupal core (drupal/core)**: 1 advisory, worst actively exploited (CISA KEV); fixed in 10.6.23, 11.3.23, 11.4.14. Example: [DRUPAL-CORE-2026-019](https://osv.dev/vulnerability/DRUPAL-CORE-2026-019) Drupal core ships with an `install.php` file for installing Drupal core.
 
 ### Runtimes & servers
 
@@ -60,6 +60,8 @@ No new advisories for the tracked packages.
 
 ## Added to CISA KEV this week (all vendors)
 
+- 2026-11-30: CVE-2026-125160, TYPO3 TYPO3 CMS: TYPO3 CMS Information Disclosure Vulnerability
+- 2026-11-30: CVE-2026-61500, Rejetto HTTP File Server (HFS): Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability
 - 2026-11-27: CVE-2026-120705, OSGeo GeoServer: OSGeo GeoServer XML Injection Vulnerability
 - 2026-11-27: CVE-2026-129243, OSGeo GeoServer: OSGeo GeoServer Incorrect Authorization Vulnerability
 - 2026-11-27: CVE-2026-136716, Drupal Core: Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability
@@ -76,7 +78,5 @@ No new advisories for the tracked packages.
 - 2026-11-24: CVE-2026-132224, Optimizely Web Experimentation: Optimizely Web Experimentation External Control of Critical State Data Vulnerability
 - 2026-11-24: CVE-2026-131914, Idunno AntiCsrf: Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability
 - 2026-11-24: CVE-2026-132165, Drupal Core: Drupal Core Remote Code Execution Vulnerability
-- 2026-11-23: CVE-2026-133968, Project MONAI MONAI Label: Project MONAI MONAI Label Path Traversal Vulnerability
-- 2026-11-23: CVE-2026-134624, N-able MailAssure: N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability
 
 Full data: https://depweather.com/data/latest.json
