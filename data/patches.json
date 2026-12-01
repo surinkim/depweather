@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-30T11:55:04Z",
+ "generated_at": "2026-12-01T02:42:04Z",
  "summary": {
   "new_patches_7d": 0,
-  "images_pending": 2,
+  "images_pending": 0,
   "high_cves": 7
  },
  "languages": [
@@ -472,8 +472,8 @@
          "tag": "21",
          "exact": false,
          "exists": true,
-         "contains_latest": false,
-         "built_at": "2026-11-20T19:14:39.089Z",
+         "contains_latest": true,
+         "built_at": "2026-11-30T20:21:20.610767Z",
          "match": "digest"
         },
         {
@@ -482,8 +482,8 @@
          "tag": "21-jdk",
          "exact": false,
          "exists": true,
-         "contains_latest": false,
-         "built_at": "2026-11-20T19:14:44.274735Z",
+         "contains_latest": true,
+         "built_at": "2026-11-30T20:21:38.056423Z",
          "match": "digest"
         },
         {
@@ -493,15 +493,16 @@
          "exact": true,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-11-20T19:15:54.103134Z",
+         "built_at": "2026-11-30T20:23:54.716919Z",
          "match": "digest"
         }
        ],
        "image_status": {
         "state": "reflected",
-        "hours": 51,
+        "hours": null,
         "approx": false,
-        "built_at": "2026-11-20T19:15:54.103134Z"
+        "rebuilt": true,
+        "built_at": "2026-11-30T20:21:20.610767Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
@@ -735,8 +736,8 @@
          "tag": "17",
          "exact": false,
          "exists": true,
-         "contains_latest": false,
-         "built_at": "2026-11-20T19:12:42.17595Z",
+         "contains_latest": true,
+         "built_at": "2026-11-30T20:17:41.056168Z",
          "match": "digest"
         },
         {
@@ -745,8 +746,8 @@
          "tag": "17-jdk",
          "exact": false,
          "exists": true,
-         "contains_latest": false,
-         "built_at": "2026-11-20T19:12:47.391532Z",
+         "contains_latest": true,
+         "built_at": "2026-11-30T20:18:01.384165Z",
          "match": "digest"
         },
         {
@@ -756,15 +757,16 @@
          "exact": true,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-11-20T19:13:58.185705Z",
+         "built_at": "2026-11-30T20:20:30.504616Z",
          "match": "digest"
         }
        ],
        "image_status": {
         "state": "reflected",
-        "hours": 46,
+        "hours": null,
         "approx": false,
-        "built_at": "2026-11-20T19:13:58.185705Z"
+        "rebuilt": true,
+        "built_at": "2026-11-30T20:17:41.056168Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
@@ -908,8 +910,8 @@
          "tag": "11",
          "exact": false,
          "exists": true,
-         "contains_latest": false,
-         "built_at": "2026-11-16T20:14:20.04Z",
+         "contains_latest": true,
+         "built_at": "2026-11-30T20:12:30.008621Z",
          "match": "digest"
         },
         {
@@ -918,8 +920,8 @@
          "tag": "11-jdk",
          "exact": false,
          "exists": true,
-         "contains_latest": false,
-         "built_at": "2026-11-16T20:14:25.224966Z",
+         "contains_latest": true,
+         "built_at": "2026-11-30T20:13:05.501683Z",
          "match": "digest"
         },
         {
@@ -927,17 +929,18 @@
          "repo": "library/eclipse-temurin",
          "tag": "11.0.33.1_1-jdk",
          "exact": true,
-         "exists": false,
-         "contains_latest": false,
-         "built_at": null,
+         "exists": true,
+         "contains_latest": true,
+         "built_at": "2026-11-30T20:16:21.847082Z",
          "match": "digest"
         }
        ],
        "image_status": {
-        "state": "pending",
-        "hours": 242,
+        "state": "reflected",
+        "hours": null,
         "approx": false,
-        "built_at": null
+        "rebuilt": true,
+        "built_at": "2026-11-30T20:12:30.008621Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
@@ -1113,8 +1116,8 @@
          "tag": "8",
          "exact": false,
          "exists": true,
-         "contains_latest": false,
-         "built_at": "2026-11-16T20:21:21.980134Z",
+         "contains_latest": true,
+         "built_at": "2026-11-30T20:28:33.247392Z",
          "match": "digest"
         },
         {
@@ -1123,8 +1126,8 @@
          "tag": "8-jdk",
          "exact": false,
          "exists": true,
-         "contains_latest": false,
-         "built_at": "2026-11-16T20:21:38.739829Z",
+         "contains_latest": true,
+         "built_at": "2026-11-30T20:29:11.582103Z",
          "match": "digest"
         },
         {
@@ -1132,17 +1135,18 @@
          "repo": "library/eclipse-temurin",
          "tag": "8u514-b01-jdk",
          "exact": true,
-         "exists": false,
-         "contains_latest": false,
-         "built_at": null,
+         "exists": true,
+         "contains_latest": true,
+         "built_at": "2026-11-30T20:32:38.837286Z",
          "match": "digest"
         }
        ],
        "image_status": {
-        "state": "pending",
-        "hours": 255,
+        "state": "reflected",
+        "hours": null,
         "approx": false,
-        "built_at": null
+        "rebuilt": true,
+        "built_at": "2026-11-30T20:28:33.247392Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
@@ -1212,7 +1216,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-11-24T19:23:12.69344Z",
+         "built_at": "2026-12-01T01:23:00.162775Z",
          "match": "digest"
         },
         {
@@ -1222,7 +1226,7 @@
          "exact": true,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-11-24T19:23:27.477085Z",
+         "built_at": "2026-12-01T01:23:13.860107Z",
          "match": "digest"
         }
        ],
@@ -1231,7 +1235,7 @@
         "hours": null,
         "approx": false,
         "rebuilt": true,
-        "built_at": "2026-11-24T19:23:12.69344Z"
+        "built_at": "2026-12-01T01:23:00.162775Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
@@ -1269,7 +1273,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-11-24T19:22:39.031505Z",
+         "built_at": "2026-12-01T01:22:33.032607Z",
          "match": "digest"
         },
         {
@@ -1279,7 +1283,7 @@
          "exact": true,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-11-24T19:22:57.484475Z",
+         "built_at": "2026-12-01T01:22:47.020267Z",
          "match": "digest"
         }
        ],
@@ -1288,7 +1292,7 @@
         "hours": null,
         "approx": false,
         "rebuilt": true,
-        "built_at": "2026-11-24T19:22:39.031505Z"
+        "built_at": "2026-12-01T01:22:33.032607Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
@@ -1385,8 +1389,8 @@
          "tag": "26",
          "exact": false,
          "exists": true,
-         "contains_latest": true,
-         "built_at": "2026-11-24T20:39:45.804737Z",
+         "contains_latest": false,
+         "built_at": "2026-12-01T02:40:52.795507Z",
          "match": "digest"
         },
         {
@@ -1405,7 +1409,7 @@
         "hours": null,
         "approx": false,
         "rebuilt": true,
-        "built_at": "2026-11-24T20:39:45.804737Z"
+        "built_at": "2026-11-24T20:40:10.126688Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
@@ -1495,8 +1499,8 @@
          "tag": "24",
          "exact": false,
          "exists": true,
-         "contains_latest": true,
-         "built_at": "2026-11-24T20:39:05.858041Z",
+         "contains_latest": false,
+         "built_at": "2026-12-01T02:38:44.496506Z",
          "match": "digest"
         },
         {
@@ -1515,7 +1519,7 @@
         "hours": null,
         "approx": false,
         "rebuilt": true,
-        "built_at": "2026-11-24T20:39:05.858041Z"
+        "built_at": "2026-11-24T20:39:31.364054Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
@@ -1976,7 +1980,22 @@
    ]
   }
  ],
- "changelog": [],
+ "changelog": [
+  {
+   "key": "image:java/8/eclipse-temurin:8u514-b01",
+   "at": "2026-11-30T20:28:33.247392Z",
+   "kind": "image",
+   "text_en": "Java 8 Eclipse Temurin 8u514-b01: Docker Hub image updated",
+   "text_ko": "Java 8 Eclipse Temurin 8u514-b01: Docker Hub 이미지 반영"
+  },
+  {
+   "key": "image:java/11/eclipse-temurin:11.0.33.1+1",
+   "at": "2026-11-30T20:12:30.008621Z",
+   "kind": "image",
+   "text_en": "Java 11 Eclipse Temurin 11.0.33.1+1: Docker Hub image updated",
+   "text_ko": "Java 11 Eclipse Temurin 11.0.33.1+1: Docker Hub 이미지 반영"
+  }
+ ],
  "cve_definition": {
   "en": "High or critical (CVSS 7.0+) CVEs whose advisory names this patch's update release as the fixed version, found in the OSV sources listed. 0 means none found there, not that none exist.",
   "ko": "OSV의 아래 출처에서, 수정 버전이 이 패치의 업데이트 릴리스와 일치하는 고위험(CVSS 7.0 이상) CVE입니다. 0건은 이 출처에서 찾지 못했다는 뜻이며, 없다는 보증이 아닙니다."
