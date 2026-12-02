@@ -1,19 +1,20 @@
-# depweather forecast, 2026-12-01
+# depweather forecast, 2026-12-02
 
-Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-01T08:32:20Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
+Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-02T02:19:21Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
 
 ## Numbers
 
-- Popular packages with a new advisory this week: 9 of 149
-- Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 18
-- New CVEs in NVD today (UTC): 114
-- CVEs published in 2026-12 so far: 114 (same month last year: 5,491)
+- Popular packages with a new advisory this week: 13 of 149
+- Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 15
+- New CVEs in NVD today (UTC): 16
+- CVEs published in 2026-12 so far: 654 (same month last year: 5,491)
 
 ## By ecosystem
 
 ### Packagist
 
 - **Drupal core (drupal/core)**: 1 advisory, worst actively exploited (CISA KEV); fixed in 10.6.23, 11.3.23, 11.4.14. Example: [DRUPAL-CORE-2026-019](https://osv.dev/vulnerability/DRUPAL-CORE-2026-019) Drupal core ships with an `install.php` file for installing Drupal core.
+- **Symfony (symfony/http-kernel)**: 13 advisories, worst high; fixed in 5.4.56, 6.4.50, 7.4.23, 8.1.11 and more. Example: [GHSA-5w3m-mfwg-9f8r](https://osv.dev/vulnerability/GHSA-5w3m-mfwg-9f8r) Symfony: X509Authenticator and X509AuthenticationListener Read Escaped RFC 2253 Commas and Bare Slashes Inside a DN Value as RDN Boundaries
 
 ### Runtimes & servers
 
@@ -28,7 +29,9 @@ Vulnerabilities published in the last 7 days for 149 popular open-source package
 
 ### npm
 
-No new advisories for the tracked packages.
+- **tar**: 11 advisories, worst high; fixed in 8.0.0, 7.5.24. Example: [GHSA-rgjp-p5j7-w36x](https://osv.dev/vulnerability/GHSA-rgjp-p5j7-w36x) node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection
+- **ws**: 1 advisory, worst high; fixed in 5.2.8, 6.2.7, 7.5.14, 8.23.0. Example: [GHSA-37g9-w4hg-h9qr](https://osv.dev/vulnerability/GHSA-37g9-w4hg-h9qr) ws: Memory exhaustion DoS via unbounded automatic pong responses
+- **vite**: 1 advisory, worst medium; fixed in 8.4.0-beta.2. Example: [GHSA-qppr-rxr4-jjq2](https://osv.dev/vulnerability/GHSA-qppr-rxr4-jjq2) Vite [beta only]: files otuside `server.fs.allow` and not included in `server.fs.deny` can be served by two requests using `?worker`
 
 ### PyPI
 
@@ -75,8 +78,5 @@ No new advisories for the tracked packages.
 - 2026-11-25: CVE-2026-133311, Mitel MiCollab: Mitel MiCollab Weak Authentication Vulnerability
 - 2026-11-25: CVE-2026-133303, Mitel MiCollab: Mitel MiCollab XML Injection Vulnerability
 - 2026-11-25: CVE-2026-133323, Mitel MiCollab: Mitel MiCollab OS Command Injection Vulnerability
-- 2026-11-24: CVE-2026-132224, Optimizely Web Experimentation: Optimizely Web Experimentation External Control of Critical State Data Vulnerability
-- 2026-11-24: CVE-2026-131914, Idunno AntiCsrf: Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability
-- 2026-11-24: CVE-2026-132165, Drupal Core: Drupal Core Remote Code Execution Vulnerability
 
 Full data: https://depweather.com/data/latest.json

@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "month": "2026-12",
+ "days": {
+  "2026-12-01": {
+   "packages": {
+    "npm/tar": {
+     "h": 1
+    },
+    "npm/vite": {
+     "m": 1
+    },
+    "npm/ws": {
+     "h": 1
+    },
+    "packagist/symfony/http-kernel": {
+     "h": 3,
+     "m": 4,
+     "l": 6
+    }
+   },
+   "ecosystems": {
+    "npm": {
+     "h": 2,
+     "m": 1
+    },
+    "packagist": {
+     "h": 3,
+     "m": 4,
+     "l": 6
+    }
+   }
+  },
+  "2026-12-02": {
+   "packages": {
+    "npm/tar": {
+     "h": 9,
+     "m": 1
+    }
+   },
+   "ecosystems": {
+    "npm": {
+     "h": 9,
+     "m": 1
+    }
+   }
+  }
+ }
+}
