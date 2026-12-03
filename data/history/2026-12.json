@@ -58,7 +58,8 @@
     },
     "packagist/laravel/framework": {
      "h": 1,
-     "m": 1
+     "m": 16,
+     "l": 1
     },
     "rubygems/rack": {
      "l": 1
@@ -70,7 +71,8 @@
     },
     "packagist": {
      "h": 1,
-     "m": 1
+     "m": 16,
+     "l": 1
     },
     "rubygems": {
      "l": 1

@@ -1,21 +1,21 @@
 # depweather forecast, 2026-12-03
 
-Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-03T07:11:12Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
+Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-03T19:31:45Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
 
 ## Numbers
 
 - Popular packages with a new advisory this week: 16 of 149
-- Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 5
-- New CVEs in NVD today (UTC): 294
-- CVEs published in 2026-12 so far: 1,685 (same month last year: 5,491)
+- Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 6
+- New CVEs in NVD today (UTC): 1158
+- CVEs published in 2026-12 so far: 2,549 (same month last year: 5,491)
 
 ## By ecosystem
 
 ### Packagist
 
 - **Drupal core (drupal/core)**: 1 advisory, worst actively exploited (CISA KEV); fixed in 10.6.23, 11.3.23, 11.4.14. Example: [DRUPAL-CORE-2026-019](https://osv.dev/vulnerability/DRUPAL-CORE-2026-019) Drupal core ships with an `install.php` file for installing Drupal core.
+- **Laravel (laravel/framework)**: 18 advisories, worst high; fixed in 12.67.0, 13.26.0, 13.43.0, 12.73.0 and more. Example: [GHSA-8h64-cpq2-9h2g](https://osv.dev/vulnerability/GHSA-8h64-cpq2-9h2g) Laravel: Denial of service via crafted JSON request body
 - **Symfony (symfony/http-kernel)**: 13 advisories, worst high; fixed in 5.4.56, 6.4.50, 7.4.23, 8.1.11 and more. Example: [GHSA-5w3m-mfwg-9f8r](https://osv.dev/vulnerability/GHSA-5w3m-mfwg-9f8r) Symfony: X509Authenticator and X509AuthenticationListener Read Escaped RFC 2253 Commas and Bare Slashes Inside a DN Value as RDN Boundaries
-- **Laravel (laravel/framework)**: 2 advisories, worst high; fixed in 13.43.0, 12.73.0, 13.38.0, 12.74.0. Example: [GHSA-8h64-cpq2-9h2g](https://osv.dev/vulnerability/GHSA-8h64-cpq2-9h2g) Laravel: Denial of service via crafted JSON request body
 
 ### Runtimes & servers
 
@@ -64,6 +64,7 @@ No new advisories for the tracked packages.
 
 ## Added to CISA KEV this week (all vendors)
 
+- 2026-12-03: CVE-2026-87887, Acronis Acronis Backup: Acronis Acronis Backup Incorrect Authorization Vulnerability
 - 2026-11-30: CVE-2026-125160, TYPO3 TYPO3 CMS: TYPO3 CMS Information Disclosure Vulnerability
 - 2026-11-30: CVE-2026-61500, Rejetto HTTP File Server (HFS): Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability
 - 2026-11-27: CVE-2026-120705, OSGeo GeoServer: OSGeo GeoServer XML Injection Vulnerability
