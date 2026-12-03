@@ -1,13 +1,13 @@
-# depweather forecast, 2026-12-02
+# depweather forecast, 2026-12-03
 
-Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-02T15:07:47Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
+Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-03T07:11:12Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
 
 ## Numbers
 
-- Popular packages with a new advisory this week: 13 of 149
-- Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 15
-- New CVEs in NVD today (UTC): 321
-- CVEs published in 2026-12 so far: 959 (same month last year: 5,491)
+- Popular packages with a new advisory this week: 16 of 149
+- Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 5
+- New CVEs in NVD today (UTC): 294
+- CVEs published in 2026-12 so far: 1,685 (same month last year: 5,491)
 
 ## By ecosystem
 
@@ -15,6 +15,7 @@ Vulnerabilities published in the last 7 days for 149 popular open-source package
 
 - **Drupal core (drupal/core)**: 1 advisory, worst actively exploited (CISA KEV); fixed in 10.6.23, 11.3.23, 11.4.14. Example: [DRUPAL-CORE-2026-019](https://osv.dev/vulnerability/DRUPAL-CORE-2026-019) Drupal core ships with an `install.php` file for installing Drupal core.
 - **Symfony (symfony/http-kernel)**: 13 advisories, worst high; fixed in 5.4.56, 6.4.50, 7.4.23, 8.1.11 and more. Example: [GHSA-5w3m-mfwg-9f8r](https://osv.dev/vulnerability/GHSA-5w3m-mfwg-9f8r) Symfony: X509Authenticator and X509AuthenticationListener Read Escaped RFC 2253 Commas and Bare Slashes Inside a DN Value as RDN Boundaries
+- **Laravel (laravel/framework)**: 2 advisories, worst high; fixed in 13.43.0, 12.73.0, 13.38.0, 12.74.0. Example: [GHSA-8h64-cpq2-9h2g](https://osv.dev/vulnerability/GHSA-8h64-cpq2-9h2g) Laravel: Denial of service via crafted JSON request body
 
 ### Runtimes & servers
 
@@ -29,9 +30,17 @@ Vulnerabilities published in the last 7 days for 149 popular open-source package
 
 ### npm
 
-- **tar**: 18 advisories, worst high; fixed in 8.0.0, 8.0.2, 7.5.24. Example: [GHSA-wpwg-r92p-fjjh](https://osv.dev/vulnerability/GHSA-wpwg-r92p-fjjh) node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes
+- **tar**: 20 advisories, worst high; fixed in 8.0.0, 8.0.2, 7.5.24. Example: [GHSA-xm6h-2993-3ch9](https://osv.dev/vulnerability/GHSA-xm6h-2993-3ch9) node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth — uncatchable OOM process kill
 - **ws**: 1 advisory, worst high; fixed in 5.2.8, 6.2.7, 7.5.14, 8.23.0. Example: [GHSA-37g9-w4hg-h9qr](https://osv.dev/vulnerability/GHSA-37g9-w4hg-h9qr) ws: Memory exhaustion DoS via unbounded automatic pong responses
 - **vite**: 1 advisory, worst medium; fixed in 8.4.0-beta.2. Example: [GHSA-qppr-rxr4-jjq2](https://osv.dev/vulnerability/GHSA-qppr-rxr4-jjq2) Vite [beta only]: files otuside `server.fs.allow` and not included in `server.fs.deny` can be served by two requests using `?worker`
+
+### Go
+
+- **Docker (moby) (github.com/docker/docker)**: 1 advisory, worst medium; fixed in 25.0.19-0.20260930191804-250d0dd1b699. Example: [GHSA-6m9p-4h64-m6vh](https://osv.dev/vulnerability/GHSA-6m9p-4h64-m6vh) Moby allows unprivileged local users to inject frames into encrypted Swarm overlay networks
+
+### RubyGems
+
+- **rack**: 2 advisories, worst medium; fixed in 2.2.26, 3.1.24, 3.2.9. Example: [GHSA-frgv-948x-h96g](https://osv.dev/vulnerability/GHSA-frgv-948x-h96g) Rack: `Rack::Multipart::Parser` preserves CRLF from multipart part headers in parsed parameter names (incomplete fix for CVE-2026-26962)
 
 ### PyPI
 
@@ -49,14 +58,6 @@ No new advisories for the tracked packages.
 
 No new advisories for the tracked packages.
 
-### Go
-
-No new advisories for the tracked packages.
-
-### RubyGems
-
-No new advisories for the tracked packages.
-
 ### Hex
 
 No new advisories for the tracked packages.
@@ -68,15 +69,5 @@ No new advisories for the tracked packages.
 - 2026-11-27: CVE-2026-120705, OSGeo GeoServer: OSGeo GeoServer XML Injection Vulnerability
 - 2026-11-27: CVE-2026-129243, OSGeo GeoServer: OSGeo GeoServer Incorrect Authorization Vulnerability
 - 2026-11-27: CVE-2026-136716, Drupal Core: Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability
-- 2026-11-25: CVE-2026-103406, Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router: Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability
-- 2026-11-25: CVE-2026-133469, Vates Xen Orchestra: Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability
-- 2026-11-25: CVE-2025-41450, Danfoss AK-SM 800A Series: Danfoss AK-SM 800A Series Improper Authentication Vulnerability
-- 2026-11-25: CVE-2023-25914, Danfoss AK-SM 800A Series: Danfoss AK-SM 800A Series Path Traversal Vulnerability
-- 2026-11-25: CVE-2023-25915, Danfoss AK-SM 800A Series: Danfoss AK-SM 800A Series Improper Input Validation Vulnerability
-- 2026-11-25: CVE-2026-133324, Mitel MiCollab: Mitel MiCollab Not Failing Securely Vulnerability
-- 2026-11-25: CVE-2026-133275, Mitel MiCollab: Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability
-- 2026-11-25: CVE-2026-133311, Mitel MiCollab: Mitel MiCollab Weak Authentication Vulnerability
-- 2026-11-25: CVE-2026-133303, Mitel MiCollab: Mitel MiCollab XML Injection Vulnerability
-- 2026-11-25: CVE-2026-133323, Mitel MiCollab: Mitel MiCollab OS Command Injection Vulnerability
 
 Full data: https://depweather.com/data/latest.json

@@ -288,12 +288,12 @@
   "2026-11-18": {
    "packages": {
     "packagist/drupal/core": {
-     "u": 1
+     "m": 1
     }
    },
    "ecosystems": {
     "packagist": {
-     "u": 1
+     "m": 1
     }
    }
   },
