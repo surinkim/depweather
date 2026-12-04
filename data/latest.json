@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T19:31:45Z",
+ "generated_at": "2026-12-04T14:46:42Z",
  "window_days": 30,
  "survey": {
   "name": "Stack Overflow Developer Survey 2026",
@@ -34,7 +34,7 @@
   "epss": {
    "ok": true,
    "url": "https://epss.empiricalsecurity.com/epss_scores-current.csv.gz",
-   "score_date": "2026-12-03"
+   "score_date": "2026-12-04"
   },
   "nvd": {
    "ok": true,
@@ -57,12 +57,12 @@
   }
  },
  "summary": {
-  "today_cves": 1158,
+  "today_cves": 257,
   "month": "2026-12",
-  "month_cves": 2549,
+  "month_cves": 2879,
   "month_cves_last_year": 5491,
   "kev_new_7d": 6,
-  "affected_packages_7d": 16,
+  "affected_packages_7d": 7,
   "tracked_packages": 149
  },
  "monthly": [
@@ -120,7 +120,7 @@
   },
   {
    "month": "2026-12",
-   "count": 2549
+   "count": 2879
   }
  ],
  "monthly_is_stale": false,
@@ -181,7 +181,7 @@
      "key": "npm/react",
      "name": "react",
      "label": "React",
-     "popularity": 262073471.0,
+     "popularity": 271342300.0,
      "popularity_source": "npm downloads, last week",
      "survey": 41.5,
      "worst_7d": "NONE",
@@ -192,7 +192,7 @@
      "key": "npm/next",
      "name": "next",
      "label": "Next.js",
-     "popularity": 84832979.0,
+     "popularity": 87933835.0,
      "popularity_source": "npm downloads, last week",
      "survey": 20.6,
      "worst_7d": "NONE",
@@ -221,7 +221,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00409,
-       "epss_percentile": 0.37239
+       "epss_percentile": 0.37199
       },
       {
        "id": "GHSA-7qx7-33qx-rqx2",
@@ -246,7 +246,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00444,
-       "epss_percentile": 0.40426
+       "epss_percentile": 0.40388
       },
       {
        "id": "GHSA-pc58-hwjq-p385",
@@ -271,7 +271,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00479,
-       "epss_percentile": 0.43017
+       "epss_percentile": 0.42986
       },
       {
        "id": "GHSA-rhh4-g77r-r9qj",
@@ -295,7 +295,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00414,
-       "epss_percentile": 0.37777
+       "epss_percentile": 0.37735
       },
       {
        "id": "GHSA-vvgp-ww4w-46vf",
@@ -319,7 +319,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00225,
-       "epss_percentile": 0.14098
+       "epss_percentile": 0.14043
       },
       {
        "id": "GHSA-vc7v-qv4w-wrv8",
@@ -343,7 +343,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00318,
-       "epss_percentile": 0.26759
+       "epss_percentile": 0.26718
       },
       {
        "id": "GHSA-mfr8-8qww-v76h",
@@ -367,7 +367,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00362,
-       "epss_percentile": 0.3206
+       "epss_percentile": 0.32029
       }
      ]
     },
@@ -375,7 +375,7 @@
      "key": "npm/jquery",
      "name": "jquery",
      "label": "jQuery",
-     "popularity": 17246662.0,
+     "popularity": 17270683.0,
      "popularity_source": "npm downloads, last week",
      "survey": 19.7,
      "worst_7d": "NONE",
@@ -386,7 +386,7 @@
      "key": "npm/vue",
      "name": "vue",
      "label": "Vue.js",
-     "popularity": 26259631.0,
+     "popularity": 26955297.0,
      "popularity_source": "npm downloads, last week",
      "survey": 17.2,
      "worst_7d": "NONE",
@@ -397,7 +397,7 @@
      "key": "npm/@angular/core",
      "name": "@angular/core",
      "label": "Angular",
-     "popularity": 8504827.0,
+     "popularity": 8772918.0,
      "popularity_source": "npm downloads, last week",
      "survey": 16.0,
      "worst_7d": "NONE",
@@ -408,7 +408,7 @@
      "key": "npm/express",
      "name": "express",
      "label": "Express",
-     "popularity": 202606586.0,
+     "popularity": 210738378.0,
      "popularity_source": "npm downloads, last week",
      "survey": 15.6,
      "worst_7d": "NONE",
@@ -419,7 +419,7 @@
      "key": "npm/svelte",
      "name": "svelte",
      "label": "Svelte",
-     "popularity": 10032233.0,
+     "popularity": 10426762.0,
      "popularity_source": "npm downloads, last week",
      "survey": 7.8,
      "worst_7d": "NONE",
@@ -430,7 +430,7 @@
      "key": "npm/astro",
      "name": "astro",
      "label": "Astro",
-     "popularity": 12405270.0,
+     "popularity": 12732127.0,
      "popularity_source": "npm downloads, last week",
      "survey": 6.2,
      "worst_7d": "NONE",
@@ -458,7 +458,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00417,
-       "epss_percentile": 0.38021
+       "epss_percentile": 0.37979
       },
       {
        "id": "GHSA-r3h5-4585-7x3w",
@@ -482,7 +482,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00384,
-       "epss_percentile": 0.34595
+       "epss_percentile": 0.34563
       }
      ]
     },
@@ -490,7 +490,7 @@
      "key": "npm/angular",
      "name": "angular",
      "label": "AngularJS",
-     "popularity": 597376.0,
+     "popularity": 615227.0,
      "popularity_source": "npm downloads, last week",
      "survey": 6.0,
      "worst_7d": "NONE",
@@ -501,7 +501,7 @@
      "key": "npm/@nestjs/core",
      "name": "@nestjs/core",
      "label": "NestJS",
-     "popularity": 24247011.0,
+     "popularity": 25206856.0,
      "popularity_source": "npm downloads, last week",
      "survey": 5.8,
      "worst_7d": "NONE",
@@ -512,7 +512,7 @@
      "key": "npm/@sveltejs/kit",
      "name": "@sveltejs/kit",
      "label": "SvelteKit",
-     "popularity": 4619801.0,
+     "popularity": 4787719.0,
      "popularity_source": "npm downloads, last week",
      "survey": 5.6,
      "worst_7d": "NONE",
@@ -540,7 +540,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00393,
-       "epss_percentile": 0.35645
+       "epss_percentile": 0.35609
       },
       {
        "id": "GHSA-3r8g-jcqq-3p5j",
@@ -564,7 +564,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00481,
-       "epss_percentile": 0.43195
+       "epss_percentile": 0.43165
       },
       {
        "id": "GHSA-6cf5-gc4q-fm3x",
@@ -588,7 +588,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00397,
-       "epss_percentile": 0.36085
+       "epss_percentile": 0.36047
       },
       {
        "id": "GHSA-rqp5-r3wg-vg35",
@@ -613,7 +613,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00368,
-       "epss_percentile": 0.32643
+       "epss_percentile": 0.32619
       },
       {
        "id": "GHSA-mw6w-2fmv-pvw3",
@@ -638,7 +638,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00477,
-       "epss_percentile": 0.42895
+       "epss_percentile": 0.42865
       }
      ]
     },
@@ -646,7 +646,7 @@
      "key": "npm/htmx.org",
      "name": "htmx.org",
      "label": "htmx",
-     "popularity": 620120.0,
+     "popularity": 674748.0,
      "popularity_source": "npm downloads, last week",
      "survey": 5.4,
      "worst_7d": "NONE",
@@ -657,7 +657,7 @@
      "key": "npm/nuxt",
      "name": "nuxt",
      "label": "Nuxt",
-     "popularity": 3622682.0,
+     "popularity": 3705902.0,
      "popularity_source": "npm downloads, last week",
      "survey": 4.4,
      "worst_7d": "NONE",
@@ -685,7 +685,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00144,
-       "epss_percentile": 0.03868
+       "epss_percentile": 0.03858
       },
       {
        "id": "GHSA-96x6-fvhx-49hg",
@@ -709,7 +709,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00329,
-       "epss_percentile": 0.28071
+       "epss_percentile": 0.28035
       },
       {
        "id": "GHSA-r9jc-w898-3fv6",
@@ -733,7 +733,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00395,
-       "epss_percentile": 0.359
+       "epss_percentile": 0.35862
       },
       {
        "id": "GHSA-f3x9-2chm-73c8",
@@ -757,7 +757,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00362,
-       "epss_percentile": 0.32082
+       "epss_percentile": 0.32051
       }
      ]
     },
@@ -765,7 +765,7 @@
      "key": "npm/fastify",
      "name": "fastify",
      "label": "Fastify",
-     "popularity": 23468853.0,
+     "popularity": 24276603.0,
      "popularity_source": "npm downloads, last week",
      "survey": 3.5,
      "worst_7d": "NONE",
@@ -776,7 +776,7 @@
      "key": "npm/hono",
      "name": "hono",
      "label": "Hono",
-     "popularity": 112572635.0,
+     "popularity": 116849531.0,
      "popularity_source": "npm downloads, last week",
      "survey": 2.8,
      "worst_7d": "NONE",
@@ -804,7 +804,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00176,
-       "epss_percentile": 0.07444
+       "epss_percentile": 0.0745
       },
       {
        "id": "GHSA-4h7h-rv7c-7m2v",
@@ -828,7 +828,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00392,
-       "epss_percentile": 0.35513
+       "epss_percentile": 0.35478
       },
       {
        "id": "GHSA-4m76-xfj5-7975",
@@ -852,7 +852,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.004,
-       "epss_percentile": 0.36398
+       "epss_percentile": 0.36361
       },
       {
        "id": "GHSA-h7mg-cq63-vhpq",
@@ -876,7 +876,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00368,
-       "epss_percentile": 0.3269
+       "epss_percentile": 0.32667
       },
       {
        "id": "GHSA-3gg2-335m-rxc6",
@@ -900,7 +900,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00273,
-       "epss_percentile": 0.21038
+       "epss_percentile": 0.20973
       }
      ]
     },
@@ -908,7 +908,7 @@
      "key": "npm/axios",
      "name": "axios",
      "label": "axios",
-     "popularity": 141131959.0,
+     "popularity": 146660375.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -919,7 +919,7 @@
      "key": "npm/lodash",
      "name": "lodash",
      "label": "lodash",
-     "popularity": 200567018.0,
+     "popularity": 207918409.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -930,7 +930,7 @@
      "key": "npm/vite",
      "name": "vite",
      "label": "vite",
-     "popularity": 280768397.0,
+     "popularity": 291037826.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "MEDIUM",
@@ -958,7 +958,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0065,
-       "epss_percentile": 0.52596
+       "epss_percentile": 0.52591
       }
      ]
     },
@@ -966,7 +966,7 @@
      "key": "npm/webpack",
      "name": "webpack",
      "label": "webpack",
-     "popularity": 72062739.0,
+     "popularity": 74592976.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -977,7 +977,7 @@
      "key": "npm/undici",
      "name": "undici",
      "label": "undici",
-     "popularity": 340358662.0,
+     "popularity": 354529695.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -988,7 +988,7 @@
      "key": "npm/ws",
      "name": "ws",
      "label": "ws",
-     "popularity": 416027299.0,
+     "popularity": 431758281.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "HIGH",
@@ -1019,7 +1019,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00769,
-       "epss_percentile": 0.56929
+       "epss_percentile": 0.56947
       }
      ]
     },
@@ -1027,7 +1027,7 @@
      "key": "npm/jsonwebtoken",
      "name": "jsonwebtoken",
      "label": "jsonwebtoken",
-     "popularity": 81048682.0,
+     "popularity": 84480768.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -1038,7 +1038,7 @@
      "key": "npm/form-data",
      "name": "form-data",
      "label": "form-data",
-     "popularity": 232372197.0,
+     "popularity": 241506923.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -1049,7 +1049,7 @@
      "key": "npm/tar",
      "name": "tar",
      "label": "tar",
-     "popularity": 118245652.0,
+     "popularity": 123966377.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "HIGH",
@@ -1077,7 +1077,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0081,
-       "epss_percentile": 0.58215
+       "epss_percentile": 0.58238
       },
       {
        "id": "GHSA-9hmx-4f52-v64x",
@@ -1101,7 +1101,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00647,
-       "epss_percentile": 0.52461
+       "epss_percentile": 0.52454
       },
       {
        "id": "GHSA-wpwg-r92p-fjjh",
@@ -1125,7 +1125,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00701,
-       "epss_percentile": 0.54584
+       "epss_percentile": 0.54591
       },
       {
        "id": "GHSA-rgjp-p5j7-w36x",
@@ -1149,7 +1149,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00826,
-       "epss_percentile": 0.58698
+       "epss_percentile": 0.5872
       },
       {
        "id": "GHSA-qv2w-fc3h-pm27",
@@ -1173,7 +1173,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00687,
-       "epss_percentile": 0.54088
+       "epss_percentile": 0.54091
       },
       {
        "id": "GHSA-p96f-8xj2-g85p",
@@ -1197,7 +1197,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00332,
-       "epss_percentile": 0.28435
+       "epss_percentile": 0.28399
       },
       {
        "id": "GHSA-mpg7-vg3p-wc3m",
@@ -1221,7 +1221,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01174,
-       "epss_percentile": 0.6855
+       "epss_percentile": 0.68579
       },
       {
        "id": "GHSA-ffhw-4r4q-5cwv",
@@ -1245,7 +1245,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00438,
-       "epss_percentile": 0.39876
+       "epss_percentile": 0.39836
       },
       {
        "id": "GHSA-7c32-79xj-j3jp",
@@ -1269,7 +1269,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00866,
-       "epss_percentile": 0.59892
+       "epss_percentile": 0.59923
       },
       {
        "id": "GHSA-72fp-85cc-g945",
@@ -1293,7 +1293,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00838,
-       "epss_percentile": 0.59034
+       "epss_percentile": 0.5906
       },
       {
        "id": "GHSA-ph3c-p786-j4rp",
@@ -1317,7 +1317,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00889,
-       "epss_percentile": 0.60549
+       "epss_percentile": 0.60575
       },
       {
        "id": "GHSA-mhqm-9wj8-w7r4",
@@ -1341,7 +1341,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00917,
-       "epss_percentile": 0.61407
+       "epss_percentile": 0.61437
       },
       {
        "id": "GHSA-jmj2-9c5q-vw73",
@@ -1365,7 +1365,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00986,
-       "epss_percentile": 0.63544
+       "epss_percentile": 0.63576
       },
       {
        "id": "GHSA-hqgx-p3r3-2cfg",
@@ -1389,7 +1389,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00942,
-       "epss_percentile": 0.62169
+       "epss_percentile": 0.622
       },
       {
        "id": "GHSA-gvrf-jx37-rjv5",
@@ -1413,7 +1413,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00942,
-       "epss_percentile": 0.62169
+       "epss_percentile": 0.622
       },
       {
        "id": "GHSA-6wwr-g865-f46r",
@@ -1437,7 +1437,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00917,
-       "epss_percentile": 0.61407
+       "epss_percentile": 0.61437
       },
       {
        "id": "GHSA-4pf9-5fpx-xmr6",
@@ -1461,7 +1461,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00942,
-       "epss_percentile": 0.62169
+       "epss_percentile": 0.62201
       },
       {
        "id": "GHSA-3wwj-8j6r-q339",
@@ -1485,7 +1485,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00942,
-       "epss_percentile": 0.6217
+       "epss_percentile": 0.622
       },
       {
        "id": "GHSA-98v3-7xjr-fg83",
@@ -1509,7 +1509,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00587,
-       "epss_percentile": 0.495
+       "epss_percentile": 0.49479
       },
       {
        "id": "GHSA-25mm-r35j-6hgm",
@@ -1533,7 +1533,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00668,
-       "epss_percentile": 0.53304
+       "epss_percentile": 0.53303
       }
      ]
     }
@@ -1551,7 +1551,7 @@
      "key": "pypi/fastapi",
      "name": "fastapi",
      "label": "FastAPI",
-     "popularity": 126240758.0,
+     "popularity": 129734709.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": 18.5,
      "worst_7d": "NONE",
@@ -1562,7 +1562,7 @@
      "key": "pypi/flask",
      "name": "flask",
      "label": "Flask",
-     "popularity": 35041252.0,
+     "popularity": 36039301.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": 12.5,
      "worst_7d": "NONE",
@@ -1573,7 +1573,7 @@
      "key": "pypi/django",
      "name": "django",
      "label": "Django",
-     "popularity": 11978024.0,
+     "popularity": 12470788.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": 11.3,
      "worst_7d": "NONE",
@@ -1584,7 +1584,7 @@
      "key": "pypi/requests",
      "name": "requests",
      "label": "requests",
-     "popularity": 332055449.0,
+     "popularity": 339764281.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1595,7 +1595,7 @@
      "key": "pypi/urllib3",
      "name": "urllib3",
      "label": "urllib3",
-     "popularity": 353499895.0,
+     "popularity": 361981007.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1606,7 +1606,7 @@
      "key": "pypi/certifi",
      "name": "certifi",
      "label": "certifi",
-     "popularity": 402066239.0,
+     "popularity": 411088531.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1617,7 +1617,7 @@
      "key": "pypi/cryptography",
      "name": "cryptography",
      "label": "cryptography",
-     "popularity": 321292014.0,
+     "popularity": 331681488.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1628,7 +1628,7 @@
      "key": "pypi/setuptools",
      "name": "setuptools",
      "label": "setuptools",
-     "popularity": 244794629.0,
+     "popularity": 250866304.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1639,7 +1639,7 @@
      "key": "pypi/pyyaml",
      "name": "pyyaml",
      "label": "pyyaml",
-     "popularity": 324135802.0,
+     "popularity": 332363469.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1650,7 +1650,7 @@
      "key": "pypi/pydantic",
      "name": "pydantic",
      "label": "pydantic",
-     "popularity": 286626251.0,
+     "popularity": 294512011.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1661,7 +1661,7 @@
      "key": "pypi/numpy",
      "name": "numpy",
      "label": "numpy",
-     "popularity": 271064012.0,
+     "popularity": 273980621.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1672,7 +1672,7 @@
      "key": "pypi/pandas",
      "name": "pandas",
      "label": "pandas",
-     "popularity": 171139204.0,
+     "popularity": 173315238.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1683,7 +1683,7 @@
      "key": "pypi/jinja2",
      "name": "jinja2",
      "label": "jinja2",
-     "popularity": 157993776.0,
+     "popularity": 162097863.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1694,7 +1694,7 @@
      "key": "pypi/starlette",
      "name": "starlette",
      "label": "starlette",
-     "popularity": 172936109.0,
+     "popularity": 178345681.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1705,7 +1705,7 @@
      "key": "pypi/uvicorn",
      "name": "uvicorn",
      "label": "uvicorn",
-     "popularity": 172749164.0,
+     "popularity": 179132545.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1716,7 +1716,7 @@
      "key": "pypi/httpx",
      "name": "httpx",
      "label": "httpx",
-     "popularity": 210796478.0,
+     "popularity": 218073771.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1727,7 +1727,7 @@
      "key": "pypi/aiohttp",
      "name": "aiohttp",
      "label": "aiohttp",
-     "popularity": 128285467.0,
+     "popularity": 131558112.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1756,7 +1756,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00704,
-       "epss_percentile": 0.54692
+       "epss_percentile": 0.54699
       },
       {
        "id": "GHSA-5rmc-48h2-hvcm",
@@ -1781,7 +1781,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00612,
-       "epss_percentile": 0.50784
+       "epss_percentile": 0.50769
       },
       {
        "id": "GHSA-pw86-h8fm-j323",
@@ -1806,7 +1806,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00704,
-       "epss_percentile": 0.54692
+       "epss_percentile": 0.54699
       },
       {
        "id": "GHSA-28qf-cpwq-vmc2",
@@ -1831,7 +1831,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00585,
-       "epss_percentile": 0.494
+       "epss_percentile": 0.49379
       },
       {
        "id": "GHSA-5pv8-vvhc-h7jv",
@@ -1856,7 +1856,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00517,
-       "epss_percentile": 0.45504
+       "epss_percentile": 0.45477
       },
       {
        "id": "GHSA-24c4-3p7v-29cm",
@@ -1881,7 +1881,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00808,
-       "epss_percentile": 0.58143
+       "epss_percentile": 0.58166
       },
       {
        "id": "GHSA-3rp8-rxj8-mvjw",
@@ -1906,7 +1906,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00585,
-       "epss_percentile": 0.49399
+       "epss_percentile": 0.49378
       },
       {
        "id": "GHSA-xgw8-8ccx-rmqh",
@@ -1931,7 +1931,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00704,
-       "epss_percentile": 0.54692
+       "epss_percentile": 0.54698
       },
       {
        "id": "GHSA-jm3w-gw2p-xjfj",
@@ -1956,7 +1956,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00719,
-       "epss_percentile": 0.55244
+       "epss_percentile": 0.5525
       },
       {
        "id": "PYSEC-2026-4389",
@@ -1981,7 +1981,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00489,
-       "epss_percentile": 0.43703
+       "epss_percentile": 0.43669
       }
      ]
     },
@@ -1989,7 +1989,7 @@
      "key": "pypi/pillow",
      "name": "pillow",
      "label": "pillow",
-     "popularity": 165650743.0,
+     "popularity": 167863152.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -2018,7 +2018,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00488,
-       "epss_percentile": 0.43678
+       "epss_percentile": 0.43644
       },
       {
        "id": "GHSA-xcvg-w56q-r89m",
@@ -2043,7 +2043,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00477,
-       "epss_percentile": 0.42902
+       "epss_percentile": 0.42872
       },
       {
        "id": "PYSEC-2026-4363",
@@ -2069,7 +2069,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00638,
-       "epss_percentile": 0.52016
+       "epss_percentile": 0.52008
       }
      ]
     },
@@ -2077,7 +2077,7 @@
      "key": "pypi/pyjwt",
      "name": "pyjwt",
      "label": "pyjwt",
-     "popularity": 171372226.0,
+     "popularity": 177291981.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -2088,7 +2088,7 @@
      "key": "pypi/sqlalchemy",
      "name": "sqlalchemy",
      "label": "sqlalchemy",
-     "popularity": 104248657.0,
+     "popularity": 106894932.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -2099,7 +2099,7 @@
      "key": "pypi/lxml",
      "name": "lxml",
      "label": "lxml",
-     "popularity": 103164264.0,
+     "popularity": 106721603.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -2110,7 +2110,7 @@
      "key": "pypi/protobuf",
      "name": "protobuf",
      "label": "protobuf",
-     "popularity": 180618625.0,
+     "popularity": 185339968.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -2121,7 +2121,7 @@
      "key": "pypi/transformers",
      "name": "transformers",
      "label": "transformers",
-     "popularity": 27273898.0,
+     "popularity": 27676987.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -2132,7 +2132,7 @@
      "key": "pypi/torch",
      "name": "torch",
      "label": "torch",
-     "popularity": 12468893.0,
+     "popularity": 12679845.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -2392,7 +2392,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.013,
-       "epss_percentile": 0.71393
+       "epss_percentile": 0.71422
       },
       {
        "id": "GHSA-7phj-vgxq-r67h",
@@ -2419,7 +2419,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00247,
-       "epss_percentile": 0.17112
+       "epss_percentile": 0.17047
       },
       {
        "id": "GHSA-8w29-6cjc-h6w4",
@@ -2443,7 +2443,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00619,
-       "epss_percentile": 0.51124
+       "epss_percentile": 0.51111
       },
       {
        "id": "GHSA-wr8v-9x5q-ggcm",
@@ -2470,7 +2470,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.013,
-       "epss_percentile": 0.71393
+       "epss_percentile": 0.71422
       },
       {
        "id": "GHSA-r3qf-p3jm-8h4p",
@@ -2495,7 +2495,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01279,
-       "epss_percentile": 0.70945
+       "epss_percentile": 0.70974
       },
       {
        "id": "GHSA-67wp-ghc2-fw2g",
@@ -2523,7 +2523,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00758,
-       "epss_percentile": 0.5657
+       "epss_percentile": 0.56587
       },
       {
        "id": "GHSA-6vjv-7wm8-p67r",
@@ -2547,7 +2547,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00829,
-       "epss_percentile": 0.58787
+       "epss_percentile": 0.58811
       },
       {
        "id": "GHSA-5h82-77p6-2wp3",
@@ -2571,7 +2571,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01076,
-       "epss_percentile": 0.6607
+       "epss_percentile": 0.661
       },
       {
        "id": "GHSA-xw2x-23jm-j582",
@@ -2595,7 +2595,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00345,
-       "epss_percentile": 0.3001
+       "epss_percentile": 0.29977
       },
       {
        "id": "GHSA-6527-9fp8-r4x6",
@@ -2619,7 +2619,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01076,
-       "epss_percentile": 0.6607
+       "epss_percentile": 0.661
       },
       {
        "id": "GHSA-m28h-pj36-4364",
@@ -2643,7 +2643,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01076,
-       "epss_percentile": 0.6607
+       "epss_percentile": 0.66099
       },
       {
        "id": "GHSA-x33c-w48q-qrgc",
@@ -2670,7 +2670,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01279,
-       "epss_percentile": 0.70944
+       "epss_percentile": 0.70974
       },
       {
        "id": "GHSA-xhj5-c3g8-pfj8",
@@ -2697,7 +2697,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00637,
-       "epss_percentile": 0.51975
+       "epss_percentile": 0.51965
       }
      ]
     },
@@ -2736,7 +2736,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00949,
-       "epss_percentile": 0.62379
+       "epss_percentile": 0.6241
       },
       {
        "id": "GHSA-xf35-v9jh-g65w",
@@ -2763,7 +2763,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00949,
-       "epss_percentile": 0.62379
+       "epss_percentile": 0.6241
       },
       {
        "id": "GHSA-fpxj-5c99-g7vj",
@@ -2790,7 +2790,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01492,
-       "epss_percentile": 0.74991
+       "epss_percentile": 0.75018
       },
       {
        "id": "GHSA-r8h3-p8p6-ggp7",
@@ -2817,7 +2817,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00894,
-       "epss_percentile": 0.60683
+       "epss_percentile": 0.60712
       },
       {
        "id": "GHSA-3cgx-w6gm-fqrx",
@@ -2844,7 +2844,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00894,
-       "epss_percentile": 0.60683
+       "epss_percentile": 0.60712
       },
       {
        "id": "GHSA-3g4v-f5gv-c7xf",
@@ -2871,7 +2871,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01279,
-       "epss_percentile": 0.70945
+       "epss_percentile": 0.70973
       },
       {
        "id": "GHSA-cpw3-h88j-9f6x",
@@ -2895,7 +2895,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01169,
-       "epss_percentile": 0.68427
+       "epss_percentile": 0.68455
       }
      ]
     },
@@ -2953,7 +2953,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01169,
-       "epss_percentile": 0.68427
+       "epss_percentile": 0.68455
       }
      ]
     },
@@ -3070,7 +3070,7 @@
      "key": "crates/axum",
      "name": "axum",
      "label": "axum",
-     "popularity": 188072637.0,
+     "popularity": 189814058.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": 3.6,
      "worst_7d": "NONE",
@@ -3081,7 +3081,7 @@
      "key": "crates/deno",
      "name": "deno",
      "label": "Deno",
-     "popularity": 2435.0,
+     "popularity": 2437.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": 4.0,
      "worst_7d": "NONE",
@@ -3092,7 +3092,7 @@
      "key": "crates/tokio",
      "name": "tokio",
      "label": "tokio",
-     "popularity": 346254694.0,
+     "popularity": 349221075.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3103,7 +3103,7 @@
      "key": "crates/hyper",
      "name": "hyper",
      "label": "hyper",
-     "popularity": 322639559.0,
+     "popularity": 325451802.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3114,7 +3114,7 @@
      "key": "crates/reqwest",
      "name": "reqwest",
      "label": "reqwest",
-     "popularity": 298791306.0,
+     "popularity": 301257543.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3125,7 +3125,7 @@
      "key": "crates/h2",
      "name": "h2",
      "label": "h2",
-     "popularity": 252361576.0,
+     "popularity": 254453910.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3136,7 +3136,7 @@
      "key": "crates/rustls",
      "name": "rustls",
      "label": "rustls",
-     "popularity": 319319446.0,
+     "popularity": 321999658.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3147,7 +3147,7 @@
      "key": "crates/openssl",
      "name": "openssl",
      "label": "openssl",
-     "popularity": 94697275.0,
+     "popularity": 95394584.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3158,7 +3158,7 @@
      "key": "crates/ring",
      "name": "ring",
      "label": "ring",
-     "popularity": 263197775.0,
+     "popularity": 265503352.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3169,7 +3169,7 @@
      "key": "crates/serde_json",
      "name": "serde_json",
      "label": "serde_json",
-     "popularity": 488964922.0,
+     "popularity": 492649458.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3180,7 +3180,7 @@
      "key": "crates/regex",
      "name": "regex",
      "label": "regex",
-     "popularity": 368851602.0,
+     "popularity": 371858760.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3191,7 +3191,7 @@
      "key": "crates/url",
      "name": "url",
      "label": "url",
-     "popularity": 302055748.0,
+     "popularity": 304806024.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3225,7 +3225,7 @@
      "key": "crates/sqlx",
      "name": "sqlx",
      "label": "sqlx",
-     "popularity": 65585970.0,
+     "popularity": 66134008.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3236,7 +3236,7 @@
      "key": "crates/zip",
      "name": "zip",
      "label": "zip",
-     "popularity": 118306521.0,
+     "popularity": 119246851.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3257,12 +3257,111 @@
      "key": "packagist/laravel/framework",
      "name": "laravel/framework",
      "label": "Laravel",
-     "popularity": 30648412.0,
+     "popularity": 30790662.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": 7.6,
      "worst_7d": "HIGH",
      "worst_30d": "HIGH",
      "vulns": [
+      {
+       "id": "GHSA-c25c-x5r7-2v5m",
+       "aliases": [
+        "CVE-2026-142610"
+       ],
+       "cves": [
+        "CVE-2026-142610"
+       ],
+       "published": "2026-12-04T00:07:19Z",
+       "summary": "Laravel: Numeric validation can exhaust resources via extreme exponent input",
+       "severity": "HIGH",
+       "severity_source": "GitHub Advisory",
+       "cvss": 7.5,
+       "cvss_source": "advisory",
+       "fixed": [
+        "12.74.0",
+        "13.44.1"
+       ],
+       "url": "https://osv.dev/vulnerability/GHSA-c25c-x5r7-2v5m",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00677,
+       "epss_percentile": 0.53676
+      },
+      {
+       "id": "GHSA-ww2c-pqp9-rvrq",
+       "aliases": [
+        "CVE-2026-142622"
+       ],
+       "cves": [
+        "CVE-2026-142622"
+       ],
+       "published": "2026-12-03T23:03:14Z",
+       "summary": "Laravel: Cross-Origin Auth Token Leakage Through Broadcasting JSONP Callback",
+       "severity": "LOW",
+       "severity_source": "GitHub Advisory",
+       "cvss": 3.1,
+       "cvss_source": "advisory",
+       "fixed": [
+        "12.53.0"
+       ],
+       "url": "https://osv.dev/vulnerability/GHSA-ww2c-pqp9-rvrq",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00222,
+       "epss_percentile": 0.13642
+      },
+      {
+       "id": "GHSA-ch34-gjmh-c4hp",
+       "aliases": [
+        "CVE-2026-142637"
+       ],
+       "cves": [
+        "CVE-2026-142637"
+       ],
+       "published": "2026-12-03T23:00:40Z",
+       "summary": "Laravel: Fluent Rule::exists() and Rule::unique() where() values can be interpreted as reserved predicates instead of literal values",
+       "severity": "MEDIUM",
+       "severity_source": "GitHub Advisory",
+       "cvss": 4.8,
+       "cvss_source": "advisory",
+       "fixed": [
+        "13.43.0",
+        "12.73.0"
+       ],
+       "url": "https://osv.dev/vulnerability/GHSA-ch34-gjmh-c4hp",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00327,
+       "epss_percentile": 0.27838
+      },
+      {
+       "id": "GHSA-h84h-g58v-xg2h",
+       "aliases": [
+        "CVE-2026-142644"
+       ],
+       "cves": [
+        "CVE-2026-142644"
+       ],
+       "published": "2026-12-03T21:08:03Z",
+       "summary": "Laravel: Quadratic regex backtracking in the decimal validation rule can cause denial of service",
+       "severity": "MEDIUM",
+       "severity_source": "GitHub Advisory",
+       "cvss": 5.3,
+       "cvss_source": "advisory",
+       "fixed": [
+        "13.43.0",
+        "12.73.0"
+       ],
+       "url": "https://osv.dev/vulnerability/GHSA-h84h-g58v-xg2h",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.0059,
+       "epss_percentile": 0.49649
+      },
       {
        "id": "GHSA-h2hg-mfj4-rg7q",
        "aliases": [
@@ -3285,8 +3384,8 @@
        "malicious": false,
        "kev": false,
        "kev_date_added": null,
-       "epss": 0.00459,
-       "epss_percentile": 0.41578
+       "epss": 0.0062,
+       "epss_percentile": 0.51178
       },
       {
        "id": "GHSA-wwq3-m3j5-wv66",
@@ -3311,7 +3410,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0044,
-       "epss_percentile": 0.40035
+       "epss_percentile": 0.39996
       },
       {
        "id": "GHSA-f3ph-5p6j-34xr",
@@ -3336,7 +3435,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00396,
-       "epss_percentile": 0.3591
+       "epss_percentile": 0.35872
       },
       {
        "id": "GHSA-cgwv-q695-mj8g",
@@ -3361,7 +3460,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0053,
-       "epss_percentile": 0.4634
+       "epss_percentile": 0.46319
       },
       {
        "id": "GHSA-hv67-wfqj-w9xv",
@@ -3386,7 +3485,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00299,
-       "epss_percentile": 0.24342
+       "epss_percentile": 0.24293
       },
       {
        "id": "GHSA-hxc4-wvjf-r59p",
@@ -3411,7 +3510,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00427,
-       "epss_percentile": 0.38945
+       "epss_percentile": 0.38907
       },
       {
        "id": "GHSA-9966-43cq-4mpr",
@@ -3436,7 +3535,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00292,
-       "epss_percentile": 0.23468
+       "epss_percentile": 0.23419
       },
       {
        "id": "GHSA-gvpq-g4gw-8p4x",
@@ -3460,8 +3559,8 @@
        "malicious": false,
        "kev": false,
        "kev_date_added": null,
-       "epss": 0.00467,
-       "epss_percentile": 0.42149
+       "epss": 0.00585,
+       "epss_percentile": 0.49391
       },
       {
        "id": "GHSA-cvfq-f547-rv2g",
@@ -3486,7 +3585,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00538,
-       "epss_percentile": 0.46813
+       "epss_percentile": 0.46797
       },
       {
        "id": "GHSA-hmj2-jgmw-v4m4",
@@ -3510,8 +3609,8 @@
        "malicious": false,
        "kev": false,
        "kev_date_added": null,
-       "epss": 0.0051,
-       "epss_percentile": 0.45109
+       "epss": 0.00689,
+       "epss_percentile": 0.54176
       },
       {
        "id": "GHSA-559m-v249-7qw2",
@@ -3536,7 +3635,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00206,
-       "epss_percentile": 0.11204
+       "epss_percentile": 0.11201
       },
       {
        "id": "GHSA-5xc4-gpwg-p8wq",
@@ -3561,7 +3660,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00354,
-       "epss_percentile": 0.31206
+       "epss_percentile": 0.31179
       },
       {
        "id": "GHSA-6pxv-c29g-cc5h",
@@ -3586,7 +3685,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00458,
-       "epss_percentile": 0.41492
+       "epss_percentile": 0.41461
       },
       {
        "id": "GHSA-vfxr-r8f8-gfmp",
@@ -3610,7 +3709,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00424,
-       "epss_percentile": 0.3869
+       "epss_percentile": 0.38651
       },
       {
        "id": "GHSA-v5ch-g375-82r6",
@@ -3635,7 +3734,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00384,
-       "epss_percentile": 0.34681
+       "epss_percentile": 0.3465
       },
       {
        "id": "GHSA-6rv8-qj5v-p8ch",
@@ -3660,7 +3759,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00384,
-       "epss_percentile": 0.34681
+       "epss_percentile": 0.3465
       },
       {
        "id": "GHSA-cq3g-fj94-c8p3",
@@ -3685,7 +3784,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00426,
-       "epss_percentile": 0.38819
+       "epss_percentile": 0.3878
       },
       {
        "id": "GHSA-8h64-cpq2-9h2g",
@@ -3710,7 +3809,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00643,
-       "epss_percentile": 0.52243
+       "epss_percentile": 0.52233
       },
       {
        "id": "GHSA-63hm-g96r-2m2q",
@@ -3735,7 +3834,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00704,
-       "epss_percentile": 0.54672
+       "epss_percentile": 0.54679
       }
      ]
     },
@@ -3743,7 +3842,7 @@
      "key": "packagist/symfony/http-kernel",
      "name": "symfony/http-kernel",
      "label": "Symfony",
-     "popularity": 38216526.0,
+     "popularity": 38267199.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": 4.0,
      "worst_7d": "HIGH",
@@ -3774,7 +3873,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00272,
-       "epss_percentile": 0.20963
+       "epss_percentile": 0.20897
       },
       {
        "id": "GHSA-8f57-m8wj-x65w",
@@ -3801,7 +3900,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00337,
-       "epss_percentile": 0.29081
+       "epss_percentile": 0.29048
       },
       {
        "id": "GHSA-q8jq-xrf4-v5j8",
@@ -3827,7 +3926,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00239,
-       "epss_percentile": 0.16097
+       "epss_percentile": 0.16037
       },
       {
        "id": "GHSA-c76g-9c4c-gxrw",
@@ -3853,7 +3952,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00262,
-       "epss_percentile": 0.19281
+       "epss_percentile": 0.19216
       },
       {
        "id": "GHSA-wm2w-4mgj-vw33",
@@ -3879,7 +3978,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0085,
-       "epss_percentile": 0.59402
+       "epss_percentile": 0.5943
       },
       {
        "id": "GHSA-5w3m-mfwg-9f8r",
@@ -3906,7 +4005,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00322,
-       "epss_percentile": 0.2722
+       "epss_percentile": 0.2718
       },
       {
        "id": "GHSA-4qpf-57w4-m3wc",
@@ -3933,7 +4032,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00207,
-       "epss_percentile": 0.11429
+       "epss_percentile": 0.11417
       },
       {
        "id": "GHSA-gq53-v8w2-gjhj",
@@ -3960,7 +4059,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00393,
-       "epss_percentile": 0.35603
+       "epss_percentile": 0.35567
       },
       {
        "id": "GHSA-hqp2-7rr8-hf26",
@@ -3988,7 +4087,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00327,
-       "epss_percentile": 0.27884
+       "epss_percentile": 0.27846
       },
       {
        "id": "GHSA-wg5q-m2ww-f3c9",
@@ -4015,7 +4114,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00233,
-       "epss_percentile": 0.15237
+       "epss_percentile": 0.15174
       },
       {
        "id": "GHSA-c7hm-wqwp-f9v8",
@@ -4042,7 +4141,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00228,
-       "epss_percentile": 0.14552
+       "epss_percentile": 0.14491
       },
       {
        "id": "GHSA-h38r-xrmh-cwhr",
@@ -4069,7 +4168,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00542,
-       "epss_percentile": 0.47084
+       "epss_percentile": 0.47065
       },
       {
        "id": "GHSA-xqw3-x93m-887x",
@@ -4096,7 +4195,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00472,
-       "epss_percentile": 0.42468
+       "epss_percentile": 0.42436
       }
      ]
     },
@@ -4104,10 +4203,10 @@
      "key": "packagist/drupal/core",
      "name": "drupal/core",
      "label": "Drupal core",
-     "popularity": 1869156.0,
+     "popularity": 1878441.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": 2.0,
-     "worst_7d": "CRITICAL",
+     "worst_7d": "NONE",
      "worst_30d": "CRITICAL",
      "vulns": [
       {
@@ -4135,7 +4234,7 @@
        "kev": true,
        "kev_date_added": "2026-11-27",
        "epss": 0.05559,
-       "epss_percentile": 0.93058
+       "epss_percentile": 0.93067
       },
       {
        "id": "DRUPAL-CORE-2026-018",
@@ -4161,7 +4260,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00656,
-       "epss_percentile": 0.52833
+       "epss_percentile": 0.52829
       },
       {
        "id": "DRUPAL-CORE-2026-017",
@@ -4187,8 +4286,8 @@
        "malicious": false,
        "kev": true,
        "kev_date_added": "2026-11-24",
-       "epss": 0.14544,
-       "epss_percentile": 0.9674
+       "epss": 0.14952,
+       "epss_percentile": 0.96807
       }
      ]
     },
@@ -4196,7 +4295,7 @@
      "key": "packagist/guzzlehttp/guzzle",
      "name": "guzzlehttp/guzzle",
      "label": "Guzzle",
-     "popularity": 42767510.0,
+     "popularity": 41902897.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4207,7 +4306,7 @@
      "key": "packagist/guzzlehttp/psr7",
      "name": "guzzlehttp/psr7",
      "label": "guzzle/psr7",
-     "popularity": 43050855.0,
+     "popularity": 44092620.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4218,7 +4317,7 @@
      "key": "packagist/monolog/monolog",
      "name": "monolog/monolog",
      "label": "Monolog",
-     "popularity": 39292920.0,
+     "popularity": 40379385.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4229,7 +4328,7 @@
      "key": "packagist/twig/twig",
      "name": "twig/twig",
      "label": "Twig",
-     "popularity": 15366585.0,
+     "popularity": 15342274.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4240,7 +4339,7 @@
      "key": "packagist/phpunit/phpunit",
      "name": "phpunit/phpunit",
      "label": "PHPUnit",
-     "popularity": 37395708.0,
+     "popularity": 36791722.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4251,7 +4350,7 @@
      "key": "packagist/league/flysystem",
      "name": "league/flysystem",
      "label": "Flysystem",
-     "popularity": 34755612.0,
+     "popularity": 34672094.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4262,7 +4361,7 @@
      "key": "packagist/league/commonmark",
      "name": "league/commonmark",
      "label": "CommonMark",
-     "popularity": 32191490.0,
+     "popularity": 32056283.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4273,7 +4372,7 @@
      "key": "packagist/nesbot/carbon",
      "name": "nesbot/carbon",
      "label": "Carbon",
-     "popularity": 34622962.0,
+     "popularity": 34057538.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4284,7 +4383,7 @@
      "key": "packagist/phpmailer/phpmailer",
      "name": "phpmailer/phpmailer",
      "label": "PHPMailer",
-     "popularity": 5052573.0,
+     "popularity": 4972988.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4295,7 +4394,7 @@
      "key": "packagist/firebase/php-jwt",
      "name": "firebase/php-jwt",
      "label": "php-jwt",
-     "popularity": 26718554.0,
+     "popularity": 27485826.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4306,7 +4405,7 @@
      "key": "packagist/phpseclib/phpseclib",
      "name": "phpseclib/phpseclib",
      "label": "phpseclib",
-     "popularity": 23740669.0,
+     "popularity": 23540661.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4357,7 +4456,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00479,
-       "epss_percentile": 0.4302
+       "epss_percentile": 0.42989
       }
      ]
     },
@@ -4449,7 +4548,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00494,
-       "epss_percentile": 0.44078
+       "epss_percentile": 0.44047
       },
       {
        "id": "GO-2026-6875",
@@ -4474,7 +4573,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00212,
-       "epss_percentile": 0.12247
+       "epss_percentile": 0.12207
       },
       {
        "id": "GO-2026-6873",
@@ -4499,7 +4598,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00501,
-       "epss_percentile": 0.44549
+       "epss_percentile": 0.4452
       },
       {
        "id": "GO-2026-6879",
@@ -4524,7 +4623,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00183,
-       "epss_percentile": 0.0817
+       "epss_percentile": 0.08181
       },
       {
        "id": "GO-2026-6885",
@@ -4549,7 +4648,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00399,
-       "epss_percentile": 0.36301
+       "epss_percentile": 0.36263
       },
       {
        "id": "GO-2026-6883",
@@ -4574,7 +4673,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00247,
-       "epss_percentile": 0.17065
+       "epss_percentile": 0.16999
       },
       {
        "id": "GO-2026-6877",
@@ -4599,7 +4698,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00184,
-       "epss_percentile": 0.08326
+       "epss_percentile": 0.08337
       },
       {
        "id": "GO-2026-6876",
@@ -4624,7 +4723,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00292,
-       "epss_percentile": 0.23487
+       "epss_percentile": 0.23438
       },
       {
        "id": "GO-2026-6878",
@@ -4649,7 +4748,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00269,
-       "epss_percentile": 0.20321
+       "epss_percentile": 0.20256
       },
       {
        "id": "GO-2026-6881",
@@ -4674,7 +4773,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00546,
-       "epss_percentile": 0.47262
+       "epss_percentile": 0.47243
       },
       {
        "id": "GO-2026-6840",
@@ -4699,7 +4798,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00454,
-       "epss_percentile": 0.41152
+       "epss_percentile": 0.41119
       },
       {
        "id": "GO-2026-6839",
@@ -4724,7 +4823,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00519,
-       "epss_percentile": 0.45674
+       "epss_percentile": 0.45646
       },
       {
        "id": "GO-2026-6842",
@@ -4749,7 +4848,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00454,
-       "epss_percentile": 0.41152
+       "epss_percentile": 0.41121
       },
       {
        "id": "GO-2026-6838",
@@ -4774,7 +4873,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00378,
-       "epss_percentile": 0.33857
+       "epss_percentile": 0.33824
       }
      ]
     },
@@ -4811,7 +4910,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00159,
-       "epss_percentile": 0.05282
+       "epss_percentile": 0.05271
       }
      ]
     },
@@ -4920,7 +5019,7 @@
      "key": "rubygems/rails",
      "name": "rails",
      "label": "Ruby on Rails",
-     "popularity": 826471994.0,
+     "popularity": 827004075.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": 5.7,
      "worst_7d": "NONE",
@@ -4949,7 +5048,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00732,
-       "epss_percentile": 0.55677
+       "epss_percentile": 0.55687
       },
       {
        "id": "GHSA-rwvh-fw6r-pwvp",
@@ -4974,7 +5073,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00435,
-       "epss_percentile": 0.39604
+       "epss_percentile": 0.39566
       },
       {
        "id": "GHSA-x6mj-8jx9-qhqv",
@@ -4999,7 +5098,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00512,
-       "epss_percentile": 0.45202
+       "epss_percentile": 0.45174
       },
       {
        "id": "GHSA-v6rj-xm57-3p59",
@@ -5024,7 +5123,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00362,
-       "epss_percentile": 0.32057
+       "epss_percentile": 0.32027
       },
       {
        "id": "GHSA-rq8q-p985-fjq7",
@@ -5049,7 +5148,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00314,
-       "epss_percentile": 0.26238
+       "epss_percentile": 0.26196
       },
       {
        "id": "GHSA-2p2f-4rq4-gjwc",
@@ -5074,7 +5173,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00357,
-       "epss_percentile": 0.31462
+       "epss_percentile": 0.31432
       },
       {
        "id": "GHSA-3w93-6hmw-whh4",
@@ -5099,7 +5198,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00155,
-       "epss_percentile": 0.04838
+       "epss_percentile": 0.04821
       },
       {
        "id": "GHSA-wm3x-v3qw-4jh3",
@@ -5124,7 +5223,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00625,
-       "epss_percentile": 0.5142
+       "epss_percentile": 0.51408
       },
       {
        "id": "GHSA-68p9-83h6-5wpj",
@@ -5149,7 +5248,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00269,
-       "epss_percentile": 0.20408
+       "epss_percentile": 0.20344
       },
       {
        "id": "GHSA-3f4q-8x5m-76v8",
@@ -5174,7 +5273,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00341,
-       "epss_percentile": 0.2959
+       "epss_percentile": 0.29555
       },
       {
        "id": "GHSA-v924-7rp8-4mxh",
@@ -5199,7 +5298,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00513,
-       "epss_percentile": 0.45266
+       "epss_percentile": 0.45238
       },
       {
        "id": "GHSA-hfr4-8rjc-97m2",
@@ -5224,7 +5323,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00472,
-       "epss_percentile": 0.42507
+       "epss_percentile": 0.42477
       },
       {
        "id": "GHSA-8474-xrp6-wh69",
@@ -5249,7 +5348,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01144,
-       "epss_percentile": 0.67762
+       "epss_percentile": 0.67792
       },
       {
        "id": "GHSA-p2pm-g2h6-7j5j",
@@ -5274,7 +5373,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00611,
-       "epss_percentile": 0.50762
+       "epss_percentile": 0.50746
       },
       {
        "id": "GHSA-2w9f-fxwj-w2qf",
@@ -5298,7 +5397,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00332,
-       "epss_percentile": 0.28419
+       "epss_percentile": 0.28383
       },
       {
        "id": "GHSA-r9jg-fmfx-2gv6",
@@ -5323,7 +5422,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00523,
-       "epss_percentile": 0.45885
+       "epss_percentile": 0.45855
       },
       {
        "id": "GHSA-gmj8-hvj3-49mw",
@@ -5348,7 +5447,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00166,
-       "epss_percentile": 0.06146
+       "epss_percentile": 0.06135
       },
       {
        "id": "GHSA-4v2w-w6g6-f8f8",
@@ -5373,7 +5472,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00445,
-       "epss_percentile": 0.40472
+       "epss_percentile": 0.40433
       },
       {
        "id": "GHSA-2gff-2mmg-m73p",
@@ -5397,7 +5496,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00367,
-       "epss_percentile": 0.32604
+       "epss_percentile": 0.32581
       },
       {
        "id": "GHSA-2586-8ghr-69fj",
@@ -5422,7 +5521,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0031,
-       "epss_percentile": 0.25721
+       "epss_percentile": 0.25679
       }
      ]
     },
@@ -5430,12 +5529,89 @@
      "key": "rubygems/rack",
      "name": "rack",
      "label": "rack",
-     "popularity": 1406024967.0,
+     "popularity": 1406764147.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
-     "worst_7d": "MEDIUM",
+     "worst_7d": "HIGH",
      "worst_30d": "HIGH",
      "vulns": [
+      {
+       "id": "GHSA-58mf-c3jj-277p",
+       "aliases": [
+        "CVE-2026-142592"
+       ],
+       "cves": [
+        "CVE-2026-142592"
+       ],
+       "published": "2026-12-03T23:55:28Z",
+       "summary": "Rack: Multipart parser searches the load path for every unknown part `charset`, allowing denial of service via CPU exhaustion",
+       "severity": "HIGH",
+       "severity_source": "GitHub Advisory",
+       "cvss": 7.5,
+       "cvss_source": "advisory",
+       "fixed": [
+        "3.1.24",
+        "3.2.9"
+       ],
+       "url": "https://osv.dev/vulnerability/GHSA-58mf-c3jj-277p",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00644,
+       "epss_percentile": 0.52307
+      },
+      {
+       "id": "GHSA-f7cc-57h7-qrcg",
+       "aliases": [
+        "CVE-2026-142591"
+       ],
+       "cves": [
+        "CVE-2026-142591"
+       ],
+       "published": "2026-12-03T23:54:47Z",
+       "summary": "Rack: `Rack::QueryParser` separator pattern allocates ~48 bytes per space after `&`, allowing denial of service via memory amplification",
+       "severity": "MEDIUM",
+       "severity_source": "GitHub Advisory",
+       "cvss": 5.3,
+       "cvss_source": "advisory",
+       "fixed": [
+        "2.2.26",
+        "3.1.24",
+        "3.2.9"
+       ],
+       "url": "https://osv.dev/vulnerability/GHSA-f7cc-57h7-qrcg",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00607,
+       "epss_percentile": 0.50505
+      },
+      {
+       "id": "GHSA-mhj6-xc86-54m8",
+       "aliases": [
+        "CVE-2026-142593"
+       ],
+       "cves": [
+        "CVE-2026-142593"
+       ],
+       "published": "2026-12-03T23:44:42Z",
+       "summary": "Rack: `Rack::Directory` lists directories outside the root when `..` follows a symbolic link",
+       "severity": "MEDIUM",
+       "severity_source": "GitHub Advisory",
+       "cvss": 5.3,
+       "cvss_source": "advisory",
+       "fixed": [
+        "2.2.26",
+        "3.1.24",
+        "3.2.9"
+       ],
+       "url": "https://osv.dev/vulnerability/GHSA-mhj6-xc86-54m8",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00818,
+       "epss_percentile": 0.58493
+      },
       {
        "id": "GHSA-r243-pfwh-7rpx",
        "aliases": [
@@ -5460,7 +5636,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00568,
-       "epss_percentile": 0.48565
+       "epss_percentile": 0.48543
       },
       {
        "id": "GHSA-frgv-948x-h96g",
@@ -5486,7 +5662,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00477,
-       "epss_percentile": 0.42866
+       "epss_percentile": 0.42837
       },
       {
        "id": "GHSA-5v64-555j-wjxm",
@@ -5512,7 +5688,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00503,
-       "epss_percentile": 0.44658
+       "epss_percentile": 0.4463
       },
       {
        "id": "GHSA-p8x9-v4hv-2w4g",
@@ -5538,7 +5714,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00318,
-       "epss_percentile": 0.26711
+       "epss_percentile": 0.26669
       },
       {
        "id": "GHSA-2j8w-xcrc-x985",
@@ -5563,7 +5739,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00295,
-       "epss_percentile": 0.23785
+       "epss_percentile": 0.23734
       },
       {
        "id": "GHSA-wvg4-6p58-3gh3",
@@ -5589,7 +5765,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00332,
-       "epss_percentile": 0.285
+       "epss_percentile": 0.28464
       }
      ]
     },
@@ -5597,7 +5773,7 @@
      "key": "rubygems/nokogiri",
      "name": "nokogiri",
      "label": "nokogiri",
-     "popularity": 1314622276.0,
+     "popularity": 1315279079.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -5625,7 +5801,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00381,
-       "epss_percentile": 0.34213
+       "epss_percentile": 0.34181
       },
       {
        "id": "GHSA-3w22-6jfg-527w",
@@ -5649,7 +5825,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00155,
-       "epss_percentile": 0.04835
+       "epss_percentile": 0.04818
       },
       {
        "id": "GHSA-4p39-36wj-23h4",
@@ -5673,7 +5849,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00553,
-       "epss_percentile": 0.47693
+       "epss_percentile": 0.4767
       }
      ]
     },
@@ -5681,7 +5857,7 @@
      "key": "rubygems/puma",
      "name": "puma",
      "label": "puma",
-     "popularity": 639978378.0,
+     "popularity": 640478192.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -5692,7 +5868,7 @@
      "key": "rubygems/devise",
      "name": "devise",
      "label": "devise",
-     "popularity": 308721519.0,
+     "popularity": 308894156.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -5703,7 +5879,7 @@
      "key": "rubygems/sidekiq",
      "name": "sidekiq",
      "label": "sidekiq",
-     "popularity": 352439085.0,
+     "popularity": 352696137.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -5714,7 +5890,7 @@
      "key": "rubygems/faraday",
      "name": "faraday",
      "label": "faraday",
-     "popularity": 1314247807.0,
+     "popularity": 1314965177.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -5725,7 +5901,7 @@
      "key": "rubygems/net-imap",
      "name": "net-imap",
      "label": "net-imap",
-     "popularity": 414982165.0,
+     "popularity": 415423262.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -5746,7 +5922,7 @@
      "key": "hex/phoenix",
      "name": "phoenix",
      "label": "Phoenix",
-     "popularity": 612371.0,
+     "popularity": 619526.0,
      "popularity_source": "Hex downloads, last week",
      "survey": 2.5,
      "worst_7d": "NONE",
@@ -5778,7 +5954,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00815,
-       "epss_percentile": 0.58382
+       "epss_percentile": 0.58406
       },
       {
        "id": "EEF-CVE-2026-129344",
@@ -5806,7 +5982,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00968,
-       "epss_percentile": 0.62962
+       "epss_percentile": 0.62994
       }
      ]
     },
@@ -5814,7 +5990,7 @@
      "key": "hex/phoenix_live_view",
      "name": "phoenix_live_view",
      "label": "LiveView",
-     "popularity": 480276.0,
+     "popularity": 487579.0,
      "popularity_source": "Hex downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -5845,7 +6021,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00656,
-       "epss_percentile": 0.52796
+       "epss_percentile": 0.52791
       }
      ]
     },
@@ -5853,7 +6029,7 @@
      "key": "hex/plug",
      "name": "plug",
      "label": "plug",
-     "popularity": 722071.0,
+     "popularity": 729036.0,
      "popularity_source": "Hex downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -5882,7 +6058,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00562,
-       "epss_percentile": 0.48233
+       "epss_percentile": 0.48211
       }
      ]
     },
@@ -5890,44 +6066,18 @@
      "key": "hex/ecto",
      "name": "ecto",
      "label": "ecto",
-     "popularity": 591343.0,
+     "popularity": 608693.0,
      "popularity_source": "Hex downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
-     "worst_30d": "HIGH",
-     "vulns": [
-      {
-       "id": "EEF-CVE-2026-118391",
-       "aliases": [
-        "CVE-2026-118391",
-        "GHSA-cxjx-vmm2-qr8r"
-       ],
-       "cves": [
-        "CVE-2026-118391"
-       ],
-       "published": "2026-11-04T13:57:29Z",
-       "summary": "Unbounded query cache growth from interpolated JSON paths and splice lists in Ecto",
-       "severity": "HIGH",
-       "severity_source": "NVD",
-       "cvss": 8.9,
-       "cvss_source": "NVD",
-       "fixed": [
-        "3.14.3"
-       ],
-       "url": "https://osv.dev/vulnerability/EEF-CVE-2026-118391",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00619,
-       "epss_percentile": 0.51112
-      }
-     ]
+     "worst_30d": "NONE",
+     "vulns": []
     },
     {
      "key": "hex/cowboy",
      "name": "cowboy",
      "label": "cowboy",
-     "popularity": 374261.0,
+     "popularity": 391907.0,
      "popularity_source": "Hex downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -5955,7 +6105,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00659,
-       "epss_percentile": 0.52921
+       "epss_percentile": 0.5292
       },
       {
        "id": "EEF-CVE-2026-113431",
@@ -5979,7 +6129,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00512,
-       "epss_percentile": 0.4524
+       "epss_percentile": 0.45212
       }
      ]
     },
@@ -5987,7 +6137,7 @@
      "key": "hex/hackney",
      "name": "hackney",
      "label": "hackney",
-     "popularity": 280847.0,
+     "popularity": 289386.0,
      "popularity_source": "Hex downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -6011,7 +6161,7 @@
      "popularity": 1.0,
      "popularity_source": "fixed weight",
      "survey": null,
-     "worst_7d": "CRITICAL",
+     "worst_7d": "NONE",
      "worst_30d": "CRITICAL",
      "vulns": [
       {
@@ -6042,7 +6192,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00839,
-       "epss_percentile": 0.59072
+       "epss_percentile": 0.59098
       },
       {
        "id": "BIT-libphp-2026-129538",
@@ -6072,7 +6222,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.12818,
-       "epss_percentile": 0.96397
+       "epss_percentile": 0.96402
       },
       {
        "id": "BIT-libphp-2026-129506",
@@ -6102,7 +6252,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01938,
-       "epss_percentile": 0.80796
+       "epss_percentile": 0.80819
       },
       {
        "id": "BIT-libphp-2026-129501",
@@ -6130,7 +6280,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0065,
-       "epss_percentile": 0.52583
+       "epss_percentile": 0.52578
       },
       {
        "id": "BIT-libphp-2026-129496",
@@ -6160,7 +6310,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.11073,
-       "epss_percentile": 0.96034
+       "epss_percentile": 0.9604
       },
       {
        "id": "BIT-libphp-2026-129481",
@@ -6189,7 +6339,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.08638,
-       "epss_percentile": 0.95238
+       "epss_percentile": 0.95245
       },
       {
        "id": "BIT-libphp-2026-129474",
@@ -6216,7 +6366,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.21169,
-       "epss_percentile": 0.97647
+       "epss_percentile": 0.97649
       },
       {
        "id": "BIT-libphp-2026-129438",
@@ -6243,7 +6393,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00562,
-       "epss_percentile": 0.48185
+       "epss_percentile": 0.48165
       },
       {
        "id": "BIT-libphp-2026-129292",
@@ -6273,7 +6423,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0107,
-       "epss_percentile": 0.6594
+       "epss_percentile": 0.65969
       },
       {
        "id": "BIT-libphp-2026-129291",
@@ -6303,7 +6453,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01879,
-       "epss_percentile": 0.80133
+       "epss_percentile": 0.80156
       },
       {
        "id": "BIT-libphp-2026-129289",
@@ -6333,7 +6483,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.51133,
-       "epss_percentile": 0.98957
+       "epss_percentile": 0.98958
       },
       {
        "id": "BIT-libphp-2026-129182",
@@ -6360,7 +6510,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.2398,
-       "epss_percentile": 0.97889
+       "epss_percentile": 0.9789
       },
       {
        "id": "BIT-libphp-2026-128090",
@@ -6390,7 +6540,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00318,
-       "epss_percentile": 0.26783
+       "epss_percentile": 0.26742
       },
       {
        "id": "BIT-libphp-2026-128064",
@@ -6420,7 +6570,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.003,
-       "epss_percentile": 0.24458
+       "epss_percentile": 0.24408
       },
       {
        "id": "BIT-libphp-2026-127960",
@@ -6450,7 +6600,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00429,
-       "epss_percentile": 0.39104
+       "epss_percentile": 0.39064
       },
       {
        "id": "BIT-libphp-2026-126714",
@@ -6480,7 +6630,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.316,
-       "epss_percentile": 0.98328
+       "epss_percentile": 0.98331
       },
       {
        "id": "BIT-libphp-2026-115560",
@@ -6510,7 +6660,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.86584,
-       "epss_percentile": 0.99738
+       "epss_percentile": 0.99739
       }
      ]
     },
@@ -6521,7 +6671,7 @@
      "popularity": 1.0,
      "popularity_source": "fixed weight",
      "survey": 46.4,
-     "worst_7d": "HIGH",
+     "worst_7d": "NONE",
      "worst_30d": "HIGH",
      "vulns": [
       {
@@ -6548,7 +6698,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01076,
-       "epss_percentile": 0.66088
+       "epss_percentile": 0.66118
       },
       {
        "id": "BIT-node-2026-123877",
@@ -6575,7 +6725,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00285,
-       "epss_percentile": 0.22548
+       "epss_percentile": 0.22496
       },
       {
        "id": "BIT-node-2026-123875",
@@ -6602,7 +6752,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00575,
-       "epss_percentile": 0.4891
+       "epss_percentile": 0.48889
       },
       {
        "id": "BIT-node-2026-123874",
@@ -6628,7 +6778,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00684,
-       "epss_percentile": 0.53944
+       "epss_percentile": 0.53947
       },
       {
        "id": "BIT-node-2026-123872",
@@ -6655,7 +6805,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00435,
-       "epss_percentile": 0.39583
+       "epss_percentile": 0.39545
       },
       {
        "id": "BIT-node-2026-123871",
@@ -6682,7 +6832,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00218,
-       "epss_percentile": 0.13135
+       "epss_percentile": 0.13075
       },
       {
        "id": "BIT-node-2026-123868",
@@ -6708,7 +6858,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00524,
-       "epss_percentile": 0.45986
+       "epss_percentile": 0.45957
       },
       {
        "id": "BIT-node-2026-123867",
@@ -6735,7 +6885,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00174,
-       "epss_percentile": 0.07167
+       "epss_percentile": 0.07172
       },
       {
        "id": "BIT-node-2026-123866",
@@ -6762,7 +6912,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00593,
-       "epss_percentile": 0.49806
+       "epss_percentile": 0.49784
       },
       {
        "id": "BIT-node-2026-123865",
@@ -6789,7 +6939,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0068,
-       "epss_percentile": 0.53779
+       "epss_percentile": 0.53782
       },
       {
        "id": "BIT-node-2026-123864",
@@ -6816,7 +6966,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00402,
-       "epss_percentile": 0.36608
+       "epss_percentile": 0.36573
       },
       {
        "id": "BIT-node-2026-123863",
@@ -6842,7 +6992,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00567,
-       "epss_percentile": 0.48499
+       "epss_percentile": 0.48476
       },
       {
        "id": "BIT-node-2026-123862",
@@ -6869,7 +7019,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00185,
-       "epss_percentile": 0.08497
+       "epss_percentile": 0.08508
       },
       {
        "id": "BIT-node-2026-123829",
@@ -6896,7 +7046,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00165,
-       "epss_percentile": 0.05943
+       "epss_percentile": 0.05934
       },
       {
        "id": "BIT-node-2026-123828",
@@ -6922,7 +7072,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00757,
-       "epss_percentile": 0.56527
+       "epss_percentile": 0.56544
       }
      ]
     },
@@ -6933,7 +7083,7 @@
      "popularity": 1.0,
      "popularity_source": "fixed weight",
      "survey": null,
-     "worst_7d": "MEDIUM",
+     "worst_7d": "NONE",
      "worst_30d": "HIGH",
      "vulns": [
       {
@@ -6958,7 +7108,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0029,
-       "epss_percentile": 0.23229
+       "epss_percentile": 0.23178
       },
       {
        "id": "BIT-libpython-2026-16052",
@@ -6984,7 +7134,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00376,
-       "epss_percentile": 0.33706
+       "epss_percentile": 0.33673
       },
       {
        "id": "BIT-libpython-2026-124249",
@@ -7008,7 +7158,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00272,
-       "epss_percentile": 0.20926
+       "epss_percentile": 0.2086
       },
       {
        "id": "BIT-libpython-2026-115791",
@@ -7034,7 +7184,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00167,
-       "epss_percentile": 0.06242
+       "epss_percentile": 0.06235
       },
       {
        "id": "BIT-libpython-2026-115559",
@@ -7060,7 +7210,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00201,
-       "epss_percentile": 0.1054
+       "epss_percentile": 0.10547
       },
       {
        "id": "BIT-libpython-2026-119170",
@@ -7086,7 +7236,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0047,
-       "epss_percentile": 0.42325
+       "epss_percentile": 0.42292
       },
       {
        "id": "BIT-libpython-2026-116566",
@@ -7113,7 +7263,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00258,
-       "epss_percentile": 0.18699
+       "epss_percentile": 0.18629
       },
       {
        "id": "BIT-libpython-2026-103995",
@@ -7140,7 +7290,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00388,
-       "epss_percentile": 0.35114
+       "epss_percentile": 0.3508
       }
      ]
     },
@@ -7151,7 +7301,7 @@
      "popularity": 1.0,
      "popularity_source": "fixed weight",
      "survey": null,
-     "worst_7d": "HIGH",
+     "worst_7d": "NONE",
      "worst_30d": "HIGH",
      "vulns": [
       {
@@ -7184,7 +7334,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00168,
-       "epss_percentile": 0.06385
+       "epss_percentile": 0.06378
       },
       {
        "id": "BIT-java-2026-91484",
@@ -7210,8 +7360,8 @@
        "malicious": false,
        "kev": false,
        "kev_date_added": null,
-       "epss": 0.00111,
-       "epss_percentile": 0.01439
+       "epss": 0.00123,
+       "epss_percentile": 0.02248
       },
       {
        "id": "BIT-java-2026-91464",
@@ -7242,8 +7392,8 @@
        "malicious": false,
        "kev": false,
        "kev_date_added": null,
-       "epss": 0.00304,
-       "epss_percentile": 0.25025
+       "epss": 0.00337,
+       "epss_percentile": 0.28959
       },
       {
        "id": "BIT-java-2026-91463",
@@ -7275,7 +7425,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00227,
-       "epss_percentile": 0.14431
+       "epss_percentile": 0.1437
       },
       {
        "id": "BIT-java-2026-91462",
@@ -7307,7 +7457,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0028,
-       "epss_percentile": 0.21947
+       "epss_percentile": 0.21893
       },
       {
        "id": "BIT-java-2026-91461",
@@ -7339,7 +7489,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00187,
-       "epss_percentile": 0.08693
+       "epss_percentile": 0.08704
       },
       {
        "id": "BIT-java-2026-91453",
@@ -7371,7 +7521,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0029,
-       "epss_percentile": 0.23145
+       "epss_percentile": 0.23093
       },
       {
        "id": "BIT-java-2026-91452",
@@ -7403,7 +7553,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0029,
-       "epss_percentile": 0.23145
+       "epss_percentile": 0.23093
       },
       {
        "id": "BIT-java-2026-91451",
@@ -7434,7 +7584,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0029,
-       "epss_percentile": 0.23145
+       "epss_percentile": 0.23094
       },
       {
        "id": "BIT-java-2026-91418",
@@ -7466,7 +7616,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00411,
-       "epss_percentile": 0.37526
+       "epss_percentile": 0.37485
       },
       {
        "id": "BIT-java-2026-91417",
@@ -7493,7 +7643,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00306,
-       "epss_percentile": 0.25244
+       "epss_percentile": 0.25201
       },
       {
        "id": "BIT-java-2026-91415",
@@ -7525,7 +7675,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00249,
-       "epss_percentile": 0.17394
+       "epss_percentile": 0.17333
       },
       {
        "id": "BIT-java-2026-91411",
@@ -7553,7 +7703,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00267,
-       "epss_percentile": 0.20052
+       "epss_percentile": 0.19988
       },
       {
        "id": "BIT-java-2026-91410",
@@ -7584,7 +7734,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00306,
-       "epss_percentile": 0.25244
+       "epss_percentile": 0.25201
       },
       {
        "id": "BIT-java-2026-91409",
@@ -7610,7 +7760,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00379,
-       "epss_percentile": 0.34053
+       "epss_percentile": 0.3402
       },
       {
        "id": "BIT-java-2026-91402",
@@ -7637,7 +7787,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00243,
-       "epss_percentile": 0.16565
+       "epss_percentile": 0.16502
       },
       {
        "id": "BIT-java-2026-91400",
@@ -7668,8 +7818,8 @@
        "malicious": false,
        "kev": false,
        "kev_date_added": null,
-       "epss": 0.00292,
-       "epss_percentile": 0.23488
+       "epss": 0.00323,
+       "epss_percentile": 0.27331
       },
       {
        "id": "BIT-java-2026-91398",
@@ -7701,7 +7851,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0024,
-       "epss_percentile": 0.16233
+       "epss_percentile": 0.16173
       },
       {
        "id": "BIT-java-2026-91397",
@@ -7733,7 +7883,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00106,
-       "epss_percentile": 0.01184
+       "epss_percentile": 0.01178
       },
       {
        "id": "BIT-java-2026-91396",
@@ -7761,7 +7911,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00333,
-       "epss_percentile": 0.28541
+       "epss_percentile": 0.28505
       },
       {
        "id": "BIT-java-2026-91395",
@@ -7789,7 +7939,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00253,
-       "epss_percentile": 0.1796
+       "epss_percentile": 0.17896
       },
       {
        "id": "BIT-java-2026-91394",
@@ -7819,7 +7969,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00433,
-       "epss_percentile": 0.39455
+       "epss_percentile": 0.39416
       },
       {
        "id": "BIT-java-2026-91385",
@@ -7846,7 +7996,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00181,
-       "epss_percentile": 0.08006
+       "epss_percentile": 0.08013
       },
       {
        "id": "BIT-java-2026-91382",
@@ -7875,7 +8025,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00377,
-       "epss_percentile": 0.33775
+       "epss_percentile": 0.33742
       },
       {
        "id": "BIT-java-2026-91381",
@@ -7902,7 +8052,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00239,
-       "epss_percentile": 0.1602
+       "epss_percentile": 0.1596
       },
       {
        "id": "BIT-java-2026-91380",
@@ -7934,7 +8084,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00097,
-       "epss_percentile": 0.00756
+       "epss_percentile": 0.00753
       },
       {
        "id": "BIT-java-2026-91379",
@@ -7966,7 +8116,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00122,
-       "epss_percentile": 0.02148
+       "epss_percentile": 0.02144
       },
       {
        "id": "BIT-java-2026-91375",
@@ -7998,7 +8148,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00092,
-       "epss_percentile": 0.00535
+       "epss_percentile": 0.00534
       },
       {
        "id": "BIT-java-2026-91374",
@@ -8030,7 +8180,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00168,
-       "epss_percentile": 0.06385
+       "epss_percentile": 0.06378
       },
       {
        "id": "BIT-java-2026-91373",
@@ -8061,7 +8211,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00441,
-       "epss_percentile": 0.40113
+       "epss_percentile": 0.40074
       },
       {
        "id": "BIT-java-2026-91335",
@@ -8093,7 +8243,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0021,
-       "epss_percentile": 0.11786
+       "epss_percentile": 0.11744
       },
       {
        "id": "BIT-java-2026-91334",
@@ -8125,7 +8275,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00208,
-       "epss_percentile": 0.1157
+       "epss_percentile": 0.11558
       },
       {
        "id": "BIT-java-2026-91333",
@@ -8153,7 +8303,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00272,
-       "epss_percentile": 0.20903
+       "epss_percentile": 0.20838
       },
       {
        "id": "BIT-java-2026-91332",
@@ -8185,7 +8335,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0029,
-       "epss_percentile": 0.23144
+       "epss_percentile": 0.23093
       },
       {
        "id": "BIT-java-2026-87367",
@@ -8217,7 +8367,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00252,
-       "epss_percentile": 0.17777
+       "epss_percentile": 0.17714
       },
       {
        "id": "BIT-java-2026-87294",
@@ -8249,7 +8399,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00262,
-       "epss_percentile": 0.19271
+       "epss_percentile": 0.19206
       },
       {
        "id": "BIT-java-2026-87293",
@@ -8276,7 +8426,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00214,
-       "epss_percentile": 0.12495
+       "epss_percentile": 0.12458
       },
       {
        "id": "BIT-java-2026-87292",
@@ -8308,7 +8458,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00239,
-       "epss_percentile": 0.1602
+       "epss_percentile": 0.1596
       },
       {
        "id": "BIT-java-2026-87290",
@@ -8340,7 +8490,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00327,
-       "epss_percentile": 0.27849
+       "epss_percentile": 0.27811
       },
       {
        "id": "BIT-java-2026-87291",
@@ -8368,7 +8518,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00308,
-       "epss_percentile": 0.25453
+       "epss_percentile": 0.25412
       },
       {
        "id": "BIT-java-2026-87255",
@@ -8395,7 +8545,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00308,
-       "epss_percentile": 0.25492
+       "epss_percentile": 0.2545
       },
       {
        "id": "BIT-java-2026-83400",
@@ -8427,7 +8577,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00396,
-       "epss_percentile": 0.35959
+       "epss_percentile": 0.35922
       },
       {
        "id": "BIT-java-2026-83395",
@@ -8459,7 +8609,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00327,
-       "epss_percentile": 0.27858
+       "epss_percentile": 0.27821
       },
       {
        "id": "BIT-java-2026-83387",
@@ -8491,7 +8641,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00327,
-       "epss_percentile": 0.27849
+       "epss_percentile": 0.27811
       },
       {
        "id": "BIT-java-2026-83381",
@@ -8523,7 +8673,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00226,
-       "epss_percentile": 0.14187
+       "epss_percentile": 0.14131
       },
       {
        "id": "BIT-java-2026-83380",
@@ -8555,7 +8705,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00332,
-       "epss_percentile": 0.28459
+       "epss_percentile": 0.28424
       },
       {
        "id": "BIT-java-2026-83378",
@@ -8583,7 +8733,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00214,
-       "epss_percentile": 0.12495
+       "epss_percentile": 0.12457
       },
       {
        "id": "BIT-java-2026-83376",
@@ -8615,7 +8765,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00257,
-       "epss_percentile": 0.18573
+       "epss_percentile": 0.18504
       },
       {
        "id": "BIT-java-2026-83374",
@@ -8647,7 +8797,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00295,
-       "epss_percentile": 0.2383
+       "epss_percentile": 0.2378
       },
       {
        "id": "BIT-java-2026-101737",
@@ -8673,7 +8823,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00456,
-       "epss_percentile": 0.41323
+       "epss_percentile": 0.41292
       },
       {
        "id": "BIT-java-2026-101516",
@@ -8705,7 +8855,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00303,
-       "epss_percentile": 0.2487
+       "epss_percentile": 0.24821
       },
       {
        "id": "BIT-java-2026-114940",
@@ -8738,7 +8888,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0031,
-       "epss_percentile": 0.25705
+       "epss_percentile": 0.25663
       },
       {
        "id": "BIT-java-2026-114941",
@@ -8767,7 +8917,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00215,
-       "epss_percentile": 0.12593
+       "epss_percentile": 0.12555
       },
       {
        "id": "BIT-java-2026-114942",
@@ -8796,7 +8946,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00215,
-       "epss_percentile": 0.12593
+       "epss_percentile": 0.12555
       },
       {
        "id": "BIT-java-2026-114943",
@@ -8829,7 +8979,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00239,
-       "epss_percentile": 0.16106
+       "epss_percentile": 0.16047
       },
       {
        "id": "BIT-java-2026-114944",
@@ -8862,7 +9012,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00215,
-       "epss_percentile": 0.12683
+       "epss_percentile": 0.12621
       },
       {
        "id": "BIT-java-2026-114945",
@@ -8891,7 +9041,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00214,
-       "epss_percentile": 0.12545
+       "epss_percentile": 0.12508
       },
       {
        "id": "BIT-java-2026-114946",
@@ -8924,7 +9074,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00214,
-       "epss_percentile": 0.12495
+       "epss_percentile": 0.12457
       },
       {
        "id": "BIT-java-2026-114947",
@@ -8952,7 +9102,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0013,
-       "epss_percentile": 0.02835
+       "epss_percentile": 0.02832
       },
       {
        "id": "BIT-java-2026-114938",
@@ -8985,7 +9135,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.72539,
-       "epss_percentile": 0.99449
+       "epss_percentile": 0.9945
       },
       {
        "id": "BIT-java-2026-114939",
@@ -9018,7 +9168,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0031,
-       "epss_percentile": 0.25705
+       "epss_percentile": 0.25663
       }
      ]
     },
@@ -9029,7 +9179,7 @@
      "popularity": 1.0,
      "popularity_source": "fixed weight",
      "survey": null,
-     "worst_7d": "HIGH",
+     "worst_7d": "NONE",
      "worst_30d": "CRITICAL",
      "vulns": [
       {
@@ -9058,7 +9208,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01973,
-       "epss_percentile": 0.81139
+       "epss_percentile": 0.81162
       },
       {
        "id": "BIT-ruby-2026-97229",
@@ -9086,7 +9236,7 @@
        "kev": true,
        "kev_date_added": "2026-10-29",
        "epss": 0.76447,
-       "epss_percentile": 0.99544
+       "epss_percentile": 0.99545
       }
      ]
     },
@@ -9147,7 +9297,7 @@
        "kev": true,
        "kev_date_added": "2026-11-03",
        "epss": 0.57072,
-       "epss_percentile": 0.99087
+       "epss_percentile": 0.99088
       }
      ]
     },
@@ -9158,7 +9308,7 @@
      "popularity": 1.0,
      "popularity_source": "fixed weight",
      "survey": null,
-     "worst_7d": "CRITICAL",
+     "worst_7d": "NONE",
      "worst_30d": "CRITICAL",
      "vulns": [
       {
@@ -9185,7 +9335,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.18333,
-       "epss_percentile": 0.97303
+       "epss_percentile": 0.97307
       },
       {
        "id": "BIT-nginx-2026-123633",
@@ -9212,7 +9362,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.22445,
-       "epss_percentile": 0.97757
+       "epss_percentile": 0.9776
       },
       {
        "id": "BIT-nginx-2026-123007",
@@ -9238,8 +9388,8 @@
        "malicious": false,
        "kev": false,
        "kev_date_added": null,
-       "epss": 0.46134,
-       "epss_percentile": 0.98839
+       "epss": 0.45977,
+       "epss_percentile": 0.98836
       },
       {
        "id": "BIT-nginx-2026-121810",
@@ -9265,7 +9415,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.1637,
-       "epss_percentile": 0.97055
+       "epss_percentile": 0.97058
       },
       {
        "id": "BIT-nginx-2026-120993",
@@ -9290,7 +9440,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01988,
-       "epss_percentile": 0.81291
+       "epss_percentile": 0.81313
       },
       {
        "id": "BIT-nginx-2026-120967",
@@ -9316,7 +9466,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00466,
-       "epss_percentile": 0.4209
+       "epss_percentile": 0.42055
       },
       {
        "id": "BIT-nginx-2026-113425",
@@ -9342,7 +9492,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.14872,
-       "epss_percentile": 0.96793
+       "epss_percentile": 0.96796
       }
      ]
     },
@@ -9353,7 +9503,7 @@
      "popularity": 1.0,
      "popularity_source": "fixed weight",
      "survey": null,
-     "worst_7d": "HIGH",
+     "worst_7d": "NONE",
      "worst_30d": "HIGH",
      "vulns": [
       {
@@ -9378,7 +9528,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00468,
-       "epss_percentile": 0.42208
+       "epss_percentile": 0.42175
       },
       {
        "id": "BIT-apache-2026-106023",
@@ -9402,7 +9552,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.07026,
-       "epss_percentile": 0.94326
+       "epss_percentile": 0.94333
       },
       {
        "id": "BIT-apache-2026-119618",
@@ -9426,7 +9576,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.28224,
-       "epss_percentile": 0.98157
+       "epss_percentile": 0.98159
       }
      ]
     },
@@ -9437,7 +9587,7 @@
      "popularity": 1.0,
      "popularity_source": "fixed weight",
      "survey": null,
-     "worst_7d": "CRITICAL",
+     "worst_7d": "NONE",
      "worst_30d": "CRITICAL",
      "vulns": [
       {
@@ -9464,7 +9614,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00139,
-       "epss_percentile": 0.03488
+       "epss_percentile": 0.0348
       },
       {
        "id": "BIT-tomcat-2026-25854",
@@ -9490,8 +9640,8 @@
        "malicious": false,
        "kev": false,
        "kev_date_added": null,
-       "epss": 0.00575,
-       "epss_percentile": 0.48935
+       "epss": 0.00626,
+       "epss_percentile": 0.51469
       },
       {
        "id": "BIT-tomcat-2026-24880",
@@ -9518,7 +9668,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00707,
-       "epss_percentile": 0.54799
+       "epss_percentile": 0.54805
       },
       {
        "id": "BIT-tomcat-2026-121649",
@@ -9544,7 +9694,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00311,
-       "epss_percentile": 0.25819
+       "epss_percentile": 0.25777
       },
       {
        "id": "BIT-tomcat-2026-118436",
@@ -9570,7 +9720,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00376,
-       "epss_percentile": 0.33643
+       "epss_percentile": 0.33609
       },
       {
        "id": "BIT-tomcat-2026-118233",
@@ -9596,7 +9746,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00376,
-       "epss_percentile": 0.33644
+       "epss_percentile": 0.3361
       },
       {
        "id": "BIT-tomcat-2026-118028",
@@ -9623,7 +9773,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00486,
-       "epss_percentile": 0.43518
+       "epss_percentile": 0.43489
       },
       {
        "id": "BIT-tomcat-2026-116830",
@@ -9649,7 +9799,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00376,
-       "epss_percentile": 0.33643
+       "epss_percentile": 0.33609
       },
       {
        "id": "BIT-tomcat-2026-116600",
@@ -9675,7 +9825,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00397,
-       "epss_percentile": 0.36104
+       "epss_percentile": 0.36066
       },
       {
        "id": "BIT-tomcat-2026-116561",
@@ -9700,8 +9850,8 @@
        "malicious": false,
        "kev": false,
        "kev_date_added": null,
-       "epss": 0.00602,
-       "epss_percentile": 0.50277
+       "epss": 0.00625,
+       "epss_percentile": 0.5141
       },
       {
        "id": "BIT-tomcat-2026-106012",
@@ -9727,7 +9877,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00232,
-       "epss_percentile": 0.1503
+       "epss_percentile": 0.1497
       },
       {
        "id": "BIT-tomcat-2024-21733",
@@ -9753,7 +9903,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.14286,
-       "epss_percentile": 0.96698
+       "epss_percentile": 0.96702
       },
       {
        "id": "BIT-tomcat-2026-87022",
@@ -9780,7 +9930,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0052,
-       "epss_percentile": 0.45707
+       "epss_percentile": 0.45679
       },
       {
        "id": "BIT-tomcat-2026-75973",
@@ -9807,7 +9957,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00518,
-       "epss_percentile": 0.45561
+       "epss_percentile": 0.45534
       },
       {
        "id": "BIT-tomcat-2026-133325",
@@ -9833,7 +9983,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00582,
-       "epss_percentile": 0.49276
+       "epss_percentile": 0.49253
       },
       {
        "id": "BIT-tomcat-2026-117517",
@@ -9859,7 +10009,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00285,
-       "epss_percentile": 0.22544
+       "epss_percentile": 0.22491
       }
      ]
     },
@@ -9900,7 +10050,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00572,
-       "epss_percentile": 0.48741
+       "epss_percentile": 0.48721
       },
       {
        "id": "BIT-postgresql-2026-6460",
@@ -9929,7 +10079,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00635,
-       "epss_percentile": 0.5188
+       "epss_percentile": 0.5187
       },
       {
        "id": "BIT-postgresql-2026-6467",
@@ -9958,7 +10108,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00534,
-       "epss_percentile": 0.4656
+       "epss_percentile": 0.4654
       },
       {
        "id": "BIT-postgresql-2026-16237",
@@ -9987,7 +10137,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00251,
-       "epss_percentile": 0.17626
+       "epss_percentile": 0.17566
       },
       {
        "id": "BIT-postgresql-2026-16240",
@@ -10016,7 +10166,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00256,
-       "epss_percentile": 0.18441
+       "epss_percentile": 0.1837
       },
       {
        "id": "BIT-postgresql-2026-14661",
@@ -10045,7 +10195,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00403,
-       "epss_percentile": 0.36722
+       "epss_percentile": 0.36686
       },
       {
        "id": "BIT-postgresql-2026-120153",
@@ -10074,7 +10224,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00436,
-       "epss_percentile": 0.39715
+       "epss_percentile": 0.39677
       },
       {
        "id": "BIT-postgresql-2026-120154",
@@ -10103,7 +10253,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00285,
-       "epss_percentile": 0.22578
+       "epss_percentile": 0.22526
       },
       {
        "id": "BIT-postgresql-2026-120145",
@@ -10132,7 +10282,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.005,
-       "epss_percentile": 0.44455
+       "epss_percentile": 0.44425
       },
       {
        "id": "BIT-postgresql-2026-120146",
@@ -10161,7 +10311,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00211,
-       "epss_percentile": 0.12083
+       "epss_percentile": 0.1204
       },
       {
        "id": "BIT-postgresql-2026-120147",
@@ -10190,7 +10340,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00555,
-       "epss_percentile": 0.47779
+       "epss_percentile": 0.47756
       },
       {
        "id": "BIT-postgresql-2026-120148",
@@ -10219,7 +10369,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0044,
-       "epss_percentile": 0.40034
+       "epss_percentile": 0.39995
       },
       {
        "id": "BIT-postgresql-2026-120149",
@@ -10248,7 +10398,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00556,
-       "epss_percentile": 0.47833
+       "epss_percentile": 0.4781
       },
       {
        "id": "BIT-postgresql-2026-120150",
@@ -10277,7 +10427,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00555,
-       "epss_percentile": 0.47779
+       "epss_percentile": 0.47756
       },
       {
        "id": "BIT-postgresql-2026-120151",
@@ -10306,7 +10456,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00572,
-       "epss_percentile": 0.48741
+       "epss_percentile": 0.48721
       },
       {
        "id": "BIT-postgresql-2026-120152",
@@ -10333,7 +10483,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00264,
-       "epss_percentile": 0.19592
+       "epss_percentile": 0.19527
       },
       {
        "id": "BIT-postgresql-2026-116335",
@@ -10362,7 +10512,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0052,
-       "epss_percentile": 0.45741
+       "epss_percentile": 0.45712
       },
       {
        "id": "BIT-postgresql-2026-116336",
@@ -10391,7 +10541,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00562,
-       "epss_percentile": 0.48189
+       "epss_percentile": 0.48169
       },
       {
        "id": "BIT-postgresql-2026-120139",
@@ -10420,7 +10570,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00572,
-       "epss_percentile": 0.4874
+       "epss_percentile": 0.48722
       },
       {
        "id": "BIT-postgresql-2026-120141",
@@ -10449,7 +10599,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00572,
-       "epss_percentile": 0.4874
+       "epss_percentile": 0.48722
       },
       {
        "id": "BIT-postgresql-2026-120142",
@@ -10475,7 +10625,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0052,
-       "epss_percentile": 0.45741
+       "epss_percentile": 0.45713
       },
       {
        "id": "BIT-postgresql-2026-120143",
@@ -10504,7 +10654,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0052,
-       "epss_percentile": 0.45742
+       "epss_percentile": 0.45711
       },
       {
        "id": "BIT-postgresql-2026-120144",
@@ -10529,7 +10679,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00572,
-       "epss_percentile": 0.48741
+       "epss_percentile": 0.48721
       },
       {
        "id": "BIT-postgresql-2026-116326",
@@ -10558,7 +10708,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00504,
-       "epss_percentile": 0.44741
+       "epss_percentile": 0.44712
       },
       {
        "id": "BIT-postgresql-2026-116327",
@@ -10587,7 +10737,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00274,
-       "epss_percentile": 0.21148
+       "epss_percentile": 0.21084
       },
       {
        "id": "BIT-postgresql-2026-116328",
@@ -10614,7 +10764,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0052,
-       "epss_percentile": 0.4574
+       "epss_percentile": 0.45712
       },
       {
        "id": "BIT-postgresql-2026-116329",
@@ -10639,7 +10789,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00572,
-       "epss_percentile": 0.48741
+       "epss_percentile": 0.48721
       },
       {
        "id": "BIT-postgresql-2026-116330",
@@ -10668,7 +10818,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00456,
-       "epss_percentile": 0.41341
+       "epss_percentile": 0.4131
       },
       {
        "id": "BIT-postgresql-2026-116331",
@@ -10697,7 +10847,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00736,
-       "epss_percentile": 0.55821
+       "epss_percentile": 0.55832
       },
       {
        "id": "BIT-postgresql-2026-116332",
@@ -10726,7 +10876,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0052,
-       "epss_percentile": 0.4574
+       "epss_percentile": 0.45712
       },
       {
        "id": "BIT-postgresql-2026-116333",
@@ -10752,7 +10902,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00347,
-       "epss_percentile": 0.30336
+       "epss_percentile": 0.30304
       },
       {
        "id": "BIT-postgresql-2026-116318",
@@ -10777,7 +10927,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00416,
-       "epss_percentile": 0.37956
+       "epss_percentile": 0.37913
       },
       {
        "id": "BIT-postgresql-2026-116319",
@@ -10806,7 +10956,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0052,
-       "epss_percentile": 0.4574
+       "epss_percentile": 0.45713
       },
       {
        "id": "BIT-postgresql-2026-116320",
@@ -10835,7 +10985,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00467,
-       "epss_percentile": 0.42124
+       "epss_percentile": 0.42089
       },
       {
        "id": "BIT-postgresql-2026-116321",
@@ -10864,7 +11014,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00298,
-       "epss_percentile": 0.24237
+       "epss_percentile": 0.24188
       },
       {
        "id": "BIT-postgresql-2026-116322",
@@ -10889,7 +11039,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00358,
-       "epss_percentile": 0.31539
+       "epss_percentile": 0.31509
       },
       {
        "id": "BIT-postgresql-2026-116323",
@@ -10918,7 +11068,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00467,
-       "epss_percentile": 0.42124
+       "epss_percentile": 0.42089
       },
       {
        "id": "BIT-postgresql-2026-116325",
@@ -10944,7 +11094,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00291,
-       "epss_percentile": 0.23329
+       "epss_percentile": 0.23279
       },
       {
        "id": "BIT-postgresql-2026-116311",
@@ -10973,7 +11123,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00233,
-       "epss_percentile": 0.15234
+       "epss_percentile": 0.15171
       },
       {
        "id": "BIT-postgresql-2026-116312",
@@ -11001,7 +11151,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00254,
-       "epss_percentile": 0.18128
+       "epss_percentile": 0.18063
       },
       {
        "id": "BIT-postgresql-2026-116313",
@@ -11026,7 +11176,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0044,
-       "epss_percentile": 0.40031
+       "epss_percentile": 0.39992
       },
       {
        "id": "BIT-postgresql-2026-116314",
@@ -11055,7 +11205,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00487,
-       "epss_percentile": 0.43583
+       "epss_percentile": 0.43554
       },
       {
        "id": "BIT-postgresql-2026-116315",
@@ -11084,7 +11234,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00521,
-       "epss_percentile": 0.45793
+       "epss_percentile": 0.45765
       },
       {
        "id": "BIT-postgresql-2026-116316",
@@ -11113,7 +11263,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00422,
-       "epss_percentile": 0.38529
+       "epss_percentile": 0.38489
       },
       {
        "id": "BIT-postgresql-2026-116317",
@@ -11142,7 +11292,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00521,
-       "epss_percentile": 0.45793
+       "epss_percentile": 0.45764
       },
       {
        "id": "BIT-postgresql-2026-116304",
@@ -11171,7 +11321,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0052,
-       "epss_percentile": 0.45741
+       "epss_percentile": 0.45711
       },
       {
        "id": "BIT-postgresql-2026-116306",
@@ -11200,7 +11350,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0052,
-       "epss_percentile": 0.45741
+       "epss_percentile": 0.45712
       },
       {
        "id": "BIT-postgresql-2026-116307",
@@ -11229,7 +11379,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0052,
-       "epss_percentile": 0.4574
+       "epss_percentile": 0.45713
       },
       {
        "id": "BIT-postgresql-2026-116308",
@@ -11258,7 +11408,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00298,
-       "epss_percentile": 0.24238
+       "epss_percentile": 0.24189
       },
       {
        "id": "BIT-postgresql-2026-116309",
@@ -11287,7 +11437,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0052,
-       "epss_percentile": 0.4574
+       "epss_percentile": 0.45712
       },
       {
        "id": "BIT-postgresql-2026-116310",
@@ -11313,7 +11463,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00298,
-       "epss_percentile": 0.24237
+       "epss_percentile": 0.24189
       },
       {
        "id": "BIT-postgresql-2026-116303",
@@ -11342,7 +11492,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00237,
-       "epss_percentile": 0.15807
+       "epss_percentile": 0.15746
       }
      ]
     },
@@ -11385,7 +11535,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0075,
-       "epss_percentile": 0.56321
+       "epss_percentile": 0.56338
       }
      ]
     },
@@ -11438,7 +11588,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00928,
-       "epss_percentile": 0.61714
+       "epss_percentile": 0.61746
       }
      ]
     }

@@ -58,10 +58,12 @@
     },
     "packagist/laravel/framework": {
      "h": 1,
-     "m": 16,
-     "l": 1
+     "m": 18,
+     "l": 2
     },
     "rubygems/rack": {
+     "h": 1,
+     "m": 2,
      "l": 1
     }
    },
@@ -71,11 +73,25 @@
     },
     "packagist": {
      "h": 1,
-     "m": 16,
-     "l": 1
+     "m": 18,
+     "l": 2
     },
     "rubygems": {
+     "h": 1,
+     "m": 2,
      "l": 1
+    }
+   }
+  },
+  "2026-12-04": {
+   "packages": {
+    "packagist/laravel/framework": {
+     "h": 1
+    }
+   },
+   "ecosystems": {
+    "packagist": {
+     "h": 1
     }
    }
   }
