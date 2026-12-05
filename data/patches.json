@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T19:18:37Z",
+ "generated_at": "2026-12-05T01:56:09Z",
  "summary": {
   "new_patches_7d": 2,
   "images_pending": 0,
@@ -1396,7 +1396,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-01T02:40:52.795507Z",
+         "built_at": "2026-12-04T23:40:16.955875Z",
          "match": "digest"
         },
         {
@@ -1406,15 +1406,15 @@
          "exact": true,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-01T02:42:09.26249Z",
+         "built_at": "2026-12-04T23:40:44.77962Z",
          "match": "digest"
         }
        ],
        "image_status": {
         "state": "reflected",
-        "hours": 3,
+        "hours": 96,
         "approx": false,
-        "built_at": "2026-12-01T02:40:52.795507Z"
+        "built_at": "2026-12-04T23:40:16.955875Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
@@ -1505,7 +1505,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-01T02:38:44.496506Z",
+         "built_at": "2026-12-04T23:39:22.110568Z",
          "match": "digest"
         },
         {
@@ -1515,15 +1515,15 @@
          "exact": true,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-01T02:40:22.008141Z",
+         "built_at": "2026-12-04T23:39:55.193056Z",
          "match": "digest"
         }
        ],
        "image_status": {
         "state": "reflected",
-        "hours": 3,
+        "hours": 96,
         "approx": false,
-        "built_at": "2026-12-01T02:38:44.496506Z"
+        "built_at": "2026-12-04T23:39:22.110568Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
@@ -1559,7 +1559,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-11-24T20:38:14.931278Z",
+         "built_at": "2026-12-04T23:38:23.519072Z",
          "match": "digest"
         },
         {
@@ -1569,7 +1569,7 @@
          "exact": true,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-11-24T20:38:44.096865Z",
+         "built_at": "2026-12-04T23:39:01.186739Z",
          "match": "digest"
         }
        ],
@@ -1578,7 +1578,7 @@
         "hours": null,
         "approx": false,
         "rebuilt": true,
-        "built_at": "2026-11-24T20:38:14.931278Z"
+        "built_at": "2026-12-04T23:38:23.519072Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
