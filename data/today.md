@@ -1,19 +1,19 @@
-# depweather forecast, 2026-12-05
+# depweather forecast, 2026-12-06
 
-Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-05T15:34:39Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
+Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-06T00:05:37Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
 
 ## Numbers
 
 - Popular packages with a new advisory this week: 7 of 149
 - Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 6
-- New CVEs in NVD today (UTC): 522
-- CVEs published in 2026-12 so far: 3,823 (same month last year: 5,491)
+- New CVEs in NVD today (UTC): 0
+- CVEs published in 2026-12 so far: 3,842 (same month last year: 5,491)
 
 ## By ecosystem
 
 ### npm
 
-- **tar**: 20 advisories, worst high; fixed in 8.0.0, 8.0.2, 7.5.24. Example: [GHSA-xm6h-2993-3ch9](https://osv.dev/vulnerability/GHSA-xm6h-2993-3ch9) node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth — uncatchable OOM process kill
+- **tar**: 21 advisories, worst high; fixed in 8.0.0, 8.0.2, 7.5.24. Example: [GHSA-9239-v992-p74f](https://osv.dev/vulnerability/GHSA-9239-v992-p74f) node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio
 - **ws**: 1 advisory, worst high; fixed in 5.2.8, 6.2.7, 7.5.14, 8.23.0. Example: [GHSA-37g9-w4hg-h9qr](https://osv.dev/vulnerability/GHSA-37g9-w4hg-h9qr) ws: Memory exhaustion DoS via unbounded automatic pong responses
 - **vite**: 1 advisory, worst medium; fixed in 8.4.0-beta.2. Example: [GHSA-qppr-rxr4-jjq2](https://osv.dev/vulnerability/GHSA-qppr-rxr4-jjq2) Vite [beta only]: files otuside `server.fs.allow` and not included in `server.fs.deny` can be served by two requests using `?worker`
 

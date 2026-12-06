@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T15:34:39Z",
+ "generated_at": "2026-12-06T00:05:37Z",
  "window_days": 30,
  "survey": {
   "name": "Stack Overflow Developer Survey 2026",
@@ -57,9 +57,9 @@
   }
  },
  "summary": {
-  "today_cves": 522,
+  "today_cves": 0,
   "month": "2026-12",
-  "month_cves": 3823,
+  "month_cves": 3842,
   "month_cves_last_year": 5491,
   "kev_new_7d": 6,
   "affected_packages_7d": 7,
@@ -120,7 +120,7 @@
   },
   {
    "month": "2026-12",
-   "count": 3823
+   "count": 3842
   }
  ],
  "monthly_is_stale": false,
@@ -1055,6 +1055,30 @@
      "worst_7d": "HIGH",
      "worst_30d": "HIGH",
      "vulns": [
+      {
+       "id": "GHSA-9239-v992-p74f",
+       "aliases": [
+        "CVE-2026-140229"
+       ],
+       "cves": [
+        "CVE-2026-140229"
+       ],
+       "published": "2026-12-05T00:16:01Z",
+       "summary": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
+       "severity": "HIGH",
+       "severity_source": "GitHub Advisory",
+       "cvss": 7.1,
+       "cvss_source": "NVD",
+       "fixed": [
+        "8.0.0"
+       ],
+       "url": "https://osv.dev/vulnerability/GHSA-9239-v992-p74f",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.008,
+       "epss_percentile": 0.57943
+      },
       {
        "id": "GHSA-xm6h-2993-3ch9",
        "aliases": [
@@ -1993,7 +2017,7 @@
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
-     "worst_30d": "CRITICAL",
+     "worst_30d": "HIGH",
      "vulns": [
       {
        "id": "GHSA-wqgw-9xfh-qf2g",
@@ -2044,32 +2068,6 @@
        "kev_date_added": null,
        "epss": 0.00477,
        "epss_percentile": 0.42862
-      },
-      {
-       "id": "PYSEC-2026-4363",
-       "aliases": [
-        "BIT-pillow-2026-112902",
-        "CVE-2026-112902",
-        "GHSA-xvh5-g6gv-559v"
-       ],
-       "cves": [
-        "CVE-2026-112902"
-       ],
-       "published": "2026-11-05T21:18:36Z",
-       "summary": "Pillow is a Python imaging library. In versions through 12.3.0, the libtiff TIFF encoder can pass arguments to  TIFFSetField()  that do not match libtiff’s definition of the corresponding tag. When an application saves attacker-controlled image metadata through this encoder, crafted tag values can c",
-       "severity": "CRITICAL",
-       "severity_source": "CVSS v3 vector",
-       "cvss": 9.1,
-       "cvss_source": "advisory",
-       "fixed": [
-        "13.0.0"
-       ],
-       "url": "https://osv.dev/vulnerability/PYSEC-2026-4363",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00638,
-       "epss_percentile": 0.52025
       }
      ]
     },
@@ -3070,7 +3068,7 @@
      "key": "crates/axum",
      "name": "axum",
      "label": "axum",
-     "popularity": 192062596.0,
+     "popularity": 192631831.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": 3.6,
      "worst_7d": "NONE",
@@ -3081,7 +3079,7 @@
      "key": "crates/deno",
      "name": "deno",
      "label": "Deno",
-     "popularity": 2117.0,
+     "popularity": 2122.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": 4.0,
      "worst_7d": "NONE",
@@ -3092,7 +3090,7 @@
      "key": "crates/tokio",
      "name": "tokio",
      "label": "tokio",
-     "popularity": 353399349.0,
+     "popularity": 354632784.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3103,7 +3101,7 @@
      "key": "crates/hyper",
      "name": "hyper",
      "label": "hyper",
-     "popularity": 329245864.0,
+     "popularity": 330303571.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3114,7 +3112,7 @@
      "key": "crates/reqwest",
      "name": "reqwest",
      "label": "reqwest",
-     "popularity": 304621609.0,
+     "popularity": 305543882.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3125,7 +3123,7 @@
      "key": "crates/h2",
      "name": "h2",
      "label": "h2",
-     "popularity": 257324751.0,
+     "popularity": 258088170.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3136,7 +3134,7 @@
      "key": "crates/rustls",
      "name": "rustls",
      "label": "rustls",
-     "popularity": 325720463.0,
+     "popularity": 326800857.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3147,7 +3145,7 @@
      "key": "crates/openssl",
      "name": "openssl",
      "label": "openssl",
-     "popularity": 96460258.0,
+     "popularity": 96765183.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3158,7 +3156,7 @@
      "key": "crates/ring",
      "name": "ring",
      "label": "ring",
-     "popularity": 268725885.0,
+     "popularity": 269668075.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3169,7 +3167,7 @@
      "key": "crates/serde_json",
      "name": "serde_json",
      "label": "serde_json",
-     "popularity": 498121815.0,
+     "popularity": 499907416.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3180,7 +3178,7 @@
      "key": "crates/regex",
      "name": "regex",
      "label": "regex",
-     "popularity": 376153369.0,
+     "popularity": 377519428.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3191,7 +3189,7 @@
      "key": "crates/url",
      "name": "url",
      "label": "url",
-     "popularity": 308675125.0,
+     "popularity": 309818745.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3225,7 +3223,7 @@
      "key": "crates/sqlx",
      "name": "sqlx",
      "label": "sqlx",
-     "popularity": 66911445.0,
+     "popularity": 67128443.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3236,7 +3234,7 @@
      "key": "crates/zip",
      "name": "zip",
      "label": "zip",
-     "popularity": 120528786.0,
+     "popularity": 120913348.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3257,7 +3255,7 @@
      "key": "packagist/laravel/framework",
      "name": "laravel/framework",
      "label": "Laravel",
-     "popularity": 30931182.0,
+     "popularity": 30999413.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": 7.6,
      "worst_7d": "HIGH",
@@ -3842,7 +3840,7 @@
      "key": "packagist/symfony/http-kernel",
      "name": "symfony/http-kernel",
      "label": "Symfony",
-     "popularity": 38311951.0,
+     "popularity": 38534576.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": 4.0,
      "worst_7d": "HIGH",
@@ -4203,7 +4201,7 @@
      "key": "packagist/drupal/core",
      "name": "drupal/core",
      "label": "Drupal core",
-     "popularity": 1865858.0,
+     "popularity": 1868721.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": 2.0,
      "worst_7d": "NONE",
@@ -4306,7 +4304,7 @@
      "key": "packagist/guzzlehttp/psr7",
      "name": "guzzlehttp/psr7",
      "label": "guzzle/psr7",
-     "popularity": 43265006.0,
+     "popularity": 43460053.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4317,7 +4315,7 @@
      "key": "packagist/monolog/monolog",
      "name": "monolog/monolog",
      "label": "Monolog",
-     "popularity": 39838396.0,
+     "popularity": 40333179.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4328,7 +4326,7 @@
      "key": "packagist/twig/twig",
      "name": "twig/twig",
      "label": "Twig",
-     "popularity": 15371486.0,
+     "popularity": 15545692.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4339,7 +4337,7 @@
      "key": "packagist/phpunit/phpunit",
      "name": "phpunit/phpunit",
      "label": "PHPUnit",
-     "popularity": 36909298.0,
+     "popularity": 37437055.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4350,7 +4348,7 @@
      "key": "packagist/league/flysystem",
      "name": "league/flysystem",
      "label": "Flysystem",
-     "popularity": 34063520.0,
+     "popularity": 34438857.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4361,7 +4359,7 @@
      "key": "packagist/league/commonmark",
      "name": "league/commonmark",
      "label": "CommonMark",
-     "popularity": 32102902.0,
+     "popularity": 32176471.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4372,7 +4370,7 @@
      "key": "packagist/nesbot/carbon",
      "name": "nesbot/carbon",
      "label": "Carbon",
-     "popularity": 34081848.0,
+     "popularity": 34358718.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4383,7 +4381,7 @@
      "key": "packagist/phpmailer/phpmailer",
      "name": "phpmailer/phpmailer",
      "label": "PHPMailer",
-     "popularity": 4977672.0,
+     "popularity": 5038956.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4394,7 +4392,7 @@
      "key": "packagist/firebase/php-jwt",
      "name": "firebase/php-jwt",
      "label": "php-jwt",
-     "popularity": 27182163.0,
+     "popularity": 27196481.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4405,7 +4403,7 @@
      "key": "packagist/phpseclib/phpseclib",
      "name": "phpseclib/phpseclib",
      "label": "phpseclib",
-     "popularity": 23740151.0,
+     "popularity": 23109706.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4523,359 +4521,8 @@
      "popularity_source": "fixed weight",
      "survey": null,
      "worst_7d": "NONE",
-     "worst_30d": "CRITICAL",
-     "vulns": [
-      {
-       "id": "GO-2026-6872",
-       "aliases": [
-        "CVE-2026-118653",
-        "GHSA-246p-cpwv-v3jq"
-       ],
-       "cves": [
-        "CVE-2026-118653"
-       ],
-       "published": "2026-11-05T22:54:32Z",
-       "summary": "Rate Limiter Bypass via Spoofed X-Forwarded-For Header in Default Configuration in github.com/labstack/echo",
-       "severity": "MEDIUM",
-       "severity_source": "NVD",
-       "cvss": 5.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "4.16.3"
-       ],
-       "url": "https://osv.dev/vulnerability/GO-2026-6872",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00494,
-       "epss_percentile": 0.4404
-      },
-      {
-       "id": "GO-2026-6875",
-       "aliases": [
-        "CVE-2026-118651",
-        "GHSA-99jh-6h7p-pp36"
-       ],
-       "cves": [
-        "CVE-2026-118651"
-       ],
-       "published": "2026-11-05T22:54:32Z",
-       "summary": "Reverse Proxy Forwards Attacker-Supplied X-Real-IP to Upstream by Default in github.com/labstack/echo",
-       "severity": "MEDIUM",
-       "severity_source": "NVD",
-       "cvss": 5.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "4.16.3"
-       ],
-       "url": "https://osv.dev/vulnerability/GO-2026-6875",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00212,
-       "epss_percentile": 0.12181
-      },
-      {
-       "id": "GO-2026-6873",
-       "aliases": [
-        "CVE-2026-118650",
-        "GHSA-375p-5qhx-8wq4"
-       ],
-       "cves": [
-        "CVE-2026-118650"
-       ],
-       "published": "2026-11-05T22:54:32Z",
-       "summary": "URL-encoded path bypasses route/group middleware guarding a statically-served path in github.com/labstack/echo",
-       "severity": "HIGH",
-       "severity_source": "NVD",
-       "cvss": 7.5,
-       "cvss_source": "NVD",
-       "fixed": [
-        "4.16.0"
-       ],
-       "url": "https://osv.dev/vulnerability/GO-2026-6873",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00501,
-       "epss_percentile": 0.4451
-      },
-      {
-       "id": "GO-2026-6879",
-       "aliases": [
-        "CVE-2026-118657",
-        "GHSA-2ffq-g2xg-c22p"
-       ],
-       "cves": [
-        "CVE-2026-118657"
-       ],
-       "published": "2026-11-05T22:54:32Z",
-       "summary": "Echo: HTTPS Redirect and HSTS Bypass via Unconditional Trust of Forwarded Scheme Headers in github.com/labstack/echo",
-       "severity": "MEDIUM",
-       "severity_source": "NVD",
-       "cvss": 5.9,
-       "cvss_source": "NVD",
-       "fixed": [
-        "4.16.0"
-       ],
-       "url": "https://osv.dev/vulnerability/GO-2026-6879",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00183,
-       "epss_percentile": 0.08162
-      },
-      {
-       "id": "GO-2026-6885",
-       "aliases": [
-        "CVE-2026-118655",
-        "GHSA-xwq5-6cqp-vx96"
-       ],
-       "cves": [
-        "CVE-2026-118655"
-       ],
-       "published": "2026-11-05T22:54:32Z",
-       "summary": "Echo has a Static Middleware Double-Unescape Path Traversal in github.com/labstack/echo",
-       "severity": "MEDIUM",
-       "severity_source": "NVD",
-       "cvss": 5.9,
-       "cvss_source": "NVD",
-       "fixed": [
-        "4.15.3"
-       ],
-       "url": "https://osv.dev/vulnerability/GO-2026-6885",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00399,
-       "epss_percentile": 0.36249
-      },
-      {
-       "id": "GO-2026-6883",
-       "aliases": [
-        "CVE-2026-118656",
-        "GHSA-v753-g4cw-jm48"
-       ],
-       "cves": [
-        "CVE-2026-118656"
-       ],
-       "published": "2026-11-05T22:54:32Z",
-       "summary": "Echo has Open Redirect via Control-Character Prefix Defeating sanitizeURI in github.com/labstack/echo",
-       "severity": "MEDIUM",
-       "severity_source": "NVD",
-       "cvss": 6.1,
-       "cvss_source": "NVD",
-       "fixed": [
-        "4.16.0"
-       ],
-       "url": "https://osv.dev/vulnerability/GO-2026-6883",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00247,
-       "epss_percentile": 0.16967
-      },
-      {
-       "id": "GO-2026-6877",
-       "aliases": [
-        "CVE-2026-118266",
-        "GHSA-r7w9-592q-9vg4"
-       ],
-       "cves": [
-        "CVE-2026-118266"
-       ],
-       "published": "2026-11-05T22:54:32Z",
-       "summary": "Echo has CSRF Protection Bypass via MethodOverride Rewriting POST to Safe Method in github.com/labstack/echo",
-       "severity": "MEDIUM",
-       "severity_source": "NVD",
-       "cvss": 5.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "4.16.0"
-       ],
-       "url": "https://osv.dev/vulnerability/GO-2026-6877",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00184,
-       "epss_percentile": 0.08319
-      },
-      {
-       "id": "GO-2026-6876",
-       "aliases": [
-        "CVE-2026-118652",
-        "GHSA-h9g5-28mm-hx3g"
-       ],
-       "cves": [
-        "CVE-2026-118652"
-       ],
-       "published": "2026-11-05T22:54:32Z",
-       "summary": "Cross-Site Scripting (XSS) via unsanitized JSONP callback in github.com/labstack/echo",
-       "severity": "MEDIUM",
-       "severity_source": "NVD",
-       "cvss": 6.1,
-       "cvss_source": "NVD",
-       "fixed": [
-        "4.16.0"
-       ],
-       "url": "https://osv.dev/vulnerability/GO-2026-6876",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00292,
-       "epss_percentile": 0.2341
-      },
-      {
-       "id": "GO-2026-6878",
-       "aliases": [
-        "CVE-2026-118658",
-        "GHSA-23wf-92cp-8pcj"
-       ],
-       "cves": [
-        "CVE-2026-118658"
-       ],
-       "published": "2026-11-05T22:54:32Z",
-       "summary": "Arbitrary Scheme Injection in WWWRedirect/NonWWWRedirect Middlewares via X-Forwarded-Proto in github.com/labstack/echo",
-       "severity": "MEDIUM",
-       "severity_source": "NVD",
-       "cvss": 4.7,
-       "cvss_source": "NVD",
-       "fixed": [
-        "4.15.2"
-       ],
-       "url": "https://osv.dev/vulnerability/GO-2026-6878",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00269,
-       "epss_percentile": 0.20221
-      },
-      {
-       "id": "GO-2026-6881",
-       "aliases": [
-        "CVE-2026-118654",
-        "GHSA-3pmx-cf9f-34xr"
-       ],
-       "cves": [
-        "CVE-2026-118654"
-       ],
-       "published": "2026-11-05T22:54:32Z",
-       "summary": "Echo static file middleware route protection bypass via encoded dot-dot traversal in github.com/labstack/echo",
-       "severity": "MEDIUM",
-       "severity_source": "NVD",
-       "cvss": 5.9,
-       "cvss_source": "NVD",
-       "fixed": [
-        "4.16.0"
-       ],
-       "url": "https://osv.dev/vulnerability/GO-2026-6881",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00546,
-       "epss_percentile": 0.47241
-      },
-      {
-       "id": "GO-2026-6840",
-       "aliases": [
-        "CVE-2026-118260",
-        "GHSA-f48p-c9v4-h7xv"
-       ],
-       "cves": [
-        "CVE-2026-118260"
-       ],
-       "published": "2026-11-05T22:54:11Z",
-       "summary": "Echo: BodyDump captures request and response bodies without size limits in v4 in github.com/labstack/echo",
-       "severity": "HIGH",
-       "severity_source": "NVD",
-       "cvss": 8.2,
-       "cvss_source": "NVD",
-       "fixed": [
-        "4.16.1"
-       ],
-       "url": "https://osv.dev/vulnerability/GO-2026-6840",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00454,
-       "epss_percentile": 0.4111
-      },
-      {
-       "id": "GO-2026-6839",
-       "aliases": [
-        "CVE-2026-118264",
-        "GHSA-cxf3-9h37-7rr8"
-       ],
-       "cves": [
-        "CVE-2026-118264"
-       ],
-       "published": "2026-11-05T22:54:11Z",
-       "summary": "Echo: Rejected WebSocket upgrades can bypass Echo route-level access controls in github.com/labstack/echo",
-       "severity": "CRITICAL",
-       "severity_source": "NVD",
-       "cvss": 9.1,
-       "cvss_source": "NVD",
-       "fixed": [
-        "4.16.1"
-       ],
-       "url": "https://osv.dev/vulnerability/GO-2026-6839",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00519,
-       "epss_percentile": 0.45642
-      },
-      {
-       "id": "GO-2026-6842",
-       "aliases": [
-        "CVE-2026-118261",
-        "GHSA-h7wr-284f-5qvc"
-       ],
-       "cves": [
-        "CVE-2026-118261"
-       ],
-       "published": "2026-11-05T22:54:11Z",
-       "summary": "Echo: Decompress permits unbounded gzip expansion in v4 in github.com/labstack/echo",
-       "severity": "HIGH",
-       "severity_source": "NVD",
-       "cvss": 8.2,
-       "cvss_source": "NVD",
-       "fixed": [
-        "4.16.1"
-       ],
-       "url": "https://osv.dev/vulnerability/GO-2026-6842",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00454,
-       "epss_percentile": 0.4111
-      },
-      {
-       "id": "GO-2026-6838",
-       "aliases": [
-        "CVE-2026-118262",
-        "GHSA-9969-6676-49h5"
-       ],
-       "cves": [
-        "CVE-2026-118262"
-       ],
-       "published": "2026-11-05T22:54:11Z",
-       "summary": "Echo: WebSocket proxy can retain connections and handlers after client disconnect in github.com/labstack/echo",
-       "severity": "HIGH",
-       "severity_source": "NVD",
-       "cvss": 8.2,
-       "cvss_source": "NVD",
-       "fixed": [
-        "4.16.1"
-       ],
-       "url": "https://osv.dev/vulnerability/GO-2026-6838",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00378,
-       "epss_percentile": 0.33809
-      }
-     ]
+     "worst_30d": "NONE",
+     "vulns": []
     },
     {
      "key": "go/github.com/gofiber/fiber/v2",
@@ -4885,34 +4532,8 @@
      "popularity_source": "fixed weight",
      "survey": null,
      "worst_7d": "NONE",
-     "worst_30d": "MEDIUM",
-     "vulns": [
-      {
-       "id": "GO-2026-6896",
-       "aliases": [
-        "CVE-2026-119285",
-        "GHSA-g5jq-qmqr-qrwf"
-       ],
-       "cves": [
-        "CVE-2026-119285"
-       ],
-       "published": "2026-11-05T22:55:03Z",
-       "summary": "Fiber: CORS wildcard origins matched without a dot boundary, allowing credentialed cross-origin reads in github.com/gofiber/fiber",
-       "severity": "MEDIUM",
-       "severity_source": "NVD",
-       "cvss": 5.9,
-       "cvss_source": "NVD",
-       "fixed": [
-        "2.52.3"
-       ],
-       "url": "https://osv.dev/vulnerability/GO-2026-6896",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00159,
-       "epss_percentile": 0.05252
-      }
-     ]
+     "worst_30d": "NONE",
+     "vulns": []
     },
     {
      "key": "go/github.com/golang-jwt/jwt/v5",
@@ -5019,7 +4640,7 @@
      "key": "rubygems/rails",
      "name": "rails",
      "label": "Ruby on Rails",
-     "popularity": 827396400.0,
+     "popularity": 827462384.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": 5.7,
      "worst_7d": "NONE",
@@ -5529,7 +5150,7 @@
      "key": "rubygems/rack",
      "name": "rack",
      "label": "rack",
-     "popularity": 1407423443.0,
+     "popularity": 1407555680.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "HIGH",
@@ -5773,7 +5394,7 @@
      "key": "rubygems/nokogiri",
      "name": "nokogiri",
      "label": "nokogiri",
-     "popularity": 1315821970.0,
+     "popularity": 1315939475.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -5857,7 +5478,7 @@
      "key": "rubygems/puma",
      "name": "puma",
      "label": "puma",
-     "popularity": 640898203.0,
+     "popularity": 640988567.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -5868,7 +5489,7 @@
      "key": "rubygems/devise",
      "name": "devise",
      "label": "devise",
-     "popularity": 309038007.0,
+     "popularity": 309063830.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -5879,7 +5500,7 @@
      "key": "rubygems/sidekiq",
      "name": "sidekiq",
      "label": "sidekiq",
-     "popularity": 352890368.0,
+     "popularity": 352915932.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -5890,7 +5511,7 @@
      "key": "rubygems/faraday",
      "name": "faraday",
      "label": "faraday",
-     "popularity": 1315640970.0,
+     "popularity": 1315732269.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -5901,7 +5522,7 @@
      "key": "rubygems/net-imap",
      "name": "net-imap",
      "label": "net-imap",
-     "popularity": 415812806.0,
+     "popularity": 415889697.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
