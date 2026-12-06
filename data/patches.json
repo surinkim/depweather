@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T10:36:29Z",
+ "generated_at": "2026-12-06T19:24:08Z",
  "summary": {
   "new_patches_7d": 2,
   "images_pending": 0,
@@ -1675,7 +1675,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-05T02:11:05.578486Z",
+         "built_at": "2026-12-06T11:07:58.686022Z",
          "match": "digest"
         },
         {
@@ -1685,7 +1685,7 @@
          "exact": true,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-05T02:11:26.682904Z",
+         "built_at": "2026-12-06T11:08:14.942411Z",
          "match": "digest"
         }
        ],
@@ -1694,7 +1694,7 @@
         "hours": null,
         "approx": false,
         "rebuilt": true,
-        "built_at": "2026-12-05T02:11:05.578486Z"
+        "built_at": "2026-12-06T11:07:58.686022Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
@@ -1730,7 +1730,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-05T02:10:16.742652Z",
+         "built_at": "2026-12-06T14:07:35.748878Z",
          "match": "digest"
         },
         {
@@ -1740,7 +1740,7 @@
          "exact": true,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-05T02:10:47.869739Z",
+         "built_at": "2026-12-06T14:07:51.666386Z",
          "match": "digest"
         }
        ],
@@ -1749,7 +1749,7 @@
         "hours": null,
         "approx": false,
         "rebuilt": true,
-        "built_at": "2026-12-05T02:10:16.742652Z"
+        "built_at": "2026-12-06T14:07:35.748878Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
@@ -1787,7 +1787,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-05T02:09:14.550899Z",
+         "built_at": "2026-12-06T17:07:08.006184Z",
          "match": "digest"
         },
         {
@@ -1797,7 +1797,7 @@
          "exact": true,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-05T02:09:42.059348Z",
+         "built_at": "2026-12-06T17:07:22.62523Z",
          "match": "digest"
         }
        ],
@@ -1806,7 +1806,7 @@
         "hours": null,
         "approx": false,
         "rebuilt": true,
-        "built_at": "2026-12-05T02:09:14.550899Z"
+        "built_at": "2026-12-06T17:07:08.006184Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
