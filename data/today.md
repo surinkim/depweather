@@ -1,13 +1,13 @@
-# depweather forecast, 2026-12-06
+# depweather forecast, 2026-12-07
 
-Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-06T15:37:05Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
+Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-07T00:14:02Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
 
 ## Numbers
 
 - Popular packages with a new advisory this week: 7 of 149
 - Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 6
-- New CVEs in NVD today (UTC): 155
-- CVEs published in 2026-12 so far: 3,997 (same month last year: 5,491)
+- New CVEs in NVD today (UTC): 0
+- CVEs published in 2026-12 so far: 4,031 (same month last year: 5,491)
 
 ## By ecosystem
 
