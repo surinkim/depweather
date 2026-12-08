@@ -1,20 +1,19 @@
 # depweather forecast, 2026-12-08
 
-Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-08T06:05:58Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
+Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-08T18:18:08Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
 
 ## Numbers
 
-- Popular packages with a new advisory this week: 8 of 149
+- Popular packages with a new advisory this week: 7 of 149
 - Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 5
-- New CVEs in NVD today (UTC): 76
-- CVEs published in 2026-12 so far: 4,934 (same month last year: 5,491)
+- New CVEs in NVD today (UTC): 744
+- CVEs published in 2026-12 so far: 5,602 (same month last year: 5,491)
 
 ## By ecosystem
 
 ### npm
 
 - **tar**: 23 advisories, worst high; fixed in 8.0.0, 8.0.2, 7.5.24. Example: [GHSA-5qxq-cgm8-6j7r](https://osv.dev/vulnerability/GHSA-5qxq-cgm8-6j7r) node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS
-- **ws**: 1 advisory, worst high; fixed in 5.2.8, 6.2.7, 7.5.14, 8.23.0. Example: [GHSA-37g9-w4hg-h9qr](https://osv.dev/vulnerability/GHSA-37g9-w4hg-h9qr) ws: Memory exhaustion DoS via unbounded automatic pong responses
 - **vite**: 1 advisory, worst medium; fixed in 8.4.0-beta.2. Example: [GHSA-qppr-rxr4-jjq2](https://osv.dev/vulnerability/GHSA-qppr-rxr4-jjq2) Vite [beta only]: files otuside `server.fs.allow` and not included in `server.fs.deny` can be served by two requests using `?worker`
 
 ### Packagist
@@ -32,7 +31,7 @@ Vulnerabilities published in the last 7 days for 149 popular open-source package
 
 ### crates.io
 
-- **serde_json**: 2 advisories, worst low or unrated; fixed in 1.0.157. Example: [RUSTSEC-2026-0650](https://osv.dev/vulnerability/RUSTSEC-2026-0650) Parsing Value from untrusted input can overflow stack
+- **serde_json**: 3 advisories, worst low or unrated; fixed in 1.0.156, 1.0.157. Example: [RUSTSEC-2026-0659](https://osv.dev/vulnerability/RUSTSEC-2026-0659) Deserialization of `bool` in a map key can produce non-UTF-8 error message
 
 ### PyPI
 

@@ -110,12 +110,12 @@
   "2026-12-06": {
    "packages": {
     "crates/serde_json": {
-     "u": 2
+     "u": 3
     }
    },
    "ecosystems": {
     "crates": {
-     "u": 2
+     "u": 3
     }
    }
   },
