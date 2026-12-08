@@ -106,6 +106,30 @@
      "h": 1
     }
    }
+  },
+  "2026-12-06": {
+   "packages": {
+    "crates/serde_json": {
+     "u": 2
+    }
+   },
+   "ecosystems": {
+    "crates": {
+     "u": 2
+    }
+   }
+  },
+  "2026-12-07": {
+   "packages": {
+    "npm/tar": {
+     "h": 2
+    }
+   },
+   "ecosystems": {
+    "npm": {
+     "h": 2
+    }
+   }
   }
  }
 }
