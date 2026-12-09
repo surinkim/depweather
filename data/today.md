@@ -1,25 +1,23 @@
-# depweather forecast, 2026-12-08
+# depweather forecast, 2026-12-09
 
-Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-08T18:18:08Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
+Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-09T03:45:14Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
 
 ## Numbers
 
-- Popular packages with a new advisory this week: 7 of 149
+- Popular packages with a new advisory this week: 5 of 149
 - Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 5
-- New CVEs in NVD today (UTC): 744
-- CVEs published in 2026-12 so far: 5,602 (same month last year: 5,491)
+- New CVEs in NVD today (UTC): 0
+- CVEs published in 2026-12 so far: 7,294 (same month last year: 5,491)
 
 ## By ecosystem
 
 ### npm
 
-- **tar**: 23 advisories, worst high; fixed in 8.0.0, 8.0.2, 7.5.24. Example: [GHSA-5qxq-cgm8-6j7r](https://osv.dev/vulnerability/GHSA-5qxq-cgm8-6j7r) node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS
-- **vite**: 1 advisory, worst medium; fixed in 8.4.0-beta.2. Example: [GHSA-qppr-rxr4-jjq2](https://osv.dev/vulnerability/GHSA-qppr-rxr4-jjq2) Vite [beta only]: files otuside `server.fs.allow` and not included in `server.fs.deny` can be served by two requests using `?worker`
+- **tar**: 5 advisories, worst high; fixed in 8.0.0. Example: [GHSA-5qxq-cgm8-6j7r](https://osv.dev/vulnerability/GHSA-5qxq-cgm8-6j7r) node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS
 
 ### Packagist
 
 - **Laravel (laravel/framework)**: 22 advisories, worst high; fixed in 12.74.0, 13.44.1, 12.53.0, 13.43.0 and more. Example: [GHSA-c25c-x5r7-2v5m](https://osv.dev/vulnerability/GHSA-c25c-x5r7-2v5m) Laravel: Numeric validation can exhaust resources via extreme exponent input
-- **Symfony (symfony/http-kernel)**: 13 advisories, worst high; fixed in 5.4.56, 6.4.50, 7.4.23, 8.1.11 and more. Example: [GHSA-5w3m-mfwg-9f8r](https://osv.dev/vulnerability/GHSA-5w3m-mfwg-9f8r) Symfony: X509Authenticator and X509AuthenticationListener Read Escaped RFC 2253 Commas and Bare Slashes Inside a DN Value as RDN Boundaries
 
 ### RubyGems
 
