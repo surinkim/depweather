@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T00:51:50Z",
+ "generated_at": "2026-12-09T12:57:31Z",
  "summary": {
   "new_patches_7d": 4,
   "images_pending": 0,
@@ -213,7 +213,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-08T23:16:06.010587Z",
+         "built_at": "2026-12-09T02:16:46.048756Z",
          "match": "digest"
         },
         {
@@ -223,7 +223,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-08T23:16:11.313157Z",
+         "built_at": "2026-12-09T02:16:51.729402Z",
          "match": "digest"
         },
         {
@@ -233,7 +233,7 @@
          "exact": true,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-08T23:16:42.461404Z",
+         "built_at": "2026-12-09T02:17:52.433823Z",
          "match": "digest"
         }
        ],
@@ -242,7 +242,7 @@
         "hours": null,
         "approx": false,
         "rebuilt": true,
-        "built_at": "2026-12-08T23:16:06.010587Z"
+        "built_at": "2026-12-09T02:16:46.048756Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
@@ -504,7 +504,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-08T23:14:48.589215Z",
+         "built_at": "2026-12-09T02:15:08.977427Z",
          "match": "digest"
         },
         {
@@ -514,7 +514,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-08T23:14:54.524502Z",
+         "built_at": "2026-12-09T02:15:14.488015Z",
          "match": "digest"
         },
         {
@@ -524,7 +524,7 @@
          "exact": true,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-08T23:15:31.518568Z",
+         "built_at": "2026-12-09T02:16:13.349364Z",
          "match": "digest"
         }
        ],
@@ -533,7 +533,7 @@
         "hours": null,
         "approx": false,
         "rebuilt": true,
-        "built_at": "2026-12-08T23:14:48.589215Z"
+        "built_at": "2026-12-09T02:15:08.977427Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
@@ -783,7 +783,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-08T23:13:35.24003Z",
+         "built_at": "2026-12-09T02:13:29.612298Z",
          "match": "digest"
         },
         {
@@ -793,7 +793,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-08T23:13:40.355272Z",
+         "built_at": "2026-12-09T02:13:34.799254Z",
          "match": "digest"
         },
         {
@@ -803,7 +803,7 @@
          "exact": true,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-08T23:14:17.486113Z",
+         "built_at": "2026-12-09T02:14:35.109291Z",
          "match": "digest"
         }
        ],
@@ -812,7 +812,7 @@
         "hours": null,
         "approx": false,
         "rebuilt": true,
-        "built_at": "2026-12-08T23:13:35.24003Z"
+        "built_at": "2026-12-09T02:13:29.612298Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
@@ -1174,8 +1174,8 @@
          "tag": "8-jdk",
          "exact": false,
          "exists": true,
-         "contains_latest": false,
-         "built_at": "2026-12-08T23:18:03.099076Z",
+         "contains_latest": true,
+         "built_at": "2026-12-09T02:19:53.917228Z",
          "match": "digest"
         },
         {
@@ -1264,7 +1264,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": false,
-         "built_at": "2026-12-08T19:24:27.806968Z",
+         "built_at": "2026-12-09T01:23:38.565858Z",
          "match": "digest"
         },
         {
@@ -1274,15 +1274,15 @@
          "exact": true,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-08T19:24:56.077401Z",
+         "built_at": "2026-12-09T01:23:59.686844Z",
          "match": "digest"
         }
        ],
        "image_status": {
         "state": "reflected",
-        "hours": 2,
+        "hours": 8,
         "approx": false,
-        "built_at": "2026-12-08T19:24:56.077401Z"
+        "built_at": "2026-12-09T01:23:59.686844Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
@@ -1320,7 +1320,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": false,
-         "built_at": "2026-12-08T19:23:15.461187Z",
+         "built_at": "2026-12-09T01:22:50.475538Z",
          "match": "digest"
         },
         {
@@ -1330,15 +1330,15 @@
          "exact": true,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-08T19:23:59.368305Z",
+         "built_at": "2026-12-09T01:23:17.895271Z",
          "match": "digest"
         }
        ],
        "image_status": {
         "state": "reflected",
-        "hours": 2,
+        "hours": 8,
         "approx": false,
-        "built_at": "2026-12-08T19:23:59.368305Z"
+        "built_at": "2026-12-09T01:23:17.895271Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
@@ -1715,7 +1715,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": false,
-         "built_at": "2026-12-08T23:09:52.903285Z",
+         "built_at": "2026-12-09T02:10:37.165005Z",
          "match": "digest"
         },
         {
@@ -1769,7 +1769,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": false,
-         "built_at": "2026-12-08T23:08:12.295991Z",
+         "built_at": "2026-12-09T02:08:21.211142Z",
          "match": "digest"
         },
         {
@@ -1779,15 +1779,15 @@
          "exact": true,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-08T23:08:47.842912Z",
+         "built_at": "2026-12-09T02:10:05.533915Z",
          "match": "digest"
         }
        ],
        "image_status": {
         "state": "reflected",
-        "hours": 10,
+        "hours": 13,
         "approx": false,
-        "built_at": "2026-12-08T23:08:47.842912Z"
+        "built_at": "2026-12-09T02:10:05.533915Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
