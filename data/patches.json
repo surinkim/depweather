@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-08T13:29:45Z",
+ "generated_at": "2026-12-09T00:51:50Z",
  "summary": {
-  "new_patches_7d": 0,
+  "new_patches_7d": 4,
   "images_pending": 0,
-  "high_cves": 7
+  "high_cves": 8
  },
  "languages": [
   {
@@ -29,6 +29,13 @@
        "is_eol": false,
        "eol_from": "2032-10-31",
        "high_cves": [
+        {
+         "id": "CVE-2026-114820",
+         "cvss": 9.1,
+         "cvss_source": "OSV",
+         "fixed_in": "25.0.5.1.2",
+         "url": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-114820"
+        },
         {
          "id": "CVE-2026-91403",
          "cvss": 9.1,
@@ -138,6 +145,13 @@
        "eol_from": "2033-09-30",
        "high_cves": [
         {
+         "id": "CVE-2026-114820",
+         "cvss": 9.1,
+         "cvss_source": "OSV",
+         "fixed_in": "25.0.5.1+2",
+         "url": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-114820"
+        },
+        {
          "id": "CVE-2026-91403",
          "cvss": 9.1,
          "cvss_source": "NVD",
@@ -199,7 +213,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-02T08:17:49.111714Z",
+         "built_at": "2026-12-08T23:16:06.010587Z",
          "match": "digest"
         },
         {
@@ -209,7 +223,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-02T08:17:54.848671Z",
+         "built_at": "2026-12-08T23:16:11.313157Z",
          "match": "digest"
         },
         {
@@ -219,7 +233,7 @@
          "exact": true,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-02T08:19:05.747343Z",
+         "built_at": "2026-12-08T23:16:42.461404Z",
          "match": "digest"
         }
        ],
@@ -228,7 +242,7 @@
         "hours": null,
         "approx": false,
         "rebuilt": true,
-        "built_at": "2026-12-02T08:17:49.111714Z"
+        "built_at": "2026-12-08T23:16:06.010587Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
@@ -306,6 +320,13 @@
        "is_eol": false,
        "eol_from": "2030-10-31",
        "high_cves": [
+        {
+         "id": "CVE-2026-114820",
+         "cvss": 9.1,
+         "cvss_source": "OSV",
+         "fixed_in": "21.0.13.1.2",
+         "url": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-114820"
+        },
         {
          "id": "CVE-2026-91403",
          "cvss": 9.1,
@@ -415,6 +436,13 @@
        "eol_from": "2031-09-30",
        "high_cves": [
         {
+         "id": "CVE-2026-114820",
+         "cvss": 9.1,
+         "cvss_source": "OSV",
+         "fixed_in": "21.0.13.1+2",
+         "url": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-114820"
+        },
+        {
          "id": "CVE-2026-91403",
          "cvss": 9.1,
          "cvss_source": "NVD",
@@ -476,7 +504,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-02T08:16:00.99017Z",
+         "built_at": "2026-12-08T23:14:48.589215Z",
          "match": "digest"
         },
         {
@@ -486,7 +514,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-02T08:16:06.538084Z",
+         "built_at": "2026-12-08T23:14:54.524502Z",
          "match": "digest"
         },
         {
@@ -496,7 +524,7 @@
          "exact": true,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-02T08:17:08.11084Z",
+         "built_at": "2026-12-08T23:15:31.518568Z",
          "match": "digest"
         }
        ],
@@ -505,7 +533,7 @@
         "hours": null,
         "approx": false,
         "rebuilt": true,
-        "built_at": "2026-12-02T08:16:00.99017Z"
+        "built_at": "2026-12-08T23:14:48.589215Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
@@ -585,6 +613,13 @@
        "is_eol": false,
        "eol_from": "2029-10-31",
        "high_cves": [
+        {
+         "id": "CVE-2026-114820",
+         "cvss": 9.1,
+         "cvss_source": "OSV",
+         "fixed_in": "17.0.21.1.2",
+         "url": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-114820"
+        },
         {
          "id": "CVE-2026-91403",
          "cvss": 9.1,
@@ -687,6 +722,13 @@
        "eol_from": "2029-01-31",
        "high_cves": [
         {
+         "id": "CVE-2026-114820",
+         "cvss": 9.1,
+         "cvss_source": "OSV",
+         "fixed_in": "17.0.21.1+2",
+         "url": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-114820"
+        },
+        {
          "id": "CVE-2026-91403",
          "cvss": 9.1,
          "cvss_source": "NVD",
@@ -741,7 +783,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-02T08:14:15.817636Z",
+         "built_at": "2026-12-08T23:13:35.24003Z",
          "match": "digest"
         },
         {
@@ -751,7 +793,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-02T08:14:20.995399Z",
+         "built_at": "2026-12-08T23:13:40.355272Z",
          "match": "digest"
         },
         {
@@ -761,7 +803,7 @@
          "exact": true,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-02T08:15:25.956186Z",
+         "built_at": "2026-12-08T23:14:17.486113Z",
          "match": "digest"
         }
        ],
@@ -770,7 +812,7 @@
         "hours": null,
         "approx": false,
         "rebuilt": true,
-        "built_at": "2026-12-02T08:14:15.817636Z"
+        "built_at": "2026-12-08T23:13:35.24003Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
@@ -916,7 +958,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-02T08:12:21.656244Z",
+         "built_at": "2026-12-08T23:12:14.852894Z",
          "match": "digest"
         },
         {
@@ -926,7 +968,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-02T08:12:26.671085Z",
+         "built_at": "2026-12-08T23:12:20.097152Z",
          "match": "digest"
         },
         {
@@ -936,7 +978,7 @@
          "exact": true,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-02T08:13:37.436008Z",
+         "built_at": "2026-12-08T23:13:04.343559Z",
          "match": "digest"
         }
        ],
@@ -945,7 +987,7 @@
         "hours": null,
         "approx": false,
         "rebuilt": true,
-        "built_at": "2026-12-02T08:12:21.656244Z"
+        "built_at": "2026-12-08T23:12:14.852894Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
@@ -1123,7 +1165,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-02T08:20:44.447566Z",
+         "built_at": "2026-12-08T23:17:57.678863Z",
          "match": "digest"
         },
         {
@@ -1132,8 +1174,8 @@
          "tag": "8-jdk",
          "exact": false,
          "exists": true,
-         "contains_latest": true,
-         "built_at": "2026-12-02T08:20:49.308341Z",
+         "contains_latest": false,
+         "built_at": "2026-12-08T23:18:03.099076Z",
          "match": "digest"
         },
         {
@@ -1143,7 +1185,7 @@
          "exact": true,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-02T08:21:46.596697Z",
+         "built_at": "2026-12-08T23:18:59.924929Z",
          "match": "digest"
         }
        ],
@@ -1152,7 +1194,7 @@
         "hours": null,
         "approx": false,
         "rebuilt": true,
-        "built_at": "2026-12-02T08:20:44.447566Z"
+        "built_at": "2026-12-08T23:17:57.678863Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
@@ -1201,8 +1243,8 @@
       {
        "id": "official",
        "label": "Go",
-       "latest_patch": "1.27.4",
-       "released_at": "2026-11-10T16:47:23Z",
+       "latest_patch": "1.27.5",
+       "released_at": "2026-12-08T16:43:44Z",
        "released_precision": "time",
        "released_source": "github-tag",
        "release_url": "https://go.dev/doc/go1.27",
@@ -1221,27 +1263,26 @@
          "tag": "1.27",
          "exact": false,
          "exists": true,
-         "contains_latest": true,
-         "built_at": "2026-12-01T01:23:00.162775Z",
+         "contains_latest": false,
+         "built_at": "2026-12-08T19:24:27.806968Z",
          "match": "digest"
         },
         {
          "registry": "dockerhub",
          "repo": "library/golang",
-         "tag": "1.27.4",
+         "tag": "1.27.5",
          "exact": true,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-01T01:23:13.860107Z",
+         "built_at": "2026-12-08T19:24:56.077401Z",
          "match": "digest"
         }
        ],
        "image_status": {
         "state": "reflected",
-        "hours": null,
+        "hours": 2,
         "approx": false,
-        "rebuilt": true,
-        "built_at": "2026-12-01T01:23:00.162775Z"
+        "built_at": "2026-12-08T19:24:56.077401Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
@@ -1258,8 +1299,8 @@
       {
        "id": "official",
        "label": "Go",
-       "latest_patch": "1.26.11",
-       "released_at": "2026-11-10T16:47:16Z",
+       "latest_patch": "1.26.12",
+       "released_at": "2026-12-08T16:43:40Z",
        "released_precision": "time",
        "released_source": "github-tag",
        "release_url": "https://go.dev/doc/go1.26",
@@ -1278,27 +1319,26 @@
          "tag": "1.26",
          "exact": false,
          "exists": true,
-         "contains_latest": true,
-         "built_at": "2026-12-01T01:22:33.032607Z",
+         "contains_latest": false,
+         "built_at": "2026-12-08T19:23:15.461187Z",
          "match": "digest"
         },
         {
          "registry": "dockerhub",
          "repo": "library/golang",
-         "tag": "1.26.11",
+         "tag": "1.26.12",
          "exact": true,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-01T01:22:47.020267Z",
+         "built_at": "2026-12-08T19:23:59.368305Z",
          "match": "digest"
         }
        ],
        "image_status": {
         "state": "reflected",
-        "hours": null,
+        "hours": 2,
         "approx": false,
-        "rebuilt": true,
-        "built_at": "2026-12-01T01:22:33.032607Z"
+        "built_at": "2026-12-08T19:23:59.368305Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
@@ -1656,11 +1696,11 @@
       {
        "id": "official",
        "label": "Python",
-       "latest_patch": "3.15.2",
-       "released_at": "2026-10-25T16:57:52Z",
+       "latest_patch": "3.15.3",
+       "released_at": "2026-12-08T12:07:03Z",
        "released_precision": "time",
        "released_source": "github-tag",
-       "release_url": "https://www.python.org/downloads/release/python-3152/",
+       "release_url": "https://www.python.org/downloads/release/python-3153/",
        "is_lts": false,
        "is_eol": false,
        "eol_from": "2031-10-31",
@@ -1674,27 +1714,26 @@
          "tag": "3.15",
          "exact": false,
          "exists": true,
-         "contains_latest": true,
-         "built_at": "2026-12-06T11:07:58.686022Z",
+         "contains_latest": false,
+         "built_at": "2026-12-08T23:09:52.903285Z",
          "match": "digest"
         },
         {
          "registry": "dockerhub",
          "repo": "library/python",
-         "tag": "3.15.2",
+         "tag": "3.15.3",
          "exact": true,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-06T11:08:14.942411Z",
+         "built_at": "2026-12-08T23:11:10.51793Z",
          "match": "digest"
         }
        ],
        "image_status": {
         "state": "reflected",
-        "hours": null,
+        "hours": 11,
         "approx": false,
-        "rebuilt": true,
-        "built_at": "2026-12-06T11:07:58.686022Z"
+        "built_at": "2026-12-08T23:11:10.51793Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
@@ -1711,11 +1750,11 @@
       {
        "id": "official",
        "label": "Python",
-       "latest_patch": "3.14.10",
-       "released_at": "2026-10-25T17:12:01Z",
+       "latest_patch": "3.14.11",
+       "released_at": "2026-12-08T12:24:15Z",
        "released_precision": "time",
        "released_source": "github-tag",
-       "release_url": "https://www.python.org/downloads/release/python-31410/",
+       "release_url": "https://www.python.org/downloads/release/python-31411/",
        "is_lts": false,
        "is_eol": false,
        "eol_from": "2030-10-31",
@@ -1729,27 +1768,26 @@
          "tag": "3.14",
          "exact": false,
          "exists": true,
-         "contains_latest": true,
-         "built_at": "2026-12-06T14:07:35.748878Z",
+         "contains_latest": false,
+         "built_at": "2026-12-08T23:08:12.295991Z",
          "match": "digest"
         },
         {
          "registry": "dockerhub",
          "repo": "library/python",
-         "tag": "3.14.10",
+         "tag": "3.14.11",
          "exact": true,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-06T14:07:51.666386Z",
+         "built_at": "2026-12-08T23:08:47.842912Z",
          "match": "digest"
         }
        ],
        "image_status": {
         "state": "reflected",
-        "hours": null,
+        "hours": 10,
         "approx": false,
-        "rebuilt": true,
-        "built_at": "2026-12-06T14:07:35.748878Z"
+        "built_at": "2026-12-08T23:08:47.842912Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
@@ -1985,6 +2023,34 @@
   }
  ],
  "changelog": [
+  {
+   "key": "patch:go/1.27/official:1.27.5",
+   "at": "2026-12-08T16:43:44Z",
+   "kind": "patch",
+   "text_en": "Go 1.27 1.27.5 released",
+   "text_ko": "Go 1.27 1.27.5 배포"
+  },
+  {
+   "key": "patch:go/1.26/official:1.26.12",
+   "at": "2026-12-08T16:43:40Z",
+   "kind": "patch",
+   "text_en": "Go 1.26 1.26.12 released",
+   "text_ko": "Go 1.26 1.26.12 배포"
+  },
+  {
+   "key": "patch:python/3.14/official:3.14.11",
+   "at": "2026-12-08T12:24:15Z",
+   "kind": "patch",
+   "text_en": "Python 3.14 3.14.11 released",
+   "text_ko": "Python 3.14 3.14.11 배포"
+  },
+  {
+   "key": "patch:python/3.15/official:3.15.3",
+   "at": "2026-12-08T12:07:03Z",
+   "kind": "patch",
+   "text_en": "Python 3.15 3.15.3 released",
+   "text_ko": "Python 3.15 3.15.3 배포"
+  },
   {
    "key": "patch:nodejs/24/official:24.23.0",
    "at": "2026-11-30T23:07:40Z",
