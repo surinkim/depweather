@@ -589,6 +589,16 @@
   "severity": "HIGH",
   "checked": "2026-12-02"
  },
+ "CVE-2026-140253": {
+  "cvss": 6.3,
+  "severity": "MEDIUM",
+  "checked": "2026-12-10"
+ },
+ "CVE-2026-141398": {
+  "cvss": 6.3,
+  "severity": "MEDIUM",
+  "checked": "2026-12-10"
+ },
  "CVE-2026-144442": {
   "cvss": 5.3,
   "severity": "MEDIUM",
