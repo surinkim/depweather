@@ -145,9 +145,13 @@
   },
   "2026-12-10": {
    "packages": {
+    "hex/phoenix": {
+     "h": 1
+    },
     "nuget/Microsoft.AspNetCore.App.Runtime.linux-x64": {
      "h": 5,
-     "m": 5
+     "m": 5,
+     "l": 1
     },
     "nuget/Microsoft.NETCore.App.Runtime.linux-x64": {
      "h": 3
@@ -157,14 +161,31 @@
     },
     "packagist/nesbot/carbon": {
      "m": 2
+    },
+    "runtimes/mongodb": {
+     "h": 1
+    },
+    "runtimes/nginx": {
+     "m": 1
+    },
+    "runtimes/python": {
+     "m": 1
     }
    },
    "ecosystems": {
+    "hex": {
+     "h": 1
+    },
     "nuget": {
      "h": 8,
-     "m": 5
+     "m": 5,
+     "l": 1
     },
     "packagist": {
+     "m": 2
+    },
+    "runtimes": {
+     "h": 1,
      "m": 2
     }
    }
