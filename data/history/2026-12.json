@@ -131,6 +131,21 @@
     }
    }
   },
+  "2026-12-08": {
+   "packages": {
+    "go/golang.org/x/net": {
+     "u": 2
+    },
+    "go/stdlib": {
+     "u": 6
+    }
+   },
+   "ecosystems": {
+    "go": {
+     "u": 6
+    }
+   }
+  },
   "2026-12-09": {
    "packages": {
     "hex/phoenix_live_view": {
@@ -149,8 +164,8 @@
      "h": 1
     },
     "nuget/Microsoft.AspNetCore.App.Runtime.linux-x64": {
-     "h": 5,
-     "m": 5,
+     "h": 6,
+     "m": 6,
      "l": 1
     },
     "nuget/Microsoft.NETCore.App.Runtime.linux-x64": {
@@ -177,8 +192,8 @@
      "h": 1
     },
     "nuget": {
-     "h": 8,
-     "m": 5,
+     "h": 9,
+     "m": 6,
      "l": 1
     },
     "packagist": {
@@ -187,6 +202,23 @@
     "runtimes": {
      "h": 1,
      "m": 2
+    }
+   }
+  },
+  "2026-12-11": {
+   "packages": {
+    "nuget/Microsoft.NETCore.App.Runtime.linux-x64": {
+     "h": 3,
+     "m": 1
+    },
+    "nuget/System.Text.Json": {
+     "h": 1
+    }
+   },
+   "ecosystems": {
+    "nuget": {
+     "h": 3,
+     "m": 1
     }
    }
   }

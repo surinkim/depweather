@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T22:35:41Z",
+ "generated_at": "2026-12-11T09:14:48Z",
  "window_days": 30,
  "survey": {
   "name": "Stack Overflow Developer Survey 2026",
@@ -57,11 +57,11 @@
   }
  },
  "summary": {
-  "today_cves": 838,
+  "today_cves": 125,
   "month": "2026-12",
-  "month_cves": 9529,
+  "month_cves": 9668,
   "month_cves_last_year": 5491,
-  "kev_new_7d": 15,
+  "kev_new_7d": 14,
   "affected_packages_7d": 13,
   "tracked_packages": 149
  },
@@ -120,7 +120,7 @@
   },
   {
    "month": "2026-12",
-   "count": 9529
+   "count": 9668
   }
  ],
  "monthly_is_stale": false,
@@ -222,13 +222,6 @@
    "product": "PingIDM",
    "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
    "date_added": "2026-12-04"
-  },
-  {
-   "cve": "CVE-2026-87887",
-   "vendor": "Acronis",
-   "product": "Acronis Backup",
-   "name": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
-   "date_added": "2026-12-03"
   }
  ],
  "ecosystems": [
@@ -1686,7 +1679,7 @@
      "key": "pypi/fastapi",
      "name": "fastapi",
      "label": "FastAPI",
-     "popularity": 136760043.0,
+     "popularity": 137220158.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": 18.5,
      "worst_7d": "NONE",
@@ -1697,7 +1690,7 @@
      "key": "pypi/flask",
      "name": "flask",
      "label": "Flask",
-     "popularity": 38100146.0,
+     "popularity": 38049750.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": 12.5,
      "worst_7d": "NONE",
@@ -1708,7 +1701,7 @@
      "key": "pypi/django",
      "name": "django",
      "label": "Django",
-     "popularity": 13393440.0,
+     "popularity": 13413972.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": 11.3,
      "worst_7d": "NONE",
@@ -1719,7 +1712,7 @@
      "key": "pypi/requests",
      "name": "requests",
      "label": "requests",
-     "popularity": 354998704.0,
+     "popularity": 355939225.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1730,7 +1723,7 @@
      "key": "pypi/urllib3",
      "name": "urllib3",
      "label": "urllib3",
-     "popularity": 378961037.0,
+     "popularity": 380111800.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1741,7 +1734,7 @@
      "key": "pypi/certifi",
      "name": "certifi",
      "label": "certifi",
-     "popularity": 429596882.0,
+     "popularity": 430014561.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1752,7 +1745,7 @@
      "key": "pypi/cryptography",
      "name": "cryptography",
      "label": "cryptography",
-     "popularity": 363280875.0,
+     "popularity": 364289678.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1763,7 +1756,7 @@
      "key": "pypi/setuptools",
      "name": "setuptools",
      "label": "setuptools",
-     "popularity": 260932624.0,
+     "popularity": 261603595.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1774,7 +1767,7 @@
      "key": "pypi/pyyaml",
      "name": "pyyaml",
      "label": "pyyaml",
-     "popularity": 349991889.0,
+     "popularity": 351575485.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1785,7 +1778,7 @@
      "key": "pypi/pydantic",
      "name": "pydantic",
      "label": "pydantic",
-     "popularity": 311324146.0,
+     "popularity": 311899971.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1796,7 +1789,7 @@
      "key": "pypi/numpy",
      "name": "numpy",
      "label": "numpy",
-     "popularity": 279051433.0,
+     "popularity": 279194898.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1807,7 +1800,7 @@
      "key": "pypi/pandas",
      "name": "pandas",
      "label": "pandas",
-     "popularity": 181456492.0,
+     "popularity": 182393900.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1818,7 +1811,7 @@
      "key": "pypi/jinja2",
      "name": "jinja2",
      "label": "jinja2",
-     "popularity": 170144310.0,
+     "popularity": 170887733.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1829,7 +1822,7 @@
      "key": "pypi/starlette",
      "name": "starlette",
      "label": "starlette",
-     "popularity": 189868206.0,
+     "popularity": 190192145.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1840,7 +1833,7 @@
      "key": "pypi/uvicorn",
      "name": "uvicorn",
      "label": "uvicorn",
-     "popularity": 192150373.0,
+     "popularity": 192602615.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1851,7 +1844,7 @@
      "key": "pypi/httpx",
      "name": "httpx",
      "label": "httpx",
-     "popularity": 228467142.0,
+     "popularity": 228475011.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1862,7 +1855,7 @@
      "key": "pypi/aiohttp",
      "name": "aiohttp",
      "label": "aiohttp",
-     "popularity": 139362329.0,
+     "popularity": 140442347.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -2099,7 +2092,7 @@
      "key": "pypi/pillow",
      "name": "pillow",
      "label": "pillow",
-     "popularity": 174651180.0,
+     "popularity": 174965972.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -2161,7 +2154,7 @@
      "key": "pypi/pyjwt",
      "name": "pyjwt",
      "label": "pyjwt",
-     "popularity": 191192090.0,
+     "popularity": 192009414.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -2172,7 +2165,7 @@
      "key": "pypi/sqlalchemy",
      "name": "sqlalchemy",
      "label": "sqlalchemy",
-     "popularity": 115554049.0,
+     "popularity": 116091527.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -2183,7 +2176,7 @@
      "key": "pypi/lxml",
      "name": "lxml",
      "label": "lxml",
-     "popularity": 111430495.0,
+     "popularity": 111630421.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -2194,7 +2187,7 @@
      "key": "pypi/protobuf",
      "name": "protobuf",
      "label": "protobuf",
-     "popularity": 194089585.0,
+     "popularity": 196359020.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -2205,7 +2198,7 @@
      "key": "pypi/transformers",
      "name": "transformers",
      "label": "transformers",
-     "popularity": 27293580.0,
+     "popularity": 27461653.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -2216,7 +2209,7 @@
      "key": "pypi/torch",
      "name": "torch",
      "label": "torch",
-     "popularity": 13373577.0,
+     "popularity": 13335573.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -2451,6 +2444,57 @@
      "worst_7d": "HIGH",
      "worst_30d": "HIGH",
      "vulns": [
+      {
+       "id": "GHSA-fq9x-gv3c-8fxr",
+       "aliases": [
+        "CVE-2026-133289"
+       ],
+       "cves": [
+        "CVE-2026-133289"
+       ],
+       "published": "2026-12-10T23:34:16Z",
+       "summary": "Microsoft Security Advisory CVE-2026-133289 - ASP.NET Core Denial of Service Vulnerability",
+       "severity": "HIGH",
+       "severity_source": "GitHub Advisory",
+       "cvss": 7.5,
+       "cvss_source": "advisory",
+       "fixed": [
+        "10.0.16",
+        "11.0.1"
+       ],
+       "url": "https://osv.dev/vulnerability/GHSA-fq9x-gv3c-8fxr",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.01125,
+       "epss_percentile": 0.67701
+      },
+      {
+       "id": "GHSA-cxwx-m655-xx65",
+       "aliases": [
+        "CVE-2026-133291"
+       ],
+       "cves": [
+        "CVE-2026-133291"
+       ],
+       "published": "2026-12-10T23:31:30Z",
+       "summary": "Microsoft Security Advisory CVE-2026-133291 - ASP.NET Core Denial of Service Vulnerability",
+       "severity": "MEDIUM",
+       "severity_source": "GitHub Advisory",
+       "cvss": 5.3,
+       "cvss_source": "advisory",
+       "fixed": [
+        "10.0.16",
+        "11.0.1",
+        "2.3.15"
+       ],
+       "url": "https://osv.dev/vulnerability/GHSA-cxwx-m655-xx65",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.01046,
+       "epss_percentile": 0.65628
+      },
       {
        "id": "GHSA-c5hg-8685-jpp7",
        "aliases": [
@@ -2723,340 +2767,6 @@
        "kev_date_added": null,
        "epss": 0.01223,
        "epss_percentile": 0.70058
-      },
-      {
-       "id": "GHSA-3893-7fxc-qvff",
-       "aliases": [
-        "BIT-dotnet-2026-114154",
-        "BIT-dotnet-sdk-2026-114154",
-        "CVE-2026-114154"
-       ],
-       "cves": [
-        "CVE-2026-114154"
-       ],
-       "published": "2026-11-11T00:28:01Z",
-       "summary": "Microsoft Security Advisory CVE-2026-114154 - ASP.NET Core Denial of Service Vulnerability",
-       "severity": "MEDIUM",
-       "severity_source": "GitHub Advisory",
-       "cvss": 7.5,
-       "cvss_source": "advisory",
-       "fixed": [
-        "2.3.14",
-        "8.0.34",
-        "9.0.23",
-        "10.0.15"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-3893-7fxc-qvff",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.01272,
-       "epss_percentile": 0.71157
-      },
-      {
-       "id": "GHSA-7phj-vgxq-r67h",
-       "aliases": [
-        "CVE-2026-114157"
-       ],
-       "cves": [
-        "CVE-2026-114157"
-       ],
-       "published": "2026-11-11T00:25:04Z",
-       "summary": "Microsoft Security Advisory CVE-2026-114157 - ASP.NET Core Security Feature Bypass Vulnerability",
-       "severity": "MEDIUM",
-       "severity_source": "GitHub Advisory",
-       "cvss": 7.5,
-       "cvss_source": "advisory",
-       "fixed": [
-        "8.0.34",
-        "9.0.23",
-        "10.0.15",
-        "11.0.0"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-7phj-vgxq-r67h",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00247,
-       "epss_percentile": 0.1685
-      },
-      {
-       "id": "GHSA-8w29-6cjc-h6w4",
-       "aliases": [
-        "CVE-2026-114156"
-       ],
-       "cves": [
-        "CVE-2026-114156"
-       ],
-       "published": "2026-11-11T00:24:05Z",
-       "summary": "Microsoft Security Advisory CVE-2026-114156 - ASP.NET Core Security Feature Bypass Vulnerability",
-       "severity": "MEDIUM",
-       "severity_source": "GitHub Advisory",
-       "cvss": 6.5,
-       "cvss_source": "advisory",
-       "fixed": [
-        "11.0.0"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-8w29-6cjc-h6w4",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00619,
-       "epss_percentile": 0.51289
-      },
-      {
-       "id": "GHSA-wr8v-9x5q-ggcm",
-       "aliases": [
-        "CVE-2026-114147"
-       ],
-       "cves": [
-        "CVE-2026-114147"
-       ],
-       "published": "2026-11-11T00:23:32Z",
-       "summary": "Microsoft Security Advisory CVE-2026-114147 - ASP.NET Core Denial of Service Vulnerability",
-       "severity": "HIGH",
-       "severity_source": "GitHub Advisory",
-       "cvss": 7.5,
-       "cvss_source": "advisory",
-       "fixed": [
-        "8.0.34",
-        "9.0.23",
-        "10.0.15",
-        "11.0.0"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-wr8v-9x5q-ggcm",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.013,
-       "epss_percentile": 0.71735
-      },
-      {
-       "id": "GHSA-r3qf-p3jm-8h4p",
-       "aliases": [
-        "CVE-2026-109478"
-       ],
-       "cves": [
-        "CVE-2026-109478"
-       ],
-       "published": "2026-11-11T00:22:43Z",
-       "summary": "Microsoft Security Advisory CVE-2026-109478 - ASP.NET Core Denial of Service Vulnerability",
-       "severity": "MEDIUM",
-       "severity_source": "GitHub Advisory",
-       "cvss": 7.5,
-       "cvss_source": "advisory",
-       "fixed": [
-        "8.0.34",
-        "9.0.0-preview.4.24267.6"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-r3qf-p3jm-8h4p",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.01279,
-       "epss_percentile": 0.71294
-      },
-      {
-       "id": "GHSA-67wp-ghc2-fw2g",
-       "aliases": [
-        "CVE-2026-114146"
-       ],
-       "cves": [
-        "CVE-2026-114146"
-       ],
-       "published": "2026-11-11T00:21:56Z",
-       "summary": "Microsoft Security Advisory CVE-2026-114146 - ASP.NET Core Elevation of Privilege Vulnerability",
-       "severity": "HIGH",
-       "severity_source": "GitHub Advisory",
-       "cvss": 9.0,
-       "cvss_source": "advisory",
-       "fixed": [
-        "1.2.14",
-        "8.0.34",
-        "9.0.23",
-        "10.0.15",
-        "11.0.0"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-67wp-ghc2-fw2g",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00758,
-       "epss_percentile": 0.56854
-      },
-      {
-       "id": "GHSA-6vjv-7wm8-p67r",
-       "aliases": [
-        "CVE-2026-114150"
-       ],
-       "cves": [
-        "CVE-2026-114150"
-       ],
-       "published": "2026-11-11T00:20:47Z",
-       "summary": "Microsoft Security Advisory CVE-2026-114150 - ASP.NET Core Information Disclosure Vulnerability",
-       "severity": "MEDIUM",
-       "severity_source": "GitHub Advisory",
-       "cvss": 5.9,
-       "cvss_source": "advisory",
-       "fixed": [
-        "11.0.0"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-6vjv-7wm8-p67r",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00829,
-       "epss_percentile": 0.59106
-      },
-      {
-       "id": "GHSA-5h82-77p6-2wp3",
-       "aliases": [
-        "CVE-2026-118748"
-       ],
-       "cves": [
-        "CVE-2026-118748"
-       ],
-       "published": "2026-11-11T00:11:03Z",
-       "summary": "Microsoft Security Advisory CVE-2026-118748 - ASP.NET Core Denial of Service Vulnerability",
-       "severity": "MEDIUM",
-       "severity_source": "GitHub Advisory",
-       "cvss": 7.5,
-       "cvss_source": "advisory",
-       "fixed": [
-        "11.0.0"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-5h82-77p6-2wp3",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.01053,
-       "epss_percentile": 0.65794
-      },
-      {
-       "id": "GHSA-xw2x-23jm-j582",
-       "aliases": [
-        "CVE-2026-109481"
-       ],
-       "cves": [
-        "CVE-2026-109481"
-       ],
-       "published": "2026-11-10T23:33:36Z",
-       "summary": "Microsoft Security Advisory CVE-2026-109481 - ASP.NET Core Elevation of Privilege Vulnerability",
-       "severity": "MEDIUM",
-       "severity_source": "GitHub Advisory",
-       "cvss": 7.5,
-       "cvss_source": "advisory",
-       "fixed": [
-        "11.0.0"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-xw2x-23jm-j582",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00345,
-       "epss_percentile": 0.29886
-      },
-      {
-       "id": "GHSA-6527-9fp8-r4x6",
-       "aliases": [
-        "CVE-2026-118750"
-       ],
-       "cves": [
-        "CVE-2026-118750"
-       ],
-       "published": "2026-11-10T23:32:00Z",
-       "summary": "Microsoft Security Advisory CVE-2026-118750 - ASP.NET Core Denial of Service Vulnerability",
-       "severity": "MEDIUM",
-       "severity_source": "GitHub Advisory",
-       "cvss": 7.5,
-       "cvss_source": "advisory",
-       "fixed": [
-        "2.3.14"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-6527-9fp8-r4x6",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.01053,
-       "epss_percentile": 0.65794
-      },
-      {
-       "id": "GHSA-m28h-pj36-4364",
-       "aliases": [
-        "CVE-2026-118749"
-       ],
-       "cves": [
-        "CVE-2026-118749"
-       ],
-       "published": "2026-11-10T23:08:34Z",
-       "summary": "Microsoft Security Advisory CVE-2026-118749 - ASP.NET Core Denial of Service Vulnerability",
-       "severity": "MEDIUM",
-       "severity_source": "GitHub Advisory",
-       "cvss": 7.5,
-       "cvss_source": "advisory",
-       "fixed": [
-        "11.0.0"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-m28h-pj36-4364",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.01053,
-       "epss_percentile": 0.65794
-      },
-      {
-       "id": "GHSA-x33c-w48q-qrgc",
-       "aliases": [
-        "CVE-2026-114149"
-       ],
-       "cves": [
-        "CVE-2026-114149"
-       ],
-       "published": "2026-11-10T23:06:32Z",
-       "summary": "Microsoft Security Advisory CVE-2026-114149 - ASP.NET Core Denial of Service Vulnerability",
-       "severity": "HIGH",
-       "severity_source": "GitHub Advisory",
-       "cvss": 7.5,
-       "cvss_source": "advisory",
-       "fixed": [
-        "8.0.34",
-        "9.0.23",
-        "10.0.15",
-        "11.0.0"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-x33c-w48q-qrgc",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.01279,
-       "epss_percentile": 0.71295
-      },
-      {
-       "id": "GHSA-xhj5-c3g8-pfj8",
-       "aliases": [
-        "CVE-2026-109476"
-       ],
-       "cves": [
-        "CVE-2026-109476"
-       ],
-       "published": "2026-11-10T23:02:40Z",
-       "summary": "Microsoft Security Advisory CVE-2026-109476 - ASP.NET Core Information Disclosure Vulnerability",
-       "severity": "MEDIUM",
-       "severity_source": "GitHub Advisory",
-       "cvss": 6.1,
-       "cvss_source": "advisory",
-       "fixed": [
-        "8.0.34",
-        "9.0.23",
-        "10.0.15",
-        "11.0.0"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-xhj5-c3g8-pfj8",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00637,
-       "epss_percentile": 0.52158
       }
      ]
     },
@@ -3070,6 +2780,106 @@
      "worst_7d": "HIGH",
      "worst_30d": "HIGH",
      "vulns": [
+      {
+       "id": "GHSA-mr7c-36pq-2g89",
+       "aliases": [
+        "CVE-2026-136570"
+       ],
+       "cves": [
+        "CVE-2026-136570"
+       ],
+       "published": "2026-12-11T00:19:08Z",
+       "summary": "Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability",
+       "severity": "HIGH",
+       "severity_source": "GitHub Advisory",
+       "cvss": 7.5,
+       "cvss_source": "advisory",
+       "fixed": [
+        "10.0.16",
+        "11.0.1"
+       ],
+       "url": "https://osv.dev/vulnerability/GHSA-mr7c-36pq-2g89",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.01892,
+       "epss_percentile": 0.80533
+      },
+      {
+       "id": "GHSA-jwwr-vjj5-fwh3",
+       "aliases": [
+        "CVE-2026-133301"
+       ],
+       "cves": [
+        "CVE-2026-133301"
+       ],
+       "published": "2026-12-11T00:17:32Z",
+       "summary": "Microsoft Security Advisory CVE-2026-133301 - .NET Security Feature Bypass Vulnerability",
+       "severity": "MEDIUM",
+       "severity_source": "GitHub Advisory",
+       "cvss": 5.9,
+       "cvss_source": "advisory",
+       "fixed": [
+        "10.0.16",
+        "11.0.1"
+       ],
+       "url": "https://osv.dev/vulnerability/GHSA-jwwr-vjj5-fwh3",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00452,
+       "epss_percentile": 0.40978
+      },
+      {
+       "id": "GHSA-qq45-j3hf-6c4j",
+       "aliases": [
+        "CVE-2026-133284"
+       ],
+       "cves": [
+        "CVE-2026-133284"
+       ],
+       "published": "2026-12-11T00:16:22Z",
+       "summary": "Microsoft Security Advisory CVE-2026-133284 - .NET Security Feature Bypass Vulnerability",
+       "severity": "HIGH",
+       "severity_source": "GitHub Advisory",
+       "cvss": 7.4,
+       "cvss_source": "advisory",
+       "fixed": [
+        "10.0.16",
+        "11.0.1"
+       ],
+       "url": "https://osv.dev/vulnerability/GHSA-qq45-j3hf-6c4j",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00488,
+       "epss_percentile": 0.43649
+      },
+      {
+       "id": "GHSA-h75v-rcgg-854x",
+       "aliases": [
+        "CVE-2026-133290"
+       ],
+       "cves": [
+        "CVE-2026-133290"
+       ],
+       "published": "2026-12-11T00:06:57Z",
+       "summary": "Microsoft Security Advisory CVE-2026-133290 - ASP.NET Core Elevation of Privilege Vulnerability",
+       "severity": "HIGH",
+       "severity_source": "GitHub Advisory",
+       "cvss": 7.5,
+       "cvss_source": "advisory",
+       "fixed": [
+        "10.0.16",
+        "11.0.1"
+       ],
+       "url": "https://osv.dev/vulnerability/GHSA-h75v-rcgg-854x",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00444,
+       "epss_percentile": 0.40384
+      },
       {
        "id": "GHSA-v6gj-8rrw-2vg5",
        "aliases": [
@@ -3144,192 +2954,6 @@
        "kev_date_added": null,
        "epss": 0.00819,
        "epss_percentile": 0.58788
-      },
-      {
-       "id": "GHSA-x8x8-p968-x646",
-       "aliases": [
-        "CVE-2026-118745"
-       ],
-       "cves": [
-        "CVE-2026-118745"
-       ],
-       "published": "2026-11-11T00:47:20Z",
-       "summary": "Microsoft Security Advisory CVE-2026-118745 - Visual Studio Remote Code Execution Vulnerability",
-       "severity": "HIGH",
-       "severity_source": "GitHub Advisory",
-       "cvss": 8.8,
-       "cvss_source": "advisory",
-       "fixed": [
-        "8.0.34",
-        "9.0.23",
-        "10.0.15",
-        "11.0.0"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-x8x8-p968-x646",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00929,
-       "epss_percentile": 0.62085
-      },
-      {
-       "id": "GHSA-xf35-v9jh-g65w",
-       "aliases": [
-        "CVE-2026-114152"
-       ],
-       "cves": [
-        "CVE-2026-114152"
-       ],
-       "published": "2026-11-11T00:46:12Z",
-       "summary": "Microsoft Security Advisory CVE-2026-114152 - Visual Studio Remote Code Execution Vulnerability",
-       "severity": "HIGH",
-       "severity_source": "GitHub Advisory",
-       "cvss": 8.8,
-       "cvss_source": "advisory",
-       "fixed": [
-        "8.0.34",
-        "9.0.23",
-        "10.0.15",
-        "11.0.0"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-xf35-v9jh-g65w",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00949,
-       "epss_percentile": 0.62744
-      },
-      {
-       "id": "GHSA-fpxj-5c99-g7vj",
-       "aliases": [
-        "CVE-2026-114151"
-       ],
-       "cves": [
-        "CVE-2026-114151"
-       ],
-       "published": "2026-11-11T00:35:02Z",
-       "summary": "Microsoft Security Advisory CVE-2026-114151 - Visual Studio Remote Code Execution Vulnerability",
-       "severity": "HIGH",
-       "severity_source": "GitHub Advisory",
-       "cvss": 8.8,
-       "cvss_source": "advisory",
-       "fixed": [
-        "8.0.34",
-        "9.0.23",
-        "10.0.15",
-        "11.0.0"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-fpxj-5c99-g7vj",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.01492,
-       "epss_percentile": 0.75299
-      },
-      {
-       "id": "GHSA-r8h3-p8p6-ggp7",
-       "aliases": [
-        "CVE-2026-114158"
-       ],
-       "cves": [
-        "CVE-2026-114158"
-       ],
-       "published": "2026-11-11T00:34:13Z",
-       "summary": "Microsoft Security Advisory CVE-2026-114158 - Visual Studio Remote Code Execution Vulnerability",
-       "severity": "HIGH",
-       "severity_source": "GitHub Advisory",
-       "cvss": 8.8,
-       "cvss_source": "advisory",
-       "fixed": [
-        "8.0.34",
-        "9.0.23",
-        "10.0.15",
-        "11.0.0"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-r8h3-p8p6-ggp7",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00894,
-       "epss_percentile": 0.61047
-      },
-      {
-       "id": "GHSA-3cgx-w6gm-fqrx",
-       "aliases": [
-        "CVE-2026-114159"
-       ],
-       "cves": [
-        "CVE-2026-114159"
-       ],
-       "published": "2026-11-11T00:32:59Z",
-       "summary": "Microsoft Security Advisory CVE-2026-114159 - Visual Studio Remote Code Execution Vulnerability",
-       "severity": "HIGH",
-       "severity_source": "GitHub Advisory",
-       "cvss": 8.8,
-       "cvss_source": "advisory",
-       "fixed": [
-        "8.0.34",
-        "9.0.23",
-        "10.0.15",
-        "11.0.0"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-3cgx-w6gm-fqrx",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00894,
-       "epss_percentile": 0.61047
-      },
-      {
-       "id": "GHSA-3g4v-f5gv-c7xf",
-       "aliases": [
-        "CVE-2026-109475"
-       ],
-       "cves": [
-        "CVE-2026-109475"
-       ],
-       "published": "2026-11-10T23:22:54Z",
-       "summary": "Microsoft Security Advisory CVE-2026-109475 - .NET Denial of Service Vulnerability",
-       "severity": "MEDIUM",
-       "severity_source": "GitHub Advisory",
-       "cvss": 7.5,
-       "cvss_source": "advisory",
-       "fixed": [
-        "8.0.34",
-        "9.0.23",
-        "10.0.15",
-        "11.0.0"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-3g4v-f5gv-c7xf",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.01251,
-       "epss_percentile": 0.70732
-      },
-      {
-       "id": "GHSA-cpw3-h88j-9f6x",
-       "aliases": [
-        "CVE-2026-120796"
-       ],
-       "cves": [
-        "CVE-2026-120796"
-       ],
-       "published": "2026-11-10T23:21:36Z",
-       "summary": "Microsoft Security Advisory CVE-2026-120796 - .NET Denial of Service Vulnerability",
-       "severity": "MEDIUM",
-       "severity_source": "GitHub Advisory",
-       "cvss": 5.3,
-       "cvss_source": "advisory",
-       "fixed": [
-        "11.0.0"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-cpw3-h88j-9f6x",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.01144,
-       "epss_percentile": 0.68137
       }
      ]
     },
@@ -3366,6 +2990,31 @@
      "worst_30d": "HIGH",
      "vulns": [
       {
+       "id": "GHSA-mr7c-36pq-2g89",
+       "aliases": [
+        "CVE-2026-136570"
+       ],
+       "cves": [
+        "CVE-2026-136570"
+       ],
+       "published": "2026-12-11T00:19:08Z",
+       "summary": "Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability",
+       "severity": "HIGH",
+       "severity_source": "GitHub Advisory",
+       "cvss": 7.5,
+       "cvss_source": "advisory",
+       "fixed": [
+        "10.0.16",
+        "11.0.1"
+       ],
+       "url": "https://osv.dev/vulnerability/GHSA-mr7c-36pq-2g89",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.01892,
+       "epss_percentile": 0.80533
+      },
+      {
        "id": "GHSA-jhxf-6qff-p2jg",
        "aliases": [
         "CVE-2026-128145"
@@ -3389,30 +3038,6 @@
        "kev_date_added": null,
        "epss": 0.02386,
        "epss_percentile": 0.84662
-      },
-      {
-       "id": "GHSA-cpw3-h88j-9f6x",
-       "aliases": [
-        "CVE-2026-120796"
-       ],
-       "cves": [
-        "CVE-2026-120796"
-       ],
-       "published": "2026-11-10T23:21:36Z",
-       "summary": "Microsoft Security Advisory CVE-2026-120796 - .NET Denial of Service Vulnerability",
-       "severity": "MEDIUM",
-       "severity_source": "GitHub Advisory",
-       "cvss": 5.3,
-       "cvss_source": "advisory",
-       "fixed": [
-        "11.0.0"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-cpw3-h88j-9f6x",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.01144,
-       "epss_percentile": 0.68137
       }
      ]
     },
@@ -3529,7 +3154,7 @@
      "key": "crates/axum",
      "name": "axum",
      "label": "axum",
-     "popularity": 200025519.0,
+     "popularity": 200809312.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": 3.6,
      "worst_7d": "NONE",
@@ -3540,7 +3165,7 @@
      "key": "crates/deno",
      "name": "deno",
      "label": "Deno",
-     "popularity": 2183.0,
+     "popularity": 2194.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": 4.0,
      "worst_7d": "NONE",
@@ -3551,7 +3176,7 @@
      "key": "crates/tokio",
      "name": "tokio",
      "label": "tokio",
-     "popularity": 367651224.0,
+     "popularity": 368560472.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3562,7 +3187,7 @@
      "key": "crates/hyper",
      "name": "hyper",
      "label": "hyper",
-     "popularity": 342556276.0,
+     "popularity": 343563420.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3573,7 +3198,7 @@
      "key": "crates/reqwest",
      "name": "reqwest",
      "label": "reqwest",
-     "popularity": 315680311.0,
+     "popularity": 316556184.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3584,7 +3209,7 @@
      "key": "crates/h2",
      "name": "h2",
      "label": "h2",
-     "popularity": 266002543.0,
+     "popularity": 266696049.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3595,7 +3220,7 @@
      "key": "crates/rustls",
      "name": "rustls",
      "label": "rustls",
-     "popularity": 338400617.0,
+     "popularity": 339334856.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3606,7 +3231,7 @@
      "key": "crates/openssl",
      "name": "openssl",
      "label": "openssl",
-     "popularity": 99077487.0,
+     "popularity": 99191287.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3617,7 +3242,7 @@
      "key": "crates/ring",
      "name": "ring",
      "label": "ring",
-     "popularity": 281066712.0,
+     "popularity": 281982769.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3628,7 +3253,7 @@
      "key": "crates/serde_json",
      "name": "serde_json",
      "label": "serde_json",
-     "popularity": 519593852.0,
+     "popularity": 520873711.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "UNKNOWN",
@@ -3700,7 +3325,7 @@
      "key": "crates/regex",
      "name": "regex",
      "label": "regex",
-     "popularity": 391068513.0,
+     "popularity": 391891464.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3711,7 +3336,7 @@
      "key": "crates/url",
      "name": "url",
      "label": "url",
-     "popularity": 323137305.0,
+     "popularity": 324072731.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3745,7 +3370,7 @@
      "key": "crates/sqlx",
      "name": "sqlx",
      "label": "sqlx",
-     "popularity": 69690841.0,
+     "popularity": 69944767.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3756,7 +3381,7 @@
      "key": "crates/zip",
      "name": "zip",
      "label": "zip",
-     "popularity": 125202266.0,
+     "popularity": 125575326.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3777,10 +3402,10 @@
      "key": "packagist/laravel/framework",
      "name": "laravel/framework",
      "label": "Laravel",
-     "popularity": 31952844.0,
+     "popularity": 32844352.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": 7.6,
-     "worst_7d": "HIGH",
+     "worst_7d": "NONE",
      "worst_30d": "HIGH",
      "vulns": [
       {
@@ -4362,7 +3987,7 @@
      "key": "packagist/symfony/http-kernel",
      "name": "symfony/http-kernel",
      "label": "Symfony",
-     "popularity": 40035298.0,
+     "popularity": 39473131.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": 4.0,
      "worst_7d": "NONE",
@@ -4723,7 +4348,7 @@
      "key": "packagist/drupal/core",
      "name": "drupal/core",
      "label": "Drupal core",
-     "popularity": 1991125.0,
+     "popularity": 1948951.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": 2.0,
      "worst_7d": "NONE",
@@ -4815,7 +4440,7 @@
      "key": "packagist/guzzlehttp/guzzle",
      "name": "guzzlehttp/guzzle",
      "label": "Guzzle",
-     "popularity": 43947327.0,
+     "popularity": 43559864.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4826,7 +4451,7 @@
      "key": "packagist/guzzlehttp/psr7",
      "name": "guzzlehttp/psr7",
      "label": "guzzle/psr7",
-     "popularity": 45451608.0,
+     "popularity": 44724047.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4837,7 +4462,7 @@
      "key": "packagist/monolog/monolog",
      "name": "monolog/monolog",
      "label": "Monolog",
-     "popularity": 41993038.0,
+     "popularity": 42202615.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4848,7 +4473,7 @@
      "key": "packagist/twig/twig",
      "name": "twig/twig",
      "label": "Twig",
-     "popularity": 16263368.0,
+     "popularity": 15936666.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4859,7 +4484,7 @@
      "key": "packagist/phpunit/phpunit",
      "name": "phpunit/phpunit",
      "label": "PHPUnit",
-     "popularity": 39157248.0,
+     "popularity": 38172615.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4870,7 +4495,7 @@
      "key": "packagist/league/flysystem",
      "name": "league/flysystem",
      "label": "Flysystem",
-     "popularity": 35628280.0,
+     "popularity": 36445976.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4881,7 +4506,7 @@
      "key": "packagist/league/commonmark",
      "name": "league/commonmark",
      "label": "CommonMark",
-     "popularity": 33334580.0,
+     "popularity": 34129215.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4892,7 +4517,7 @@
      "key": "packagist/nesbot/carbon",
      "name": "nesbot/carbon",
      "label": "Carbon",
-     "popularity": 35497663.0,
+     "popularity": 36436287.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "MEDIUM",
@@ -4952,7 +4577,7 @@
      "key": "packagist/phpmailer/phpmailer",
      "name": "phpmailer/phpmailer",
      "label": "PHPMailer",
-     "popularity": 5153920.0,
+     "popularity": 5147731.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4963,7 +4588,7 @@
      "key": "packagist/firebase/php-jwt",
      "name": "firebase/php-jwt",
      "label": "php-jwt",
-     "popularity": 28430499.0,
+     "popularity": 29037537.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4974,7 +4599,7 @@
      "key": "packagist/phpseclib/phpseclib",
      "name": "phpseclib/phpseclib",
      "label": "phpseclib",
-     "popularity": 24995610.0,
+     "popularity": 25298134.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4998,34 +4623,157 @@
      "popularity": 1.0,
      "popularity_source": "fixed weight",
      "survey": null,
-     "worst_7d": "NONE",
-     "worst_30d": "MEDIUM",
+     "worst_7d": "UNKNOWN",
+     "worst_30d": "UNKNOWN",
      "vulns": [
       {
-       "id": "GO-2026-6859",
+       "id": "GO-2026-7049",
        "aliases": [
-        "BIT-golang-2026-97054",
-        "CVE-2026-97054"
+        "CVE-2026-97053"
        ],
        "cves": [
-        "CVE-2026-97054"
+        "CVE-2026-97053"
        ],
-       "published": "2026-11-11T02:51:11Z",
-       "summary": "HTTP/1 server crash due to MaxBytesReader header race in net/http",
-       "severity": "MEDIUM",
-       "severity_source": "NVD",
-       "cvss": 5.9,
-       "cvss_source": "NVD",
+       "published": "2026-12-08T23:02:11Z",
+       "summary": "HTTPS proxy HTTP/2 connection pooled under target authority in net/http",
+       "severity": "UNKNOWN",
+       "severity_source": null,
+       "cvss": null,
+       "cvss_source": null,
        "fixed": [
-        "1.26.11",
-        "1.27.4"
+        "1.26.12",
+        "1.27.5"
        ],
-       "url": "https://osv.dev/vulnerability/GO-2026-6859",
+       "url": "https://osv.dev/vulnerability/GO-2026-7049",
        "malicious": false,
        "kev": false,
        "kev_date_added": null,
-       "epss": 0.00479,
-       "epss_percentile": 0.43023
+       "epss": null,
+       "epss_percentile": null
+      },
+      {
+       "id": "GO-2026-7037",
+       "aliases": [
+        "CVE-2026-97048"
+       ],
+       "cves": [
+        "CVE-2026-97048"
+       ],
+       "published": "2026-12-08T23:02:11Z",
+       "summary": "Excessive allocations in media type parsing in net/http, net/http/httputil, and mime/multipart",
+       "severity": "UNKNOWN",
+       "severity_source": null,
+       "cvss": null,
+       "cvss_source": null,
+       "fixed": [
+        "1.26.12",
+        "1.27.5"
+       ],
+       "url": "https://osv.dev/vulnerability/GO-2026-7037",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": null,
+       "epss_percentile": null
+      },
+      {
+       "id": "GO-2026-7038",
+       "aliases": [
+        "CVE-2026-97050"
+       ],
+       "cves": [
+        "CVE-2026-97050"
+       ],
+       "published": "2026-12-08T23:02:11Z",
+       "summary": "Excessive memory consumption from unused JSON errors in decoding in encoding/json",
+       "severity": "UNKNOWN",
+       "severity_source": null,
+       "cvss": null,
+       "cvss_source": null,
+       "fixed": [
+        "1.27.5"
+       ],
+       "url": "https://osv.dev/vulnerability/GO-2026-7038",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": null,
+       "epss_percentile": null
+      },
+      {
+       "id": "GO-2026-7051",
+       "aliases": [
+        "CVE-2026-97044"
+       ],
+       "cves": [
+        "CVE-2026-97044"
+       ],
+       "published": "2026-12-08T23:02:11Z",
+       "summary": "Excessive CPU consumption in IDNA processing in net/http",
+       "severity": "UNKNOWN",
+       "severity_source": null,
+       "cvss": null,
+       "cvss_source": null,
+       "fixed": [
+        "1.26.12",
+        "1.27.5"
+       ],
+       "url": "https://osv.dev/vulnerability/GO-2026-7051",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": null,
+       "epss_percentile": null
+      },
+      {
+       "id": "GO-2026-7052",
+       "aliases": [
+        "CVE-2026-97047"
+       ],
+       "cves": [
+        "CVE-2026-97047"
+       ],
+       "published": "2026-12-08T23:02:11Z",
+       "summary": "Excessive CPU usage in ReverseProxy when forwarding many trailers in net/http/httputil",
+       "severity": "UNKNOWN",
+       "severity_source": null,
+       "cvss": null,
+       "cvss_source": null,
+       "fixed": [
+        "1.26.12",
+        "1.27.5"
+       ],
+       "url": "https://osv.dev/vulnerability/GO-2026-7052",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": null,
+       "epss_percentile": null
+      },
+      {
+       "id": "GO-2026-7039",
+       "aliases": [
+        "CVE-2026-97049"
+       ],
+       "cves": [
+        "CVE-2026-97049"
+       ],
+       "published": "2026-12-08T23:02:11Z",
+       "summary": "Small field names can pin large Content-Disposition headers in memory in mime/multipart",
+       "severity": "UNKNOWN",
+       "severity_source": null,
+       "cvss": null,
+       "cvss_source": null,
+       "fixed": [
+        "1.26.12",
+        "1.27.5"
+       ],
+       "url": "https://osv.dev/vulnerability/GO-2026-7039",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": null,
+       "epss_percentile": null
       }
      ]
     },
@@ -5036,9 +4784,58 @@
      "popularity": 1.0,
      "popularity_source": "fixed weight",
      "survey": null,
-     "worst_7d": "NONE",
-     "worst_30d": "NONE",
-     "vulns": []
+     "worst_7d": "UNKNOWN",
+     "worst_30d": "UNKNOWN",
+     "vulns": [
+      {
+       "id": "GO-2026-7051",
+       "aliases": [
+        "CVE-2026-97044"
+       ],
+       "cves": [
+        "CVE-2026-97044"
+       ],
+       "published": "2026-12-08T23:02:11Z",
+       "summary": "Excessive CPU consumption in IDNA processing in net/http",
+       "severity": "UNKNOWN",
+       "severity_source": null,
+       "cvss": null,
+       "cvss_source": null,
+       "fixed": [
+        "0.64.0"
+       ],
+       "url": "https://osv.dev/vulnerability/GO-2026-7051",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": null,
+       "epss_percentile": null
+      },
+      {
+       "id": "GO-2026-7052",
+       "aliases": [
+        "CVE-2026-97047"
+       ],
+       "cves": [
+        "CVE-2026-97047"
+       ],
+       "published": "2026-12-08T23:02:11Z",
+       "summary": "Excessive CPU usage in ReverseProxy when forwarding many trailers in net/http/httputil",
+       "severity": "UNKNOWN",
+       "severity_source": null,
+       "cvss": null,
+       "cvss_source": null,
+       "fixed": [
+        "0.64.0"
+       ],
+       "url": "https://osv.dev/vulnerability/GO-2026-7052",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": null,
+       "epss_percentile": null
+      }
+     ]
     },
     {
      "key": "go/golang.org/x/crypto",
@@ -5141,7 +4938,8 @@
       {
        "id": "GHSA-6m9p-4h64-m6vh",
        "aliases": [
-        "CVE-2026-92542"
+        "CVE-2026-92542",
+        "GO-2026-7067"
        ],
        "cves": [
         "CVE-2026-92542"
@@ -5153,7 +4951,8 @@
        "cvss": 6.9,
        "cvss_source": "NVD",
        "fixed": [
-        "25.0.19-0.20260930191804-250d0dd1b699"
+        "25.0.19-0.20260930191804-250d0dd1b699",
+        "25.0.19-0.20260930191804-250d0dd1b699+incompatible"
        ],
        "url": "https://osv.dev/vulnerability/GHSA-6m9p-4h64-m6vh",
        "malicious": false,
@@ -5211,7 +5010,7 @@
      "key": "rubygems/rails",
      "name": "rails",
      "label": "Ruby on Rails",
-     "popularity": 830414826.0,
+     "popularity": 830633088.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": 5.7,
      "worst_7d": "NONE",
@@ -5473,10 +5272,10 @@
      "key": "rubygems/rack",
      "name": "rack",
      "label": "rack",
-     "popularity": 1411946930.0,
+     "popularity": 1412283971.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
-     "worst_7d": "HIGH",
+     "worst_7d": "NONE",
      "worst_30d": "HIGH",
      "vulns": [
       {
@@ -5614,7 +5413,7 @@
      "key": "rubygems/nokogiri",
      "name": "nokogiri",
      "label": "nokogiri",
-     "popularity": 1319898644.0,
+     "popularity": 1320208345.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -5625,7 +5424,7 @@
      "key": "rubygems/puma",
      "name": "puma",
      "label": "puma",
-     "popularity": 643880868.0,
+     "popularity": 644095109.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -5636,7 +5435,7 @@
      "key": "rubygems/devise",
      "name": "devise",
      "label": "devise",
-     "popularity": 310203762.0,
+     "popularity": 310287223.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -5647,7 +5446,7 @@
      "key": "rubygems/sidekiq",
      "name": "sidekiq",
      "label": "sidekiq",
-     "popularity": 354465471.0,
+     "popularity": 354587602.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -5658,7 +5457,7 @@
      "key": "rubygems/faraday",
      "name": "faraday",
      "label": "faraday",
-     "popularity": 1319917691.0,
+     "popularity": 1320233232.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -5669,7 +5468,7 @@
      "key": "rubygems/net-imap",
      "name": "net-imap",
      "label": "net-imap",
-     "popularity": 418570011.0,
+     "popularity": 418784161.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -5690,7 +5489,7 @@
      "key": "hex/phoenix",
      "name": "phoenix",
      "label": "Phoenix",
-     "popularity": 634207.0,
+     "popularity": 660786.0,
      "popularity_source": "Hex downloads, last week",
      "survey": 2.5,
      "worst_7d": "HIGH",
@@ -5786,7 +5585,7 @@
      "key": "hex/phoenix_live_view",
      "name": "phoenix_live_view",
      "label": "LiveView",
-     "popularity": 516104.0,
+     "popularity": 533981.0,
      "popularity_source": "Hex downloads, last week",
      "survey": null,
      "worst_7d": "MEDIUM",
@@ -5852,7 +5651,7 @@
      "key": "hex/plug",
      "name": "plug",
      "label": "plug",
-     "popularity": 749960.0,
+     "popularity": 774266.0,
      "popularity_source": "Hex downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -5889,7 +5688,7 @@
      "key": "hex/ecto",
      "name": "ecto",
      "label": "ecto",
-     "popularity": 639280.0,
+     "popularity": 650615.0,
      "popularity_source": "Hex downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -5900,7 +5699,7 @@
      "key": "hex/cowboy",
      "name": "cowboy",
      "label": "cowboy",
-     "popularity": 421990.0,
+     "popularity": 423297.0,
      "popularity_source": "Hex downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -5911,7 +5710,7 @@
      "key": "hex/hackney",
      "name": "hackney",
      "label": "hackney",
-     "popularity": 287558.0,
+     "popularity": 291418.0,
      "popularity_source": "Hex downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
