@@ -1,25 +1,25 @@
-# depweather forecast, 2026-12-11
+# depweather forecast, 2026-12-12
 
-Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-11T23:24:21Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
+Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-12T09:35:14Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
 
 ## Numbers
 
 - Popular packages with a new advisory this week: 13 of 149
-- Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 15
-- New CVEs in NVD today (UTC): 444
-- CVEs published in 2026-12 so far: 9,986 (same month last year: 5,491)
+- Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 12
+- New CVEs in NVD today (UTC): 49
+- CVEs published in 2026-12 so far: 10,035 (same month last year: 5,491)
 
 ## By ecosystem
 
-### npm
-
-- **tar**: 3 advisories, worst high; fixed in 8.0.0. Example: [GHSA-5qxq-cgm8-6j7r](https://osv.dev/vulnerability/GHSA-5qxq-cgm8-6j7r) node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS
-
 ### NuGet
 
+- **.NET runtime (Microsoft.NETCore.App.Runtime.linux-x64)**: 9 advisories, worst critical; fixed in 10.0.16, 11.0.1. Example: [GHSA-xgmw-vgg5-rr4v](https://osv.dev/vulnerability/GHSA-xgmw-vgg5-rr4v) Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerability
 - **ASP.NET Core (Microsoft.AspNetCore.App.Runtime.linux-x64)**: 13 advisories, worst high; fixed in 10.0.16, 11.0.1, 2.3.15. Example: [GHSA-fq9x-gv3c-8fxr](https://osv.dev/vulnerability/GHSA-fq9x-gv3c-8fxr) Microsoft Security Advisory CVE-2026-133289 - ASP.NET Core Denial of Service Vulnerability
-- **.NET runtime (Microsoft.NETCore.App.Runtime.linux-x64)**: 7 advisories, worst high; fixed in 10.0.16, 11.0.1. Example: [GHSA-mr7c-36pq-2g89](https://osv.dev/vulnerability/GHSA-mr7c-36pq-2g89) Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability
 - **System.Text.Json**: 2 advisories, worst high; fixed in 10.0.16, 11.0.1. Example: [GHSA-mr7c-36pq-2g89](https://osv.dev/vulnerability/GHSA-mr7c-36pq-2g89) Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability
+
+### npm
+
+- **tar**: 2 advisories, worst high; fixed in 8.0.0. Example: [GHSA-5qxq-cgm8-6j7r](https://osv.dev/vulnerability/GHSA-5qxq-cgm8-6j7r) node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS
 
 ### Hex
 
@@ -71,8 +71,5 @@ No new advisories for the tracked packages.
 - 2026-12-09: CVE-2026-144435, F5 AI Guardrails and Red Team: F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability
 - 2026-12-09: CVE-2026-131530, Cisco Secure Email Gateway: Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability
 - 2026-12-07: CVE-2026-145693, Microsoft Exchange Server: Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability
-- 2026-12-04: CVE-2026-139934, Microsoft Azure API Management (APIM): Microsoft Azure API Management Incorrect Authorization Vulnerability
-- 2026-12-04: CVE-2026-80325, Ping Identity PingIDM: Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability
-- 2026-12-04: CVE-2026-80326, Ping Identity PingIDM: Ping Identity PingIDM Improper Preservation of Permissions Vulnerability
 
 Full data: https://depweather.com/data/latest.json

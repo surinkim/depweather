@@ -927,32 +927,32 @@
  "CVE-2026-97044": {
   "cvss": null,
   "severity": null,
-  "checked": "2026-12-11"
+  "checked": "2026-12-12"
  },
  "CVE-2026-97047": {
   "cvss": null,
   "severity": null,
-  "checked": "2026-12-11"
+  "checked": "2026-12-12"
  },
  "CVE-2026-97048": {
   "cvss": null,
   "severity": null,
-  "checked": "2026-12-11"
+  "checked": "2026-12-12"
  },
  "CVE-2026-97049": {
   "cvss": null,
   "severity": null,
-  "checked": "2026-12-11"
+  "checked": "2026-12-12"
  },
  "CVE-2026-97050": {
   "cvss": null,
   "severity": null,
-  "checked": "2026-12-11"
+  "checked": "2026-12-12"
  },
  "CVE-2026-97053": {
   "cvss": null,
   "severity": null,
-  "checked": "2026-12-11"
+  "checked": "2026-12-12"
  },
  "CVE-2026-97229": {
   "cvss": 10.0,

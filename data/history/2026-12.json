@@ -37,6 +37,11 @@
      "h": 18,
      "m": 1
     },
+    "pypi/django": {
+     "c": 1,
+     "h": 1,
+     "m": 5
+    },
     "rubygems/rack": {
      "m": 1
     }
@@ -45,6 +50,11 @@
     "npm": {
      "h": 18,
      "m": 1
+    },
+    "pypi": {
+     "c": 1,
+     "h": 1,
+     "m": 5
     },
     "rubygems": {
      "m": 1
@@ -208,6 +218,7 @@
   "2026-12-11": {
    "packages": {
     "nuget/Microsoft.NETCore.App.Runtime.linux-x64": {
+     "c": 1,
      "h": 3,
      "m": 1
     },
@@ -217,8 +228,21 @@
    },
    "ecosystems": {
     "nuget": {
+     "c": 1,
      "h": 3,
      "m": 1
+    }
+   }
+  },
+  "2026-12-12": {
+   "packages": {
+    "nuget/Microsoft.NETCore.App.Runtime.linux-x64": {
+     "h": 1
+    }
+   },
+   "ecosystems": {
+    "nuget": {
+     "h": 1
     }
    }
   }
