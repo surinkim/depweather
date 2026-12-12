@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T09:35:14Z",
+ "generated_at": "2026-12-12T22:06:17Z",
  "window_days": 30,
  "survey": {
   "name": "Stack Overflow Developer Survey 2026",
@@ -23,7 +23,7 @@
    "ecosystems": {
     "Debian": {
      "ok": true,
-     "added": 57
+     "added": 10
     }
    }
   },
@@ -34,7 +34,7 @@
   "epss": {
    "ok": true,
    "url": "https://epss.empiricalsecurity.com/epss_scores-current.csv.gz",
-   "score_date": "2026-12-11"
+   "score_date": "2026-12-12"
   },
   "nvd": {
    "ok": true,
@@ -57,9 +57,9 @@
   }
  },
  "summary": {
-  "today_cves": 49,
+  "today_cves": 181,
   "month": "2026-12",
-  "month_cves": 10035,
+  "month_cves": 10168,
   "month_cves_last_year": 5491,
   "kev_new_7d": 12,
   "affected_packages_7d": 13,
@@ -116,11 +116,11 @@
   },
   {
    "month": "2026-11",
-   "count": 17224
+   "count": 17228
   },
   {
    "month": "2026-12",
-   "count": 10035
+   "count": 10168
   }
  ],
  "monthly_is_stale": false,
@@ -223,7 +223,7 @@
      "key": "npm/react",
      "name": "react",
      "label": "React",
-     "popularity": 291153095.0,
+     "popularity": 291590219.0,
      "popularity_source": "npm downloads, last week",
      "survey": 41.5,
      "worst_7d": "NONE",
@@ -234,7 +234,7 @@
      "key": "npm/next",
      "name": "next",
      "label": "Next.js",
-     "popularity": 93313962.0,
+     "popularity": 93496049.0,
      "popularity_source": "npm downloads, last week",
      "survey": 20.6,
      "worst_7d": "NONE",
@@ -263,7 +263,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00409,
-       "epss_percentile": 0.37181
+       "epss_percentile": 0.37154
       },
       {
        "id": "GHSA-7qx7-33qx-rqx2",
@@ -288,7 +288,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00444,
-       "epss_percentile": 0.40411
+       "epss_percentile": 0.40386
       },
       {
        "id": "GHSA-pc58-hwjq-p385",
@@ -313,7 +313,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00479,
-       "epss_percentile": 0.43073
+       "epss_percentile": 0.43051
       },
       {
        "id": "GHSA-rhh4-g77r-r9qj",
@@ -337,7 +337,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00414,
-       "epss_percentile": 0.37741
+       "epss_percentile": 0.37718
       },
       {
        "id": "GHSA-vvgp-ww4w-46vf",
@@ -361,7 +361,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00225,
-       "epss_percentile": 0.13862
+       "epss_percentile": 0.13846
       },
       {
        "id": "GHSA-vc7v-qv4w-wrv8",
@@ -385,7 +385,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00318,
-       "epss_percentile": 0.26601
+       "epss_percentile": 0.26571
       },
       {
        "id": "GHSA-mfr8-8qww-v76h",
@@ -409,7 +409,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00362,
-       "epss_percentile": 0.3199
+       "epss_percentile": 0.31959
       }
      ]
     },
@@ -417,7 +417,7 @@
      "key": "npm/jquery",
      "name": "jquery",
      "label": "jQuery",
-     "popularity": 16285597.0,
+     "popularity": 16221662.0,
      "popularity_source": "npm downloads, last week",
      "survey": 19.7,
      "worst_7d": "NONE",
@@ -428,7 +428,7 @@
      "key": "npm/vue",
      "name": "vue",
      "label": "Vue.js",
-     "popularity": 28652361.0,
+     "popularity": 28623713.0,
      "popularity_source": "npm downloads, last week",
      "survey": 17.2,
      "worst_7d": "NONE",
@@ -439,7 +439,7 @@
      "key": "npm/@angular/core",
      "name": "@angular/core",
      "label": "Angular",
-     "popularity": 9099529.0,
+     "popularity": 9111436.0,
      "popularity_source": "npm downloads, last week",
      "survey": 16.0,
      "worst_7d": "NONE",
@@ -450,7 +450,7 @@
      "key": "npm/express",
      "name": "express",
      "label": "Express",
-     "popularity": 225364275.0,
+     "popularity": 225434157.0,
      "popularity_source": "npm downloads, last week",
      "survey": 15.6,
      "worst_7d": "NONE",
@@ -461,7 +461,7 @@
      "key": "npm/svelte",
      "name": "svelte",
      "label": "Svelte",
-     "popularity": 11527697.0,
+     "popularity": 11482352.0,
      "popularity_source": "npm downloads, last week",
      "survey": 7.8,
      "worst_7d": "NONE",
@@ -472,7 +472,7 @@
      "key": "npm/astro",
      "name": "astro",
      "label": "Astro",
-     "popularity": 13601815.0,
+     "popularity": 13667685.0,
      "popularity_source": "npm downloads, last week",
      "survey": 6.2,
      "worst_7d": "NONE",
@@ -500,7 +500,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00417,
-       "epss_percentile": 0.37978
+       "epss_percentile": 0.37956
       },
       {
        "id": "GHSA-r3h5-4585-7x3w",
@@ -524,7 +524,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00384,
-       "epss_percentile": 0.34523
+       "epss_percentile": 0.34492
       }
      ]
     },
@@ -532,7 +532,7 @@
      "key": "npm/angular",
      "name": "angular",
      "label": "AngularJS",
-     "popularity": 612515.0,
+     "popularity": 615152.0,
      "popularity_source": "npm downloads, last week",
      "survey": 6.0,
      "worst_7d": "NONE",
@@ -543,7 +543,7 @@
      "key": "npm/@nestjs/core",
      "name": "@nestjs/core",
      "label": "NestJS",
-     "popularity": 26583061.0,
+     "popularity": 26569001.0,
      "popularity_source": "npm downloads, last week",
      "survey": 5.8,
      "worst_7d": "NONE",
@@ -554,7 +554,7 @@
      "key": "npm/@sveltejs/kit",
      "name": "@sveltejs/kit",
      "label": "SvelteKit",
-     "popularity": 5469792.0,
+     "popularity": 5457794.0,
      "popularity_source": "npm downloads, last week",
      "survey": 5.6,
      "worst_7d": "NONE",
@@ -582,7 +582,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00393,
-       "epss_percentile": 0.35572
+       "epss_percentile": 0.35543
       },
       {
        "id": "GHSA-3r8g-jcqq-3p5j",
@@ -606,7 +606,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00481,
-       "epss_percentile": 0.43256
+       "epss_percentile": 0.43235
       },
       {
        "id": "GHSA-6cf5-gc4q-fm3x",
@@ -630,7 +630,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00397,
-       "epss_percentile": 0.36008
+       "epss_percentile": 0.35981
       },
       {
        "id": "GHSA-rqp5-r3wg-vg35",
@@ -655,7 +655,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00368,
-       "epss_percentile": 0.32591
+       "epss_percentile": 0.32561
       },
       {
        "id": "GHSA-mw6w-2fmv-pvw3",
@@ -680,7 +680,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00477,
-       "epss_percentile": 0.4295
+       "epss_percentile": 0.42929
       }
      ]
     },
@@ -688,7 +688,7 @@
      "key": "npm/htmx.org",
      "name": "htmx.org",
      "label": "htmx",
-     "popularity": 620294.0,
+     "popularity": 626561.0,
      "popularity_source": "npm downloads, last week",
      "survey": 5.4,
      "worst_7d": "NONE",
@@ -699,7 +699,7 @@
      "key": "npm/nuxt",
      "name": "nuxt",
      "label": "Nuxt",
-     "popularity": 3817698.0,
+     "popularity": 3833594.0,
      "popularity_source": "npm downloads, last week",
      "survey": 4.4,
      "worst_7d": "NONE",
@@ -727,7 +727,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00144,
-       "epss_percentile": 0.03782
+       "epss_percentile": 0.03776
       },
       {
        "id": "GHSA-96x6-fvhx-49hg",
@@ -751,7 +751,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00329,
-       "epss_percentile": 0.2793
+       "epss_percentile": 0.27902
       },
       {
        "id": "GHSA-r9jc-w898-3fv6",
@@ -775,7 +775,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00395,
-       "epss_percentile": 0.35819
+       "epss_percentile": 0.35791
       },
       {
        "id": "GHSA-f3x9-2chm-73c8",
@@ -799,7 +799,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00362,
-       "epss_percentile": 0.32011
+       "epss_percentile": 0.31981
       }
      ]
     },
@@ -807,7 +807,7 @@
      "key": "npm/fastify",
      "name": "fastify",
      "label": "Fastify",
-     "popularity": 25165493.0,
+     "popularity": 25173129.0,
      "popularity_source": "npm downloads, last week",
      "survey": 3.5,
      "worst_7d": "NONE",
@@ -818,7 +818,7 @@
      "key": "npm/hono",
      "name": "hono",
      "label": "Hono",
-     "popularity": 123857330.0,
+     "popularity": 124508935.0,
      "popularity_source": "npm downloads, last week",
      "survey": 2.8,
      "worst_7d": "NONE",
@@ -846,7 +846,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00176,
-       "epss_percentile": 0.07293
+       "epss_percentile": 0.07284
       },
       {
        "id": "GHSA-4h7h-rv7c-7m2v",
@@ -870,7 +870,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00392,
-       "epss_percentile": 0.35458
+       "epss_percentile": 0.3543
       },
       {
        "id": "GHSA-4m76-xfj5-7975",
@@ -894,7 +894,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.004,
-       "epss_percentile": 0.36317
+       "epss_percentile": 0.36292
       },
       {
        "id": "GHSA-h7mg-cq63-vhpq",
@@ -918,7 +918,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00368,
-       "epss_percentile": 0.32639
+       "epss_percentile": 0.32609
       },
       {
        "id": "GHSA-3gg2-335m-rxc6",
@@ -942,7 +942,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00273,
-       "epss_percentile": 0.20778
+       "epss_percentile": 0.20753
       }
      ]
     },
@@ -950,7 +950,7 @@
      "key": "npm/axios",
      "name": "axios",
      "label": "axios",
-     "popularity": 155907521.0,
+     "popularity": 156000592.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -961,7 +961,7 @@
      "key": "npm/lodash",
      "name": "lodash",
      "label": "lodash",
-     "popularity": 219292044.0,
+     "popularity": 219009354.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -972,7 +972,7 @@
      "key": "npm/vite",
      "name": "vite",
      "label": "vite",
-     "popularity": 312686557.0,
+     "popularity": 313270501.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -1000,7 +1000,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0065,
-       "epss_percentile": 0.52884
+       "epss_percentile": 0.52874
       }
      ]
     },
@@ -1008,7 +1008,7 @@
      "key": "npm/webpack",
      "name": "webpack",
      "label": "webpack",
-     "popularity": 77654376.0,
+     "popularity": 77523125.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -1019,7 +1019,7 @@
      "key": "npm/undici",
      "name": "undici",
      "label": "undici",
-     "popularity": 385867309.0,
+     "popularity": 387698256.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -1030,7 +1030,7 @@
      "key": "npm/ws",
      "name": "ws",
      "label": "ws",
-     "popularity": 451180702.0,
+     "popularity": 449960210.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -1061,7 +1061,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00994,
-       "epss_percentile": 0.64228
+       "epss_percentile": 0.6424
       }
      ]
     },
@@ -1069,7 +1069,7 @@
      "key": "npm/jsonwebtoken",
      "name": "jsonwebtoken",
      "label": "jsonwebtoken",
-     "popularity": 90394250.0,
+     "popularity": 90545301.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -1080,7 +1080,7 @@
      "key": "npm/form-data",
      "name": "form-data",
      "label": "form-data",
-     "popularity": 260950019.0,
+     "popularity": 261907934.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -1091,7 +1091,7 @@
      "key": "npm/tar",
      "name": "tar",
      "label": "tar",
-     "popularity": 131122898.0,
+     "popularity": 131573025.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "HIGH",
@@ -1119,7 +1119,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00826,
-       "epss_percentile": 0.59112
+       "epss_percentile": 0.59117
       },
       {
        "id": "GHSA-343g-5v7x-x325",
@@ -1143,7 +1143,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00826,
-       "epss_percentile": 0.59114
+       "epss_percentile": 0.59118
       },
       {
        "id": "GHSA-9239-v992-p74f",
@@ -1167,7 +1167,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.008,
-       "epss_percentile": 0.58286
+       "epss_percentile": 0.5829
       },
       {
        "id": "GHSA-xm6h-2993-3ch9",
@@ -1191,7 +1191,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0081,
-       "epss_percentile": 0.58624
+       "epss_percentile": 0.58628
       },
       {
        "id": "GHSA-9hmx-4f52-v64x",
@@ -1215,7 +1215,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00647,
-       "epss_percentile": 0.5274
+       "epss_percentile": 0.52728
       },
       {
        "id": "GHSA-wpwg-r92p-fjjh",
@@ -1239,7 +1239,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00701,
-       "epss_percentile": 0.54938
+       "epss_percentile": 0.54931
       },
       {
        "id": "GHSA-rgjp-p5j7-w36x",
@@ -1263,7 +1263,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00826,
-       "epss_percentile": 0.59118
+       "epss_percentile": 0.59116
       },
       {
        "id": "GHSA-qv2w-fc3h-pm27",
@@ -1287,7 +1287,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00687,
-       "epss_percentile": 0.54422
+       "epss_percentile": 0.54413
       },
       {
        "id": "GHSA-p96f-8xj2-g85p",
@@ -1311,7 +1311,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00332,
-       "epss_percentile": 0.28287
+       "epss_percentile": 0.2826
       },
       {
        "id": "GHSA-mpg7-vg3p-wc3m",
@@ -1335,7 +1335,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01174,
-       "epss_percentile": 0.69024
+       "epss_percentile": 0.69042
       },
       {
        "id": "GHSA-ffhw-4r4q-5cwv",
@@ -1359,7 +1359,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00438,
-       "epss_percentile": 0.39863
+       "epss_percentile": 0.3984
       },
       {
        "id": "GHSA-7c32-79xj-j3jp",
@@ -1383,7 +1383,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00866,
-       "epss_percentile": 0.60334
+       "epss_percentile": 0.60343
       },
       {
        "id": "GHSA-72fp-85cc-g945",
@@ -1407,7 +1407,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00838,
-       "epss_percentile": 0.5947
+       "epss_percentile": 0.59475
       },
       {
        "id": "GHSA-ph3c-p786-j4rp",
@@ -1431,7 +1431,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00889,
-       "epss_percentile": 0.61009
+       "epss_percentile": 0.61017
       },
       {
        "id": "GHSA-mhqm-9wj8-w7r4",
@@ -1455,7 +1455,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00917,
-       "epss_percentile": 0.61869
+       "epss_percentile": 0.61881
       },
       {
        "id": "GHSA-jmj2-9c5q-vw73",
@@ -1479,7 +1479,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00986,
-       "epss_percentile": 0.64019
+       "epss_percentile": 0.6403
       },
       {
        "id": "GHSA-hqgx-p3r3-2cfg",
@@ -1503,7 +1503,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00942,
-       "epss_percentile": 0.62648
+       "epss_percentile": 0.62661
       },
       {
        "id": "GHSA-gvrf-jx37-rjv5",
@@ -1527,7 +1527,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00942,
-       "epss_percentile": 0.62648
+       "epss_percentile": 0.6266
       },
       {
        "id": "GHSA-6wwr-g865-f46r",
@@ -1551,7 +1551,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00917,
-       "epss_percentile": 0.6187
+       "epss_percentile": 0.61881
       },
       {
        "id": "GHSA-4pf9-5fpx-xmr6",
@@ -1575,7 +1575,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00942,
-       "epss_percentile": 0.62648
+       "epss_percentile": 0.6266
       },
       {
        "id": "GHSA-3wwj-8j6r-q339",
@@ -1599,7 +1599,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00942,
-       "epss_percentile": 0.62648
+       "epss_percentile": 0.6266
       },
       {
        "id": "GHSA-98v3-7xjr-fg83",
@@ -1623,7 +1623,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00587,
-       "epss_percentile": 0.49695
+       "epss_percentile": 0.49682
       },
       {
        "id": "GHSA-25mm-r35j-6hgm",
@@ -1647,7 +1647,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00668,
-       "epss_percentile": 0.53617
+       "epss_percentile": 0.53608
       }
      ]
     }
@@ -1717,7 +1717,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00617,
-       "epss_percentile": 0.51244
+       "epss_percentile": 0.5123
       },
       {
        "id": "GHSA-hp5x-9rj6-742r",
@@ -1743,7 +1743,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00752,
-       "epss_percentile": 0.56753
+       "epss_percentile": 0.5675
       },
       {
        "id": "GHSA-863v-qwvv-xg3r",
@@ -1769,7 +1769,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0055,
-       "epss_percentile": 0.47678
+       "epss_percentile": 0.47658
       },
       {
        "id": "GHSA-2q44-jvmf-fqjp",
@@ -1795,7 +1795,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00544,
-       "epss_percentile": 0.47325
+       "epss_percentile": 0.47303
       },
       {
        "id": "GHSA-q4vj-h54x-h77f",
@@ -1821,7 +1821,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00538,
-       "epss_percentile": 0.47007
+       "epss_percentile": 0.46984
       },
       {
        "id": "GHSA-fh3p-824r-m74q",
@@ -1847,7 +1847,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.03348,
-       "epss_percentile": 0.89285
+       "epss_percentile": 0.89304
       },
       {
        "id": "GHSA-c7wh-8726-4mmj",
@@ -1873,7 +1873,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00735,
-       "epss_percentile": 0.56168
+       "epss_percentile": 0.56167
       }
      ]
     },
@@ -2053,7 +2053,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00704,
-       "epss_percentile": 0.5505
+       "epss_percentile": 0.55044
       },
       {
        "id": "GHSA-5rmc-48h2-hvcm",
@@ -2078,7 +2078,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00612,
-       "epss_percentile": 0.51031
+       "epss_percentile": 0.51018
       },
       {
        "id": "GHSA-pw86-h8fm-j323",
@@ -2103,7 +2103,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00704,
-       "epss_percentile": 0.5505
+       "epss_percentile": 0.55044
       },
       {
        "id": "GHSA-28qf-cpwq-vmc2",
@@ -2128,7 +2128,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00585,
-       "epss_percentile": 0.49592
+       "epss_percentile": 0.49579
       },
       {
        "id": "GHSA-5pv8-vvhc-h7jv",
@@ -2153,7 +2153,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00517,
-       "epss_percentile": 0.45618
+       "epss_percentile": 0.456
       },
       {
        "id": "GHSA-24c4-3p7v-29cm",
@@ -2178,7 +2178,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00808,
-       "epss_percentile": 0.58551
+       "epss_percentile": 0.58555
       },
       {
        "id": "GHSA-3rp8-rxj8-mvjw",
@@ -2203,7 +2203,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00585,
-       "epss_percentile": 0.49593
+       "epss_percentile": 0.49579
       },
       {
        "id": "GHSA-xgw8-8ccx-rmqh",
@@ -2228,7 +2228,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00704,
-       "epss_percentile": 0.5505
+       "epss_percentile": 0.55045
       },
       {
        "id": "GHSA-jm3w-gw2p-xjfj",
@@ -2253,7 +2253,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00719,
-       "epss_percentile": 0.55612
+       "epss_percentile": 0.55605
       }
      ]
     },
@@ -2290,7 +2290,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00488,
-       "epss_percentile": 0.43734
+       "epss_percentile": 0.43714
       },
       {
        "id": "GHSA-xcvg-w56q-r89m",
@@ -2315,7 +2315,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00477,
-       "epss_percentile": 0.42956
+       "epss_percentile": 0.42934
       }
      ]
     },
@@ -2636,7 +2636,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01125,
-       "epss_percentile": 0.67805
+       "epss_percentile": 0.67821
       },
       {
        "id": "GHSA-cxwx-m655-xx65",
@@ -2662,7 +2662,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01046,
-       "epss_percentile": 0.65729
+       "epss_percentile": 0.6574
       },
       {
        "id": "GHSA-c5hg-8685-jpp7",
@@ -2687,7 +2687,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00809,
-       "epss_percentile": 0.58587
+       "epss_percentile": 0.58591
       },
       {
        "id": "GHSA-c35g-x539-955v",
@@ -2713,7 +2713,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01359,
-       "epss_percentile": 0.73052
+       "epss_percentile": 0.73072
       },
       {
        "id": "GHSA-ffhp-5cmr-mj35",
@@ -2739,7 +2739,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01359,
-       "epss_percentile": 0.73052
+       "epss_percentile": 0.73072
       },
       {
        "id": "GHSA-47mj-p88x-hjwc",
@@ -2764,7 +2764,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00804,
-       "epss_percentile": 0.58427
+       "epss_percentile": 0.58432
       },
       {
        "id": "GHSA-vq9m-jrff-ch65",
@@ -2788,7 +2788,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01223,
-       "epss_percentile": 0.70168
+       "epss_percentile": 0.70188
       },
       {
        "id": "GHSA-rqwp-67g9-2w53",
@@ -2812,7 +2812,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01976,
-       "epss_percentile": 0.81517
+       "epss_percentile": 0.81537
       },
       {
        "id": "GHSA-33rp-vg57-m8mm",
@@ -2837,7 +2837,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00468,
-       "epss_percentile": 0.42243
+       "epss_percentile": 0.42223
       },
       {
        "id": "GHSA-47j5-f64q-w7xc",
@@ -2862,7 +2862,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01875,
-       "epss_percentile": 0.80461
+       "epss_percentile": 0.80483
       },
       {
        "id": "GHSA-xvjv-g278-r2pg",
@@ -2886,7 +2886,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01894,
-       "epss_percentile": 0.80662
+       "epss_percentile": 0.80683
       },
       {
        "id": "GHSA-7r29-2rcm-vc52",
@@ -2910,7 +2910,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01976,
-       "epss_percentile": 0.81517
+       "epss_percentile": 0.81537
       },
       {
        "id": "GHSA-r8j6-g85r-97q8",
@@ -2935,7 +2935,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01223,
-       "epss_percentile": 0.70168
+       "epss_percentile": 0.70188
       }
      ]
     },
@@ -3014,7 +3014,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01892,
-       "epss_percentile": 0.80639
+       "epss_percentile": 0.80659
       },
       {
        "id": "GHSA-jwwr-vjj5-fwh3",
@@ -3039,7 +3039,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00452,
-       "epss_percentile": 0.41022
+       "epss_percentile": 0.41
       },
       {
        "id": "GHSA-qq45-j3hf-6c4j",
@@ -3064,7 +3064,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00488,
-       "epss_percentile": 0.43709
+       "epss_percentile": 0.43688
       },
       {
        "id": "GHSA-h75v-rcgg-854x",
@@ -3089,7 +3089,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00444,
-       "epss_percentile": 0.40427
+       "epss_percentile": 0.40402
       },
       {
        "id": "GHSA-v6gj-8rrw-2vg5",
@@ -3114,7 +3114,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.012,
-       "epss_percentile": 0.69628
+       "epss_percentile": 0.69649
       },
       {
        "id": "GHSA-jhxf-6qff-p2jg",
@@ -3139,7 +3139,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.02386,
-       "epss_percentile": 0.84748
+       "epss_percentile": 0.8477
       },
       {
        "id": "GHSA-f3q6-ghr7-mw27",
@@ -3164,7 +3164,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00819,
-       "epss_percentile": 0.58882
+       "epss_percentile": 0.58886
       }
      ]
     },
@@ -3223,7 +3223,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01892,
-       "epss_percentile": 0.80639
+       "epss_percentile": 0.80659
       },
       {
        "id": "GHSA-jhxf-6qff-p2jg",
@@ -3248,7 +3248,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.02386,
-       "epss_percentile": 0.84748
+       "epss_percentile": 0.8477
       }
      ]
     },
@@ -3365,7 +3365,7 @@
      "key": "crates/axum",
      "name": "axum",
      "label": "axum",
-     "popularity": 202979782.0,
+     "popularity": 204025605.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": 3.6,
      "worst_7d": "NONE",
@@ -3376,7 +3376,7 @@
      "key": "crates/deno",
      "name": "deno",
      "label": "Deno",
-     "popularity": 2203.0,
+     "popularity": 2213.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": 4.0,
      "worst_7d": "NONE",
@@ -3387,7 +3387,7 @@
      "key": "crates/tokio",
      "name": "tokio",
      "label": "tokio",
-     "popularity": 372224719.0,
+     "popularity": 374297815.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3398,7 +3398,7 @@
      "key": "crates/hyper",
      "name": "hyper",
      "label": "hyper",
-     "popularity": 346974955.0,
+     "popularity": 348752990.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3409,7 +3409,7 @@
      "key": "crates/reqwest",
      "name": "reqwest",
      "label": "reqwest",
-     "popularity": 319597877.0,
+     "popularity": 321133022.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3420,7 +3420,7 @@
      "key": "crates/h2",
      "name": "h2",
      "label": "h2",
-     "popularity": 269147281.0,
+     "popularity": 270344968.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3431,7 +3431,7 @@
      "key": "crates/rustls",
      "name": "rustls",
      "label": "rustls",
-     "popularity": 342634751.0,
+     "popularity": 344450283.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3442,7 +3442,7 @@
      "key": "crates/openssl",
      "name": "openssl",
      "label": "openssl",
-     "popularity": 99865859.0,
+     "popularity": 100259463.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3453,7 +3453,7 @@
      "key": "crates/ring",
      "name": "ring",
      "label": "ring",
-     "popularity": 285044482.0,
+     "popularity": 286696026.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3464,7 +3464,7 @@
      "key": "crates/serde_json",
      "name": "serde_json",
      "label": "serde_json",
-     "popularity": 526079075.0,
+     "popularity": 529121978.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "UNKNOWN",
@@ -3536,7 +3536,7 @@
      "key": "crates/regex",
      "name": "regex",
      "label": "regex",
-     "popularity": 395548263.0,
+     "popularity": 397641348.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3547,7 +3547,7 @@
      "key": "crates/url",
      "name": "url",
      "label": "url",
-     "popularity": 327445622.0,
+     "popularity": 329340334.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3581,7 +3581,7 @@
      "key": "crates/sqlx",
      "name": "sqlx",
      "label": "sqlx",
-     "popularity": 70689175.0,
+     "popularity": 71019900.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3592,7 +3592,7 @@
      "key": "crates/zip",
      "name": "zip",
      "label": "zip",
-     "popularity": 126822292.0,
+     "popularity": 127550587.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3613,7 +3613,7 @@
      "key": "packagist/laravel/framework",
      "name": "laravel/framework",
      "label": "Laravel",
-     "popularity": 31972959.0,
+     "popularity": 32043902.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": 7.6,
      "worst_7d": "NONE",
@@ -3642,7 +3642,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01084,
-       "epss_percentile": 0.66791
+       "epss_percentile": 0.66804
       },
       {
        "id": "GHSA-ww2c-pqp9-rvrq",
@@ -3666,7 +3666,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00222,
-       "epss_percentile": 0.1346
+       "epss_percentile": 0.13446
       },
       {
        "id": "GHSA-ch34-gjmh-c4hp",
@@ -3691,7 +3691,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00327,
-       "epss_percentile": 0.27733
+       "epss_percentile": 0.27705
       },
       {
        "id": "GHSA-h84h-g58v-xg2h",
@@ -3716,7 +3716,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0059,
-       "epss_percentile": 0.49866
+       "epss_percentile": 0.49852
       },
       {
        "id": "GHSA-h2hg-mfj4-rg7q",
@@ -3741,7 +3741,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0062,
-       "epss_percentile": 0.51447
+       "epss_percentile": 0.51435
       },
       {
        "id": "GHSA-wwq3-m3j5-wv66",
@@ -3766,7 +3766,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0044,
-       "epss_percentile": 0.40021
+       "epss_percentile": 0.39998
       },
       {
        "id": "GHSA-f3ph-5p6j-34xr",
@@ -3791,7 +3791,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00396,
-       "epss_percentile": 0.35827
+       "epss_percentile": 0.358
       },
       {
        "id": "GHSA-cgwv-q695-mj8g",
@@ -3816,7 +3816,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0053,
-       "epss_percentile": 0.46469
+       "epss_percentile": 0.46449
       },
       {
        "id": "GHSA-hv67-wfqj-w9xv",
@@ -3841,7 +3841,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00299,
-       "epss_percentile": 0.24135
+       "epss_percentile": 0.24111
       },
       {
        "id": "GHSA-hxc4-wvjf-r59p",
@@ -3866,7 +3866,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00427,
-       "epss_percentile": 0.38927
+       "epss_percentile": 0.38903
       },
       {
        "id": "GHSA-9966-43cq-4mpr",
@@ -3891,7 +3891,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00292,
-       "epss_percentile": 0.23246
+       "epss_percentile": 0.23223
       },
       {
        "id": "GHSA-gvpq-g4gw-8p4x",
@@ -3916,7 +3916,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00585,
-       "epss_percentile": 0.49605
+       "epss_percentile": 0.49592
       },
       {
        "id": "GHSA-cvfq-f547-rv2g",
@@ -3941,7 +3941,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00538,
-       "epss_percentile": 0.46959
+       "epss_percentile": 0.46936
       },
       {
        "id": "GHSA-hmj2-jgmw-v4m4",
@@ -3966,7 +3966,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00689,
-       "epss_percentile": 0.54504
+       "epss_percentile": 0.54496
       },
       {
        "id": "GHSA-559m-v249-7qw2",
@@ -3991,7 +3991,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00206,
-       "epss_percentile": 0.11001
+       "epss_percentile": 0.10989
       },
       {
        "id": "GHSA-5xc4-gpwg-p8wq",
@@ -4016,7 +4016,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00354,
-       "epss_percentile": 0.3111
+       "epss_percentile": 0.31082
       },
       {
        "id": "GHSA-6pxv-c29g-cc5h",
@@ -4041,7 +4041,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00458,
-       "epss_percentile": 0.4151
+       "epss_percentile": 0.41489
       },
       {
        "id": "GHSA-vfxr-r8f8-gfmp",
@@ -4065,7 +4065,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00424,
-       "epss_percentile": 0.3867
+       "epss_percentile": 0.38645
       },
       {
        "id": "GHSA-v5ch-g375-82r6",
@@ -4090,7 +4090,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00384,
-       "epss_percentile": 0.34609
+       "epss_percentile": 0.34578
       },
       {
        "id": "GHSA-6rv8-qj5v-p8ch",
@@ -4115,7 +4115,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00384,
-       "epss_percentile": 0.34609
+       "epss_percentile": 0.34578
       },
       {
        "id": "GHSA-cq3g-fj94-c8p3",
@@ -4140,7 +4140,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00426,
-       "epss_percentile": 0.38801
+       "epss_percentile": 0.38778
       },
       {
        "id": "GHSA-8h64-cpq2-9h2g",
@@ -4165,7 +4165,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00643,
-       "epss_percentile": 0.52514
+       "epss_percentile": 0.52504
       },
       {
        "id": "GHSA-63hm-g96r-2m2q",
@@ -4190,7 +4190,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00704,
-       "epss_percentile": 0.55028
+       "epss_percentile": 0.55022
       }
      ]
     },
@@ -4198,7 +4198,7 @@
      "key": "packagist/symfony/http-kernel",
      "name": "symfony/http-kernel",
      "label": "Symfony",
-     "popularity": 39416038.0,
+     "popularity": 40066001.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": 4.0,
      "worst_7d": "NONE",
@@ -4229,7 +4229,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00272,
-       "epss_percentile": 0.20704
+       "epss_percentile": 0.20679
       },
       {
        "id": "GHSA-8f57-m8wj-x65w",
@@ -4256,7 +4256,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00337,
-       "epss_percentile": 0.28934
+       "epss_percentile": 0.28907
       },
       {
        "id": "GHSA-q8jq-xrf4-v5j8",
@@ -4282,7 +4282,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00239,
-       "epss_percentile": 0.15855
+       "epss_percentile": 0.15835
       },
       {
        "id": "GHSA-c76g-9c4c-gxrw",
@@ -4308,7 +4308,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00262,
-       "epss_percentile": 0.19013
+       "epss_percentile": 0.18992
       },
       {
        "id": "GHSA-wm2w-4mgj-vw33",
@@ -4334,7 +4334,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0085,
-       "epss_percentile": 0.59854
+       "epss_percentile": 0.59861
       },
       {
        "id": "GHSA-5w3m-mfwg-9f8r",
@@ -4361,7 +4361,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00322,
-       "epss_percentile": 0.27075
+       "epss_percentile": 0.27045
       },
       {
        "id": "GHSA-4qpf-57w4-m3wc",
@@ -4388,7 +4388,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00207,
-       "epss_percentile": 0.11233
+       "epss_percentile": 0.11219
       },
       {
        "id": "GHSA-gq53-v8w2-gjhj",
@@ -4415,7 +4415,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00393,
-       "epss_percentile": 0.35533
+       "epss_percentile": 0.35505
       },
       {
        "id": "GHSA-hqp2-7rr8-hf26",
@@ -4443,7 +4443,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00327,
-       "epss_percentile": 0.27742
+       "epss_percentile": 0.27714
       },
       {
        "id": "GHSA-wg5q-m2ww-f3c9",
@@ -4470,7 +4470,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00233,
-       "epss_percentile": 0.14992
+       "epss_percentile": 0.14978
       },
       {
        "id": "GHSA-c7hm-wqwp-f9v8",
@@ -4497,7 +4497,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00228,
-       "epss_percentile": 0.14306
+       "epss_percentile": 0.14291
       },
       {
        "id": "GHSA-h38r-xrmh-cwhr",
@@ -4524,7 +4524,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00542,
-       "epss_percentile": 0.47236
+       "epss_percentile": 0.47213
       },
       {
        "id": "GHSA-xqw3-x93m-887x",
@@ -4551,7 +4551,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00472,
-       "epss_percentile": 0.42523
+       "epss_percentile": 0.42501
       }
      ]
     },
@@ -4559,7 +4559,7 @@
      "key": "packagist/drupal/core",
      "name": "drupal/core",
      "label": "Drupal core",
-     "popularity": 1949820.0,
+     "popularity": 1967280.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": 2.0,
      "worst_7d": "NONE",
@@ -4590,7 +4590,7 @@
        "kev": true,
        "kev_date_added": "2026-11-27",
        "epss": 0.55343,
-       "epss_percentile": 0.99097
+       "epss_percentile": 0.99099
       },
       {
        "id": "DRUPAL-CORE-2026-018",
@@ -4616,7 +4616,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00656,
-       "epss_percentile": 0.53131
+       "epss_percentile": 0.53123
       },
       {
        "id": "DRUPAL-CORE-2026-017",
@@ -4643,7 +4643,7 @@
        "kev": true,
        "kev_date_added": "2026-11-24",
        "epss": 0.16849,
-       "epss_percentile": 0.97231
+       "epss_percentile": 0.97234
       }
      ]
     },
@@ -4651,7 +4651,7 @@
      "key": "packagist/guzzlehttp/guzzle",
      "name": "guzzlehttp/guzzle",
      "label": "Guzzle",
-     "popularity": 43322606.0,
+     "popularity": 43592655.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4662,7 +4662,7 @@
      "key": "packagist/guzzlehttp/psr7",
      "name": "guzzlehttp/psr7",
      "label": "guzzle/psr7",
-     "popularity": 46052951.0,
+     "popularity": 44703073.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4673,7 +4673,7 @@
      "key": "packagist/monolog/monolog",
      "name": "monolog/monolog",
      "label": "Monolog",
-     "popularity": 40884101.0,
+     "popularity": 41249284.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4684,7 +4684,7 @@
      "key": "packagist/twig/twig",
      "name": "twig/twig",
      "label": "Twig",
-     "popularity": 15862406.0,
+     "popularity": 16008209.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4695,7 +4695,7 @@
      "key": "packagist/phpunit/phpunit",
      "name": "phpunit/phpunit",
      "label": "PHPUnit",
-     "popularity": 37951745.0,
+     "popularity": 38490699.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4706,7 +4706,7 @@
      "key": "packagist/league/flysystem",
      "name": "league/flysystem",
      "label": "Flysystem",
-     "popularity": 36442725.0,
+     "popularity": 35636236.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4717,7 +4717,7 @@
      "key": "packagist/league/commonmark",
      "name": "league/commonmark",
      "label": "CommonMark",
-     "popularity": 34231124.0,
+     "popularity": 33102342.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4728,7 +4728,7 @@
      "key": "packagist/nesbot/carbon",
      "name": "nesbot/carbon",
      "label": "Carbon",
-     "popularity": 35172742.0,
+     "popularity": 35213283.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "MEDIUM",
@@ -4756,7 +4756,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0084,
-       "epss_percentile": 0.59551
+       "epss_percentile": 0.59557
       },
       {
        "id": "GHSA-5m4p-gmwq-gpww",
@@ -4780,7 +4780,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0053,
-       "epss_percentile": 0.46469
+       "epss_percentile": 0.4645
       }
      ]
     },
@@ -4788,7 +4788,7 @@
      "key": "packagist/phpmailer/phpmailer",
      "name": "phpmailer/phpmailer",
      "label": "PHPMailer",
-     "popularity": 5151919.0,
+     "popularity": 5197539.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4799,7 +4799,7 @@
      "key": "packagist/firebase/php-jwt",
      "name": "firebase/php-jwt",
      "label": "php-jwt",
-     "popularity": 28062572.0,
+     "popularity": 28383886.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4810,7 +4810,7 @@
      "key": "packagist/phpseclib/phpseclib",
      "name": "phpseclib/phpseclib",
      "label": "phpseclib",
-     "popularity": 25259368.0,
+     "popularity": 24467941.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4859,7 +4859,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00387,
-       "epss_percentile": 0.34933
+       "epss_percentile": 0.34903
       },
       {
        "id": "GO-2026-7049",
@@ -4884,7 +4884,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00377,
-       "epss_percentile": 0.33746
+       "epss_percentile": 0.33717
       },
       {
        "id": "GO-2026-7037",
@@ -4909,7 +4909,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00387,
-       "epss_percentile": 0.34933
+       "epss_percentile": 0.34903
       },
       {
        "id": "GO-2026-7051",
@@ -4934,7 +4934,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00398,
-       "epss_percentile": 0.36117
+       "epss_percentile": 0.36092
       },
       {
        "id": "GO-2026-7052",
@@ -4959,7 +4959,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00398,
-       "epss_percentile": 0.36117
+       "epss_percentile": 0.36092
       },
       {
        "id": "GO-2026-7039",
@@ -4984,7 +4984,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00387,
-       "epss_percentile": 0.34933
+       "epss_percentile": 0.34903
       }
      ]
     },
@@ -5020,7 +5020,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00398,
-       "epss_percentile": 0.36117
+       "epss_percentile": 0.36092
       },
       {
        "id": "GO-2026-7052",
@@ -5044,7 +5044,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00398,
-       "epss_percentile": 0.36117
+       "epss_percentile": 0.36092
       }
      ]
     },
@@ -5221,7 +5221,7 @@
      "key": "rubygems/rails",
      "name": "rails",
      "label": "Ruby on Rails",
-     "popularity": 831125628.0,
+     "popularity": 831284226.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": 5.7,
      "worst_7d": "NONE",
@@ -5250,7 +5250,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00732,
-       "epss_percentile": 0.56061
+       "epss_percentile": 0.56058
       },
       {
        "id": "GHSA-rwvh-fw6r-pwvp",
@@ -5275,7 +5275,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00435,
-       "epss_percentile": 0.39583
+       "epss_percentile": 0.39559
       },
       {
        "id": "GHSA-x6mj-8jx9-qhqv",
@@ -5300,7 +5300,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00401,
-       "epss_percentile": 0.3644
+       "epss_percentile": 0.36416
       },
       {
        "id": "GHSA-v6rj-xm57-3p59",
@@ -5325,7 +5325,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00362,
-       "epss_percentile": 0.31988
+       "epss_percentile": 0.31957
       },
       {
        "id": "GHSA-rq8q-p985-fjq7",
@@ -5350,7 +5350,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00314,
-       "epss_percentile": 0.26078
+       "epss_percentile": 0.26049
       },
       {
        "id": "GHSA-2p2f-4rq4-gjwc",
@@ -5375,7 +5375,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00357,
-       "epss_percentile": 0.31364
+       "epss_percentile": 0.31335
       },
       {
        "id": "GHSA-3w93-6hmw-whh4",
@@ -5400,7 +5400,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00155,
-       "epss_percentile": 0.04721
+       "epss_percentile": 0.04711
       },
       {
        "id": "GHSA-wm3x-v3qw-4jh3",
@@ -5425,7 +5425,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00625,
-       "epss_percentile": 0.5169
+       "epss_percentile": 0.5168
       },
       {
        "id": "GHSA-68p9-83h6-5wpj",
@@ -5450,32 +5450,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00269,
-       "epss_percentile": 0.20148
-      },
-      {
-       "id": "GHSA-3f4q-8x5m-76v8",
-       "aliases": [
-        "CVE-2026-126188"
-       ],
-       "cves": [
-        "CVE-2026-126188"
-       ],
-       "published": "2026-11-12T21:54:18Z",
-       "summary": "Active Storage: Possible local file disclosure in video previews and analysis",
-       "severity": "LOW",
-       "severity_source": "GitHub Advisory",
-       "cvss": 3.7,
-       "cvss_source": "advisory",
-       "fixed": [
-        "8.1.4.1",
-        "8.0.5.2"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-3f4q-8x5m-76v8",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00341,
-       "epss_percentile": 0.29458
+       "epss_percentile": 0.20124
       }
      ]
     },
@@ -5483,7 +5458,7 @@
      "key": "rubygems/rack",
      "name": "rack",
      "label": "rack",
-     "popularity": 1413031721.0,
+     "popularity": 1413268071.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -5512,7 +5487,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00644,
-       "epss_percentile": 0.52588
+       "epss_percentile": 0.52578
       },
       {
        "id": "GHSA-f7cc-57h7-qrcg",
@@ -5538,7 +5513,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00607,
-       "epss_percentile": 0.5075
+       "epss_percentile": 0.50738
       },
       {
        "id": "GHSA-mhj6-xc86-54m8",
@@ -5564,7 +5539,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00818,
-       "epss_percentile": 0.5887
+       "epss_percentile": 0.58874
       },
       {
        "id": "GHSA-r243-pfwh-7rpx",
@@ -5590,7 +5565,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00568,
-       "epss_percentile": 0.48727
+       "epss_percentile": 0.48708
       },
       {
        "id": "GHSA-frgv-948x-h96g",
@@ -5616,7 +5591,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00477,
-       "epss_percentile": 0.42922
+       "epss_percentile": 0.429
       }
      ]
     },
@@ -5624,7 +5599,7 @@
      "key": "rubygems/nokogiri",
      "name": "nokogiri",
      "label": "nokogiri",
-     "popularity": 1320845574.0,
+     "popularity": 1321116942.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -5635,7 +5610,7 @@
      "key": "rubygems/puma",
      "name": "puma",
      "label": "puma",
-     "popularity": 644557837.0,
+     "popularity": 644730165.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -5646,7 +5621,7 @@
      "key": "rubygems/devise",
      "name": "devise",
      "label": "devise",
-     "popularity": 310464739.0,
+     "popularity": 310526006.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -5657,7 +5632,7 @@
      "key": "rubygems/sidekiq",
      "name": "sidekiq",
      "label": "sidekiq",
-     "popularity": 354821830.0,
+     "popularity": 354883815.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -5668,7 +5643,7 @@
      "key": "rubygems/faraday",
      "name": "faraday",
      "label": "faraday",
-     "popularity": 1320914529.0,
+     "popularity": 1321107503.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -5679,7 +5654,7 @@
      "key": "rubygems/net-imap",
      "name": "net-imap",
      "label": "net-imap",
-     "popularity": 419204560.0,
+     "popularity": 419386857.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -5732,7 +5707,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00985,
-       "epss_percentile": 0.63972
+       "epss_percentile": 0.63984
       },
       {
        "id": "EEF-CVE-2026-128361",
@@ -5760,7 +5735,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00815,
-       "epss_percentile": 0.58786
+       "epss_percentile": 0.58789
       },
       {
        "id": "EEF-CVE-2026-129344",
@@ -5788,7 +5763,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00968,
-       "epss_percentile": 0.63442
+       "epss_percentile": 0.63456
       }
      ]
     },
@@ -5826,8 +5801,8 @@
        "malicious": false,
        "kev": false,
        "kev_date_added": null,
-       "epss": 0.00631,
-       "epss_percentile": 0.51973
+       "epss": 0.0083,
+       "epss_percentile": 0.59229
       },
       {
        "id": "EEF-CVE-2026-126334",
@@ -5854,7 +5829,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00656,
-       "epss_percentile": 0.53094
+       "epss_percentile": 0.53086
       }
      ]
     },
@@ -5891,7 +5866,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00562,
-       "epss_percentile": 0.48399
+       "epss_percentile": 0.4838
       }
      ]
     },
@@ -5976,7 +5951,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00839,
-       "epss_percentile": 0.5951
+       "epss_percentile": 0.59516
       },
       {
        "id": "BIT-libphp-2026-129538",
@@ -6006,7 +5981,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.12818,
-       "epss_percentile": 0.96516
+       "epss_percentile": 0.96521
       },
       {
        "id": "BIT-libphp-2026-129506",
@@ -6036,7 +6011,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01938,
-       "epss_percentile": 0.81148
+       "epss_percentile": 0.81169
       },
       {
        "id": "BIT-libphp-2026-129501",
@@ -6064,7 +6039,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0065,
-       "epss_percentile": 0.52871
+       "epss_percentile": 0.52861
       },
       {
        "id": "BIT-libphp-2026-129496",
@@ -6094,7 +6069,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.11073,
-       "epss_percentile": 0.96153
+       "epss_percentile": 0.96158
       },
       {
        "id": "BIT-libphp-2026-129481",
@@ -6123,7 +6098,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.08638,
-       "epss_percentile": 0.95364
+       "epss_percentile": 0.9537
       },
       {
        "id": "BIT-libphp-2026-129474",
@@ -6150,7 +6125,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.21169,
-       "epss_percentile": 0.97724
+       "epss_percentile": 0.97728
       },
       {
        "id": "BIT-libphp-2026-129438",
@@ -6177,7 +6152,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00562,
-       "epss_percentile": 0.4835
+       "epss_percentile": 0.48333
       },
       {
        "id": "BIT-libphp-2026-129292",
@@ -6207,7 +6182,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0107,
-       "epss_percentile": 0.66409
+       "epss_percentile": 0.66422
       },
       {
        "id": "BIT-libphp-2026-129291",
@@ -6237,7 +6212,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01879,
-       "epss_percentile": 0.80495
+       "epss_percentile": 0.80516
       },
       {
        "id": "BIT-libphp-2026-129289",
@@ -6267,7 +6242,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.51133,
-       "epss_percentile": 0.99006
+       "epss_percentile": 0.99008
       },
       {
        "id": "BIT-libphp-2026-129182",
@@ -6294,7 +6269,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.2398,
-       "epss_percentile": 0.97957
+       "epss_percentile": 0.9796
       },
       {
        "id": "BIT-libphp-2026-128090",
@@ -6324,7 +6299,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00318,
-       "epss_percentile": 0.26626
+       "epss_percentile": 0.26595
       },
       {
        "id": "BIT-libphp-2026-128064",
@@ -6354,7 +6329,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.003,
-       "epss_percentile": 0.24253
+       "epss_percentile": 0.2423
       },
       {
        "id": "BIT-libphp-2026-127960",
@@ -6384,7 +6359,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00429,
-       "epss_percentile": 0.39083
+       "epss_percentile": 0.39058
       },
       {
        "id": "BIT-libphp-2026-126714",
@@ -6414,7 +6389,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.316,
-       "epss_percentile": 0.98385
+       "epss_percentile": 0.98389
       },
       {
        "id": "BIT-libphp-2026-115560",
@@ -6482,7 +6457,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00955,
-       "epss_percentile": 0.63031
+       "epss_percentile": 0.63044
       },
       {
        "id": "BIT-node-2026-123877",
@@ -6509,7 +6484,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00251,
-       "epss_percentile": 0.17454
+       "epss_percentile": 0.17436
       },
       {
        "id": "BIT-node-2026-123875",
@@ -6536,7 +6511,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00492,
-       "epss_percentile": 0.43999
+       "epss_percentile": 0.43978
       },
       {
        "id": "BIT-node-2026-123874",
@@ -6562,7 +6537,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00586,
-       "epss_percentile": 0.49657
+       "epss_percentile": 0.49644
       },
       {
        "id": "BIT-node-2026-123872",
@@ -6589,7 +6564,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00384,
-       "epss_percentile": 0.34523
+       "epss_percentile": 0.34493
       },
       {
        "id": "BIT-node-2026-123871",
@@ -6616,7 +6591,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00203,
-       "epss_percentile": 0.10599
+       "epss_percentile": 0.10587
       },
       {
        "id": "BIT-node-2026-123868",
@@ -6642,7 +6617,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00449,
-       "epss_percentile": 0.40804
+       "epss_percentile": 0.40781
       },
       {
        "id": "BIT-node-2026-123867",
@@ -6669,7 +6644,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00288,
-       "epss_percentile": 0.22783
+       "epss_percentile": 0.2276
       },
       {
        "id": "BIT-node-2026-123866",
@@ -6696,7 +6671,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00517,
-       "epss_percentile": 0.45653
+       "epss_percentile": 0.45634
       },
       {
        "id": "BIT-node-2026-123865",
@@ -6723,7 +6698,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01131,
-       "epss_percentile": 0.67948
+       "epss_percentile": 0.67965
       },
       {
        "id": "BIT-node-2026-123864",
@@ -6750,7 +6725,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00367,
-       "epss_percentile": 0.32565
+       "epss_percentile": 0.32536
       },
       {
        "id": "BIT-node-2026-123863",
@@ -6776,7 +6751,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00508,
-       "epss_percentile": 0.4504
+       "epss_percentile": 0.45021
       },
       {
        "id": "BIT-node-2026-123862",
@@ -6803,7 +6778,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00172,
-       "epss_percentile": 0.06731
+       "epss_percentile": 0.06722
       },
       {
        "id": "BIT-node-2026-123829",
@@ -6830,7 +6805,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00155,
-       "epss_percentile": 0.04726
+       "epss_percentile": 0.04717
       },
       {
        "id": "BIT-node-2026-123828",
@@ -6856,7 +6831,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00602,
-       "epss_percentile": 0.50501
+       "epss_percentile": 0.50489
       }
      ]
     },
@@ -6894,7 +6869,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01198,
-       "epss_percentile": 0.69591
+       "epss_percentile": 0.69612
       },
       {
        "id": "BIT-libpython-2026-19552",
@@ -6918,7 +6893,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0029,
-       "epss_percentile": 0.23006
+       "epss_percentile": 0.22984
       },
       {
        "id": "BIT-libpython-2026-16052",
@@ -6944,7 +6919,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00376,
-       "epss_percentile": 0.33633
+       "epss_percentile": 0.33605
       },
       {
        "id": "BIT-libpython-2026-115791",
@@ -6970,7 +6945,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00161,
-       "epss_percentile": 0.05329
+       "epss_percentile": 0.05322
       },
       {
        "id": "BIT-libpython-2026-115559",
@@ -6996,7 +6971,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00201,
-       "epss_percentile": 0.10345
+       "epss_percentile": 0.10334
       },
       {
        "id": "BIT-libpython-2026-119170",
@@ -7022,7 +6997,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0047,
-       "epss_percentile": 0.42373
+       "epss_percentile": 0.42353
       },
       {
        "id": "BIT-libpython-2026-116566",
@@ -7049,7 +7024,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00258,
-       "epss_percentile": 0.18447
+       "epss_percentile": 0.18425
       },
       {
        "id": "BIT-libpython-2026-103995",
@@ -7076,7 +7051,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00388,
-       "epss_percentile": 0.35053
+       "epss_percentile": 0.35024
       }
      ]
     },
@@ -7120,7 +7095,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00168,
-       "epss_percentile": 0.06233
+       "epss_percentile": 0.06227
       },
       {
        "id": "BIT-java-2026-91484",
@@ -7147,7 +7122,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00123,
-       "epss_percentile": 0.02193
+       "epss_percentile": 0.0219
       },
       {
        "id": "BIT-java-2026-91464",
@@ -7179,7 +7154,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00337,
-       "epss_percentile": 0.28848
+       "epss_percentile": 0.2882
       },
       {
        "id": "BIT-java-2026-91463",
@@ -7211,7 +7186,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00227,
-       "epss_percentile": 0.14194
+       "epss_percentile": 0.14179
       },
       {
        "id": "BIT-java-2026-91462",
@@ -7243,7 +7218,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0028,
-       "epss_percentile": 0.21724
+       "epss_percentile": 0.21692
       },
       {
        "id": "BIT-java-2026-91461",
@@ -7275,7 +7250,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00187,
-       "epss_percentile": 0.08546
+       "epss_percentile": 0.08534
       },
       {
        "id": "BIT-java-2026-91453",
@@ -7307,7 +7282,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0029,
-       "epss_percentile": 0.2292
+       "epss_percentile": 0.22898
       },
       {
        "id": "BIT-java-2026-91452",
@@ -7339,7 +7314,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0029,
-       "epss_percentile": 0.2292
+       "epss_percentile": 0.22897
       },
       {
        "id": "BIT-java-2026-91451",
@@ -7370,7 +7345,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0029,
-       "epss_percentile": 0.2292
+       "epss_percentile": 0.22897
       },
       {
        "id": "BIT-java-2026-91418",
@@ -7402,7 +7377,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00411,
-       "epss_percentile": 0.37488
+       "epss_percentile": 0.37463
       },
       {
        "id": "BIT-java-2026-91417",
@@ -7429,7 +7404,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00306,
-       "epss_percentile": 0.25063
+       "epss_percentile": 0.2504
       },
       {
        "id": "BIT-java-2026-91415",
@@ -7461,7 +7436,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00249,
-       "epss_percentile": 0.17148
+       "epss_percentile": 0.17132
       },
       {
        "id": "BIT-java-2026-91411",
@@ -7489,7 +7464,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00267,
-       "epss_percentile": 0.19796
+       "epss_percentile": 0.19772
       },
       {
        "id": "BIT-java-2026-91410",
@@ -7520,7 +7495,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00306,
-       "epss_percentile": 0.25063
+       "epss_percentile": 0.2504
       },
       {
        "id": "BIT-java-2026-91409",
@@ -7546,7 +7521,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00379,
-       "epss_percentile": 0.33987
+       "epss_percentile": 0.33957
       },
       {
        "id": "BIT-java-2026-91402",
@@ -7573,7 +7548,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00243,
-       "epss_percentile": 0.16307
+       "epss_percentile": 0.16292
       },
       {
        "id": "BIT-java-2026-91400",
@@ -7605,7 +7580,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00323,
-       "epss_percentile": 0.27221
+       "epss_percentile": 0.27192
       },
       {
        "id": "BIT-java-2026-91398",
@@ -7637,7 +7612,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0024,
-       "epss_percentile": 0.15992
+       "epss_percentile": 0.15971
       },
       {
        "id": "BIT-java-2026-91397",
@@ -7669,7 +7644,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00106,
-       "epss_percentile": 0.01147
+       "epss_percentile": 0.01143
       },
       {
        "id": "BIT-java-2026-91396",
@@ -7697,7 +7672,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00333,
-       "epss_percentile": 0.28393
+       "epss_percentile": 0.28365
       },
       {
        "id": "BIT-java-2026-91395",
@@ -7725,7 +7700,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00253,
-       "epss_percentile": 0.17717
+       "epss_percentile": 0.17697
       },
       {
        "id": "BIT-java-2026-91394",
@@ -7755,7 +7730,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00433,
-       "epss_percentile": 0.39435
+       "epss_percentile": 0.39411
       },
       {
        "id": "BIT-java-2026-91385",
@@ -7782,7 +7757,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00181,
-       "epss_percentile": 0.07867
+       "epss_percentile": 0.07858
       },
       {
        "id": "BIT-java-2026-91382",
@@ -7811,7 +7786,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00377,
-       "epss_percentile": 0.33702
+       "epss_percentile": 0.33673
       },
       {
        "id": "BIT-java-2026-91381",
@@ -7838,7 +7813,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00239,
-       "epss_percentile": 0.15775
+       "epss_percentile": 0.15755
       },
       {
        "id": "BIT-java-2026-91380",
@@ -7870,7 +7845,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00097,
-       "epss_percentile": 0.00718
+       "epss_percentile": 0.00717
       },
       {
        "id": "BIT-java-2026-91379",
@@ -7902,7 +7877,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00122,
-       "epss_percentile": 0.02101
+       "epss_percentile": 0.02098
       },
       {
        "id": "BIT-java-2026-91375",
@@ -7966,7 +7941,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00168,
-       "epss_percentile": 0.06234
+       "epss_percentile": 0.06227
       },
       {
        "id": "BIT-java-2026-91373",
@@ -7997,7 +7972,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00441,
-       "epss_percentile": 0.40098
+       "epss_percentile": 0.40074
       },
       {
        "id": "BIT-java-2026-91335",
@@ -8029,7 +8004,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0021,
-       "epss_percentile": 0.11555
+       "epss_percentile": 0.11542
       },
       {
        "id": "BIT-java-2026-91334",
@@ -8061,7 +8036,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00208,
-       "epss_percentile": 0.11369
+       "epss_percentile": 0.11355
       },
       {
        "id": "BIT-java-2026-91333",
@@ -8089,7 +8064,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00272,
-       "epss_percentile": 0.20646
+       "epss_percentile": 0.20621
       },
       {
        "id": "BIT-java-2026-91332",
@@ -8121,7 +8096,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0029,
-       "epss_percentile": 0.2292
+       "epss_percentile": 0.22897
       },
       {
        "id": "BIT-java-2026-87367",
@@ -8153,7 +8128,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00252,
-       "epss_percentile": 0.17538
+       "epss_percentile": 0.17519
       },
       {
        "id": "BIT-java-2026-87294",
@@ -8185,7 +8160,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00262,
-       "epss_percentile": 0.19005
+       "epss_percentile": 0.18984
       },
       {
        "id": "BIT-java-2026-87293",
@@ -8212,7 +8187,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00214,
-       "epss_percentile": 0.12281
+       "epss_percentile": 0.1227
       },
       {
        "id": "BIT-java-2026-87292",
@@ -8244,7 +8219,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00239,
-       "epss_percentile": 0.15775
+       "epss_percentile": 0.15755
       },
       {
        "id": "BIT-java-2026-87290",
@@ -8276,7 +8251,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00327,
-       "epss_percentile": 0.27707
+       "epss_percentile": 0.27679
       },
       {
        "id": "BIT-java-2026-87291",
@@ -8304,7 +8279,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00308,
-       "epss_percentile": 0.25278
+       "epss_percentile": 0.25252
       },
       {
        "id": "BIT-java-2026-87255",
@@ -8331,7 +8306,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00308,
-       "epss_percentile": 0.25315
+       "epss_percentile": 0.2529
       },
       {
        "id": "BIT-java-2026-83400",
@@ -8363,7 +8338,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00396,
-       "epss_percentile": 0.35878
+       "epss_percentile": 0.35851
       },
       {
        "id": "BIT-java-2026-83395",
@@ -8395,7 +8370,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00327,
-       "epss_percentile": 0.27717
+       "epss_percentile": 0.27689
       },
       {
        "id": "BIT-java-2026-83387",
@@ -8427,7 +8402,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00327,
-       "epss_percentile": 0.27707
+       "epss_percentile": 0.27679
       },
       {
        "id": "BIT-java-2026-83381",
@@ -8459,7 +8434,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00226,
-       "epss_percentile": 0.1395
+       "epss_percentile": 0.13933
       },
       {
        "id": "BIT-java-2026-83380",
@@ -8491,7 +8466,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00356,
-       "epss_percentile": 0.31234
+       "epss_percentile": 0.31205
       },
       {
        "id": "BIT-java-2026-83378",
@@ -8519,7 +8494,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00214,
-       "epss_percentile": 0.12281
+       "epss_percentile": 0.1227
       },
       {
        "id": "BIT-java-2026-83376",
@@ -8551,7 +8526,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00257,
-       "epss_percentile": 0.18323
+       "epss_percentile": 0.18299
       },
       {
        "id": "BIT-java-2026-83374",
@@ -8583,7 +8558,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00295,
-       "epss_percentile": 0.23624
+       "epss_percentile": 0.23601
       },
       {
        "id": "BIT-java-2026-101737",
@@ -8609,7 +8584,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00456,
-       "epss_percentile": 0.41342
+       "epss_percentile": 0.4132
       },
       {
        "id": "BIT-java-2026-101516",
@@ -8641,7 +8616,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00325,
-       "epss_percentile": 0.27411
+       "epss_percentile": 0.27384
       },
       {
        "id": "BIT-java-2026-114940",
@@ -8674,7 +8649,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0031,
-       "epss_percentile": 0.25528
+       "epss_percentile": 0.25503
       },
       {
        "id": "BIT-java-2026-114941",
@@ -8703,7 +8678,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00215,
-       "epss_percentile": 0.12377
+       "epss_percentile": 0.12367
       },
       {
        "id": "BIT-java-2026-114942",
@@ -8732,7 +8707,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00215,
-       "epss_percentile": 0.12377
+       "epss_percentile": 0.12367
       },
       {
        "id": "BIT-java-2026-114943",
@@ -8765,7 +8740,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00239,
-       "epss_percentile": 0.15864
+       "epss_percentile": 0.15845
       },
       {
        "id": "BIT-java-2026-114944",
@@ -8798,7 +8773,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00215,
-       "epss_percentile": 0.12435
+       "epss_percentile": 0.12425
       },
       {
        "id": "BIT-java-2026-114945",
@@ -8827,7 +8802,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00214,
-       "epss_percentile": 0.12331
+       "epss_percentile": 0.1232
       },
       {
        "id": "BIT-java-2026-114946",
@@ -8860,7 +8835,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00214,
-       "epss_percentile": 0.12281
+       "epss_percentile": 0.12271
       },
       {
        "id": "BIT-java-2026-114947",
@@ -8888,7 +8863,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0013,
-       "epss_percentile": 0.02763
+       "epss_percentile": 0.0276
       },
       {
        "id": "BIT-java-2026-114938",
@@ -8921,7 +8896,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.63296,
-       "epss_percentile": 0.99261
+       "epss_percentile": 0.99262
       },
       {
        "id": "BIT-java-2026-114939",
@@ -8954,7 +8929,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0031,
-       "epss_percentile": 0.25528
+       "epss_percentile": 0.25503
       }
      ]
     },
@@ -8994,7 +8969,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01973,
-       "epss_percentile": 0.81487
+       "epss_percentile": 0.81507
       },
       {
        "id": "BIT-ruby-2026-97229",
@@ -9022,7 +8997,7 @@
        "kev": true,
        "kev_date_added": "2026-10-29",
        "epss": 0.73405,
-       "epss_percentile": 0.99501
+       "epss_percentile": 0.99502
       }
      ]
     },
@@ -9083,7 +9058,7 @@
        "kev": true,
        "kev_date_added": "2026-11-03",
        "epss": 0.48817,
-       "epss_percentile": 0.98953
+       "epss_percentile": 0.98956
       }
      ]
     },
@@ -9122,7 +9097,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0061,
-       "epss_percentile": 0.5093
+       "epss_percentile": 0.50917
       },
       {
        "id": "BIT-nginx-2026-123634",
@@ -9148,7 +9123,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.1664,
-       "epss_percentile": 0.97204
+       "epss_percentile": 0.97206
       },
       {
        "id": "BIT-nginx-2026-123633",
@@ -9175,7 +9150,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.19274,
-       "epss_percentile": 0.97504
+       "epss_percentile": 0.97507
       },
       {
        "id": "BIT-nginx-2026-123007",
@@ -9202,7 +9177,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.31089,
-       "epss_percentile": 0.98361
+       "epss_percentile": 0.98363
       },
       {
        "id": "BIT-nginx-2026-121810",
@@ -9228,7 +9203,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.15727,
-       "epss_percentile": 0.97054
+       "epss_percentile": 0.97057
       },
       {
        "id": "BIT-nginx-2026-120993",
@@ -9253,7 +9228,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01988,
-       "epss_percentile": 0.81637
+       "epss_percentile": 0.81657
       },
       {
        "id": "BIT-nginx-2026-120967",
@@ -9279,7 +9254,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00466,
-       "epss_percentile": 0.42132
+       "epss_percentile": 0.42111
       },
       {
        "id": "BIT-nginx-2026-113425",
@@ -9305,7 +9280,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.1348,
-       "epss_percentile": 0.96657
+       "epss_percentile": 0.96661
       }
      ]
     },
@@ -9341,7 +9316,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00468,
-       "epss_percentile": 0.42258
+       "epss_percentile": 0.42238
       },
       {
        "id": "BIT-apache-2026-106023",
@@ -9365,7 +9340,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.16526,
-       "epss_percentile": 0.97185
+       "epss_percentile": 0.97188
       },
       {
        "id": "BIT-apache-2026-119618",
@@ -9389,7 +9364,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.24851,
-       "epss_percentile": 0.98019
+       "epss_percentile": 0.98023
       }
      ]
     },
@@ -9427,7 +9402,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00139,
-       "epss_percentile": 0.03409
+       "epss_percentile": 0.03404
       },
       {
        "id": "BIT-tomcat-2026-25854",
@@ -9454,7 +9429,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00706,
-       "epss_percentile": 0.55101
+       "epss_percentile": 0.55094
       },
       {
        "id": "BIT-tomcat-2026-24880",
@@ -9481,7 +9456,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00678,
-       "epss_percentile": 0.5404
+       "epss_percentile": 0.54036
       },
       {
        "id": "BIT-tomcat-2026-121649",
@@ -9507,7 +9482,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00311,
-       "epss_percentile": 0.25642
+       "epss_percentile": 0.25614
       },
       {
        "id": "BIT-tomcat-2026-118436",
@@ -9533,7 +9508,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00376,
-       "epss_percentile": 0.3357
+       "epss_percentile": 0.33541
       },
       {
        "id": "BIT-tomcat-2026-118233",
@@ -9559,7 +9534,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00376,
-       "epss_percentile": 0.3357
+       "epss_percentile": 0.33542
       },
       {
        "id": "BIT-tomcat-2026-118028",
@@ -9586,7 +9561,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00523,
-       "epss_percentile": 0.46053
+       "epss_percentile": 0.46032
       },
       {
        "id": "BIT-tomcat-2026-116830",
@@ -9612,7 +9587,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00376,
-       "epss_percentile": 0.3357
+       "epss_percentile": 0.33541
       },
       {
        "id": "BIT-tomcat-2026-116600",
@@ -9638,7 +9613,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00397,
-       "epss_percentile": 0.36028
+       "epss_percentile": 0.36001
       },
       {
        "id": "BIT-tomcat-2026-116561",
@@ -9664,7 +9639,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00625,
-       "epss_percentile": 0.51692
+       "epss_percentile": 0.51682
       },
       {
        "id": "BIT-tomcat-2026-106012",
@@ -9690,7 +9665,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00232,
-       "epss_percentile": 0.14778
+       "epss_percentile": 0.14763
       },
       {
        "id": "BIT-tomcat-2024-21733",
@@ -9716,7 +9691,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.12802,
-       "epss_percentile": 0.96512
+       "epss_percentile": 0.96516
       },
       {
        "id": "BIT-tomcat-2026-87022",
@@ -9743,7 +9718,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0052,
-       "epss_percentile": 0.4583
+       "epss_percentile": 0.45812
       },
       {
        "id": "BIT-tomcat-2026-75973",
@@ -9770,7 +9745,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00518,
-       "epss_percentile": 0.45674
+       "epss_percentile": 0.45656
       },
       {
        "id": "BIT-tomcat-2026-133325",
@@ -9796,7 +9771,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0064,
-       "epss_percentile": 0.52377
+       "epss_percentile": 0.52367
       },
       {
        "id": "BIT-tomcat-2026-117517",
@@ -9822,7 +9797,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00285,
-       "epss_percentile": 0.22314
+       "epss_percentile": 0.22287
       }
      ]
     },
@@ -9836,6 +9811,452 @@
      "worst_7d": "NONE",
      "worst_30d": "HIGH",
      "vulns": [
+      {
+       "id": "BIT-postgresql-2026-6467",
+       "aliases": [
+        "CVE-2026-6467"
+       ],
+       "cves": [
+        "CVE-2026-6467"
+       ],
+       "published": "2026-11-27T05:53:17Z",
+       "summary": "PostgreSQL extension script schema mishandling executes arbitrary SQL",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 7.2,
+       "cvss_source": "NVD",
+       "fixed": [
+        "14.25.0",
+        "15.20.0",
+        "16.16.0",
+        "17.12.0",
+        "18.7.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-6467",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00486,
+       "epss_percentile": 0.43604
+      },
+      {
+       "id": "BIT-postgresql-2026-6460",
+       "aliases": [
+        "CVE-2026-6460"
+       ],
+       "cves": [
+        "CVE-2026-6460"
+       ],
+       "published": "2026-11-27T05:53:15Z",
+       "summary": "PostgreSQL type confusion after ALTER ... SET DATA TYPE executes arbitrary code",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 8.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "14.25.0",
+        "15.20.0",
+        "16.16.0",
+        "17.12.0",
+        "18.7.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-6460",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00635,
+       "epss_percentile": 0.52151
+      },
+      {
+       "id": "BIT-postgresql-2026-18447",
+       "aliases": [
+        "CVE-2026-18447"
+       ],
+       "cves": [
+        "CVE-2026-18447"
+       ],
+       "published": "2026-11-27T05:53:09Z",
+       "summary": "PostgreSQL output parameter type confusion executes arbitrary code",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 8.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "14.25.0",
+        "15.20.0",
+        "16.16.0",
+        "17.12.0",
+        "18.7.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-18447",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00572,
+       "epss_percentile": 0.48891
+      },
+      {
+       "id": "BIT-postgresql-2026-16240",
+       "aliases": [
+        "CVE-2026-16240"
+       ],
+       "cves": [
+        "CVE-2026-16240"
+       ],
+       "published": "2026-11-27T05:53:05Z",
+       "summary": "PostgreSQL pg_basebackup can use backup manifest content as a format string",
+       "severity": "LOW",
+       "severity_source": "Bitnami",
+       "cvss": 3.7,
+       "cvss_source": "NVD",
+       "fixed": [
+        "14.25.0",
+        "15.20.0",
+        "16.16.0",
+        "17.12.0",
+        "18.7.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-16240",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00256,
+       "epss_percentile": 0.18168
+      },
+      {
+       "id": "BIT-postgresql-2026-16237",
+       "aliases": [
+        "CVE-2026-16237"
+       ],
+       "cves": [
+        "CVE-2026-16237"
+       ],
+       "published": "2026-11-27T05:53:02Z",
+       "summary": "PostgreSQL INSERT ... ON CONFLICT can read or modify rows despite auto-updatable view WHERE condition",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 5.4,
+       "cvss_source": "NVD",
+       "fixed": [
+        "14.25.0",
+        "15.20.0",
+        "16.16.0",
+        "17.12.0",
+        "18.7.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-16237",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00251,
+       "epss_percentile": 0.17372
+      },
+      {
+       "id": "BIT-postgresql-2026-14661",
+       "aliases": [
+        "CVE-2026-14661"
+       ],
+       "cves": [
+        "CVE-2026-14661"
+       ],
+       "published": "2026-11-27T05:52:45Z",
+       "summary": "PostgreSQL dblink and subscriptions can append to arbitrary files",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 8.1,
+       "cvss_source": "NVD",
+       "fixed": [
+        "14.25.0",
+        "15.20.0",
+        "16.16.0",
+        "17.12.0",
+        "18.7.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-14661",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00412,
+       "epss_percentile": 0.37516
+      },
+      {
+       "id": "BIT-postgresql-2026-120154",
+       "aliases": [
+        "CVE-2026-120154"
+       ],
+       "cves": [
+        "CVE-2026-120154"
+       ],
+       "published": "2026-11-27T05:52:44Z",
+       "summary": "PostgreSQL INSERT ... ON CONFLICT can read rows despite row security policies",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 4.3,
+       "cvss_source": "NVD",
+       "fixed": [
+        "14.25.0",
+        "15.20.0",
+        "16.16.0",
+        "17.12.0",
+        "18.7.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120154",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00285,
+       "epss_percentile": 0.22323
+      },
+      {
+       "id": "BIT-postgresql-2026-120153",
+       "aliases": [
+        "CVE-2026-120153"
+       ],
+       "cves": [
+        "CVE-2026-120153"
+       ],
+       "published": "2026-11-27T05:52:43Z",
+       "summary": "PostgreSQL extension-script substitutions allow SQL injection through object names",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 7.2,
+       "cvss_source": "NVD",
+       "fixed": [
+        "14.25.0",
+        "15.20.0",
+        "16.16.0",
+        "17.12.0",
+        "18.7.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120153",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00436,
+       "epss_percentile": 0.39675
+      },
+      {
+       "id": "BIT-postgresql-2026-120152",
+       "aliases": [
+        "CVE-2026-120152"
+       ],
+       "cves": [
+        "CVE-2026-120152"
+       ],
+       "published": "2026-11-27T05:52:42Z",
+       "summary": "PostgreSQL pg_show_all_settings() use-after-free discloses memory",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 4.3,
+       "cvss_source": "NVD",
+       "fixed": [
+        "16.16.0",
+        "17.12.0",
+        "18.7.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120152",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00264,
+       "epss_percentile": 0.1931
+      },
+      {
+       "id": "BIT-postgresql-2026-120151",
+       "aliases": [
+        "CVE-2026-120151"
+       ],
+       "cves": [
+        "CVE-2026-120151"
+       ],
+       "published": "2026-11-27T05:52:41Z",
+       "summary": "PostgreSQL plpgsql record-field type confusion executes arbitrary code",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 8.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "14.25.0",
+        "15.20.0",
+        "16.16.0",
+        "17.12.0",
+        "18.7.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120151",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00572,
+       "epss_percentile": 0.48891
+      },
+      {
+       "id": "BIT-postgresql-2026-120150",
+       "aliases": [
+        "CVE-2026-120150"
+       ],
+       "cves": [
+        "CVE-2026-120150"
+       ],
+       "published": "2026-11-27T05:52:40Z",
+       "summary": "PostgreSQL expanded-record domain-check use-after-free executes arbitrary code",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 8.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "14.25.0",
+        "15.20.0",
+        "16.16.0",
+        "17.12.0",
+        "18.7.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120150",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00555,
+       "epss_percentile": 0.47926
+      },
+      {
+       "id": "BIT-postgresql-2026-120149",
+       "aliases": [
+        "CVE-2026-120149"
+       ],
+       "cves": [
+        "CVE-2026-120149"
+       ],
+       "published": "2026-11-27T05:52:39Z",
+       "summary": "PostgreSQL FDW batch-insert mismatch executes arbitrary code",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 8.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "14.25.0",
+        "15.20.0",
+        "16.16.0",
+        "17.12.0",
+        "18.7.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120149",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00556,
+       "epss_percentile": 0.47975
+      },
+      {
+       "id": "BIT-postgresql-2026-120148",
+       "aliases": [
+        "CVE-2026-120148"
+       ],
+       "cves": [
+        "CVE-2026-120148"
+       ],
+       "published": "2026-11-27T05:52:37Z",
+       "summary": "PostgreSQL extended-statistics pseudo-type confusion executes arbitrary code",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 8.1,
+       "cvss_source": "NVD",
+       "fixed": [
+        "14.25.0",
+        "15.20.0",
+        "16.16.0",
+        "17.12.0",
+        "18.7.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120148",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.0044,
+       "epss_percentile": 0.39996
+      },
+      {
+       "id": "BIT-postgresql-2026-120147",
+       "aliases": [
+        "CVE-2026-120147"
+       ],
+       "cves": [
+        "CVE-2026-120147"
+       ],
+       "published": "2026-11-27T05:52:36Z",
+       "summary": "PostgreSQL dblink reentrant disconnect use-after-free executes arbitrary code",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 8.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "14.25.0",
+        "15.20.0",
+        "16.16.0",
+        "17.12.0",
+        "18.7.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120147",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00555,
+       "epss_percentile": 0.47926
+      },
+      {
+       "id": "BIT-postgresql-2026-120146",
+       "aliases": [
+        "CVE-2026-120146"
+       ],
+       "cves": [
+        "CVE-2026-120146"
+       ],
+       "published": "2026-11-27T05:52:35Z",
+       "summary": "PostgreSQL REASSIGN OWNED bypasses role SET and CREATEDB checks",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 4.3,
+       "cvss_source": "NVD",
+       "fixed": [
+        "14.25.0",
+        "15.20.0",
+        "16.16.0",
+        "17.12.0",
+        "18.7.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120146",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00211,
+       "epss_percentile": 0.11848
+      },
+      {
+       "id": "BIT-postgresql-2026-120145",
+       "aliases": [
+        "CVE-2026-120145"
+       ],
+       "cves": [
+        "CVE-2026-120145"
+       ],
+       "published": "2026-11-27T05:52:34Z",
+       "summary": "PostgreSQL logical replication can write to subscriber system catalogs, executing arbitrary code",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 8.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "14.25.0",
+        "15.20.0",
+        "16.16.0",
+        "17.12.0",
+        "18.7.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120145",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.005,
+       "epss_percentile": 0.44509
+      },
       {
        "id": "BIT-postgresql-2026-120144",
        "aliases": [
@@ -9858,7 +10279,307 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00572,
-       "epss_percentile": 0.48907
+       "epss_percentile": 0.48891
+      },
+      {
+       "id": "BIT-postgresql-2026-120143",
+       "aliases": [
+        "CVE-2026-120143"
+       ],
+       "cves": [
+        "CVE-2026-120143"
+       ],
+       "published": "2026-11-27T05:52:32Z",
+       "summary": "PostgreSQL transition-table cursor use-after-free executes arbitrary code",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 8.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "14.25.0",
+        "15.20.0",
+        "16.16.0",
+        "17.12.0",
+        "18.7.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120143",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.0052,
+       "epss_percentile": 0.45843
+      },
+      {
+       "id": "BIT-postgresql-2026-120142",
+       "aliases": [
+        "CVE-2026-120142"
+       ],
+       "cves": [
+        "CVE-2026-120142"
+       ],
+       "published": "2026-11-27T05:52:31Z",
+       "summary": "PostgreSQL dropped-column type confusion executes arbitrary code",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 8.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "17.12.0",
+        "18.7.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120142",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.0052,
+       "epss_percentile": 0.45843
+      },
+      {
+       "id": "BIT-postgresql-2026-120141",
+       "aliases": [
+        "CVE-2026-120141"
+       ],
+       "cves": [
+        "CVE-2026-120141"
+       ],
+       "published": "2026-11-27T05:52:30Z",
+       "summary": "PostgreSQL materialized set-returning function type confusion executes arbitrary code",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 8.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "14.25.0",
+        "15.20.0",
+        "16.16.0",
+        "17.12.0",
+        "18.7.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120141",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00572,
+       "epss_percentile": 0.48891
+      },
+      {
+       "id": "BIT-postgresql-2026-120139",
+       "aliases": [
+        "CVE-2026-120139"
+       ],
+       "cves": [
+        "CVE-2026-120139"
+       ],
+       "published": "2026-11-27T05:52:29Z",
+       "summary": "PostgreSQL tuple-size integer wraparound executes arbitrary code",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 8.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "14.25.0",
+        "15.20.0",
+        "16.16.0",
+        "17.12.0",
+        "18.7.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120139",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00572,
+       "epss_percentile": 0.48892
+      },
+      {
+       "id": "BIT-postgresql-2026-116336",
+       "aliases": [
+        "CVE-2026-116336"
+       ],
+       "cves": [
+        "CVE-2026-116336"
+       ],
+       "published": "2026-11-27T05:52:28Z",
+       "summary": "PostgreSQL REINDEX CONCURRENTLY does not block DROP INDEX during index functions",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 8.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "14.25.0",
+        "15.20.0",
+        "16.16.0",
+        "17.12.0",
+        "18.7.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116336",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00562,
+       "epss_percentile": 0.48337
+      },
+      {
+       "id": "BIT-postgresql-2026-116335",
+       "aliases": [
+        "CVE-2026-116335"
+       ],
+       "cves": [
+        "CVE-2026-116335"
+       ],
+       "published": "2026-11-27T05:52:27Z",
+       "summary": "PostgreSQL commutator or negator result-type confusion executes arbitrary code",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 8.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "14.25.0",
+        "15.20.0",
+        "16.16.0",
+        "17.12.0",
+        "18.7.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116335",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00532,
+       "epss_percentile": 0.46579
+      },
+      {
+       "id": "BIT-postgresql-2026-116333",
+       "aliases": [
+        "CVE-2026-116333"
+       ],
+       "cves": [
+        "CVE-2026-116333"
+       ],
+       "published": "2026-11-27T05:52:26Z",
+       "summary": "PostgreSQL parallel B-tree array scan reads beyond array bounds",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 6.5,
+       "cvss_source": "NVD",
+       "fixed": [
+        "17.12.0",
+        "18.7.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116333",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00347,
+       "epss_percentile": 0.30198
+      },
+      {
+       "id": "BIT-postgresql-2026-116332",
+       "aliases": [
+        "CVE-2026-116332"
+       ],
+       "cves": [
+        "CVE-2026-116332"
+       ],
+       "published": "2026-11-27T05:52:26Z",
+       "summary": "PostgreSQL portal setup use-after-free executes arbitrary code",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 8.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "14.25.0",
+        "15.20.0",
+        "16.16.0",
+        "17.12.0",
+        "18.7.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116332",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.0052,
+       "epss_percentile": 0.45843
+      },
+      {
+       "id": "BIT-postgresql-2026-116331",
+       "aliases": [
+        "CVE-2026-116331"
+       ],
+       "cves": [
+        "CVE-2026-116331"
+       ],
+       "published": "2026-11-27T05:52:24Z",
+       "summary": "PostgreSQL min/max aggregate type confusion executes arbitrary code",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 8.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "14.25.0",
+        "15.20.0",
+        "16.16.0",
+        "17.12.0",
+        "18.7.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116331",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00736,
+       "epss_percentile": 0.56212
+      },
+      {
+       "id": "BIT-postgresql-2026-116330",
+       "aliases": [
+        "CVE-2026-116330"
+       ],
+       "cves": [
+        "CVE-2026-116330"
+       ],
+       "published": "2026-11-27T05:52:23Z",
+       "summary": "PostgreSQL pg_dump tar restore.sql fails to block psql command injection",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 8.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "14.25.0",
+        "15.20.0",
+        "16.16.0",
+        "17.12.0",
+        "18.7.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116330",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00456,
+       "epss_percentile": 0.41336
+      },
+      {
+       "id": "BIT-postgresql-2026-116328",
+       "aliases": [
+        "CVE-2026-116328"
+       ],
+       "cves": [
+        "CVE-2026-116328"
+       ],
+       "published": "2026-11-27T05:52:22Z",
+       "summary": "PostgreSQL generation memory context integer wraparound executes arbitrary code",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 8.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "16.16.0",
+        "17.12.0",
+        "18.7.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116328",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00532,
+       "epss_percentile": 0.46579
       },
       {
        "id": "BIT-postgresql-2026-116329",
@@ -9882,7 +10603,116 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00572,
-       "epss_percentile": 0.48907
+       "epss_percentile": 0.48892
+      },
+      {
+       "id": "BIT-postgresql-2026-116327",
+       "aliases": [
+        "CVE-2026-116327"
+       ],
+       "cves": [
+        "CVE-2026-116327"
+       ],
+       "published": "2026-11-27T05:52:21Z",
+       "summary": "PostgreSQL security_barrier analysis can expose hidden values through indirect expressions",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 4.3,
+       "cvss_source": "NVD",
+       "fixed": [
+        "14.25.0",
+        "15.20.0",
+        "16.16.0",
+        "17.12.0",
+        "18.7.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116327",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00274,
+       "epss_percentile": 0.2087
+      },
+      {
+       "id": "BIT-postgresql-2026-116326",
+       "aliases": [
+        "CVE-2026-116326"
+       ],
+       "cves": [
+        "CVE-2026-116326"
+       ],
+       "published": "2026-11-27T05:52:20Z",
+       "summary": "PostgreSQL plperl tied-object exceptions follow stale sigjmp_buf",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 8.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "14.25.0",
+        "15.20.0",
+        "16.16.0",
+        "17.12.0",
+        "18.7.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116326",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00504,
+       "epss_percentile": 0.44805
+      },
+      {
+       "id": "BIT-postgresql-2026-116325",
+       "aliases": [
+        "CVE-2026-116325"
+       ],
+       "cves": [
+        "CVE-2026-116325"
+       ],
+       "published": "2026-11-27T05:52:19Z",
+       "summary": "PostgreSQL reindexdb index name quoting allows SQL injection",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 8.0,
+       "cvss_source": "NVD",
+       "fixed": [
+        "17.12.0",
+        "18.7.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116325",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00291,
+       "epss_percentile": 0.23086
+      },
+      {
+       "id": "BIT-postgresql-2026-116323",
+       "aliases": [
+        "CVE-2026-116323"
+       ],
+       "cves": [
+        "CVE-2026-116323"
+       ],
+       "published": "2026-11-27T05:52:18Z",
+       "summary": "PostgreSQL pltcl reentrant result conversion use-after-free executes arbitrary code",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 8.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "14.25.0",
+        "15.20.0",
+        "16.16.0",
+        "17.12.0",
+        "18.7.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116323",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00467,
+       "epss_percentile": 0.42147
       },
       {
        "id": "BIT-postgresql-2026-116322",
@@ -9906,7 +10736,119 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00358,
-       "epss_percentile": 0.31449
+       "epss_percentile": 0.3142
+      },
+      {
+       "id": "BIT-postgresql-2026-116321",
+       "aliases": [
+        "CVE-2026-116321"
+       ],
+       "cves": [
+        "CVE-2026-116321"
+       ],
+       "published": "2026-11-27T05:52:16Z",
+       "summary": "PostgreSQL unterminated name value discloses server memory",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 4.3,
+       "cvss_source": "NVD",
+       "fixed": [
+        "14.25.0",
+        "15.20.0",
+        "16.16.0",
+        "17.12.0",
+        "18.7.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116321",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00305,
+       "epss_percentile": 0.24905
+      },
+      {
+       "id": "BIT-postgresql-2026-116320",
+       "aliases": [
+        "CVE-2026-116320"
+       ],
+       "cves": [
+        "CVE-2026-116320"
+       ],
+       "published": "2026-11-27T05:52:15Z",
+       "summary": "PostgreSQL plperl array and hash conversion use-after-free executes arbitrary code",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 8.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "14.25.0",
+        "15.20.0",
+        "16.16.0",
+        "17.12.0",
+        "18.7.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116320",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00467,
+       "epss_percentile": 0.42147
+      },
+      {
+       "id": "BIT-postgresql-2026-116319",
+       "aliases": [
+        "CVE-2026-116319"
+       ],
+       "cves": [
+        "CVE-2026-116319"
+       ],
+       "published": "2026-11-27T05:52:14Z",
+       "summary": "PostgreSQL plperl reentrant return_next() use-after-free executes arbitrary code",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 8.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "14.25.0",
+        "15.20.0",
+        "16.16.0",
+        "17.12.0",
+        "18.7.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116319",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00532,
+       "epss_percentile": 0.46578
+      },
+      {
+       "id": "BIT-postgresql-2026-116317",
+       "aliases": [
+        "CVE-2026-116317"
+       ],
+       "cves": [
+        "CVE-2026-116317"
+       ],
+       "published": "2026-11-27T05:52:13Z",
+       "summary": "PostgreSQL ts_rank_cd() heap buffer overflow may execute arbitrary code",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 8.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "14.25.0",
+        "15.20.0",
+        "16.16.0",
+        "17.12.0",
+        "18.7.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116317",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00533,
+       "epss_percentile": 0.46628
       },
       {
        "id": "BIT-postgresql-2026-116318",
@@ -9930,7 +10872,91 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00416,
-       "epss_percentile": 0.37914
+       "epss_percentile": 0.37891
+      },
+      {
+       "id": "BIT-postgresql-2026-116316",
+       "aliases": [
+        "CVE-2026-116316"
+       ],
+       "cves": [
+        "CVE-2026-116316"
+       ],
+       "published": "2026-11-27T05:52:12Z",
+       "summary": "PostgreSQL security-restricted operations can create types in pg_temp, which later queries of the session find",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 8.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "14.25.0",
+        "15.20.0",
+        "16.16.0",
+        "17.12.0",
+        "18.7.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116316",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00422,
+       "epss_percentile": 0.38467
+      },
+      {
+       "id": "BIT-postgresql-2026-116315",
+       "aliases": [
+        "CVE-2026-116315"
+       ],
+       "cves": [
+        "CVE-2026-116315"
+       ],
+       "published": "2026-11-27T05:52:11Z",
+       "summary": "PostgreSQL tsvector_delete() heap buffer overflow executes arbitrary code",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 8.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "14.25.0",
+        "15.20.0",
+        "16.16.0",
+        "17.12.0",
+        "18.7.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116315",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00521,
+       "epss_percentile": 0.45894
+      },
+      {
+       "id": "BIT-postgresql-2026-116314",
+       "aliases": [
+        "CVE-2026-116314"
+       ],
+       "cves": [
+        "CVE-2026-116314"
+       ],
+       "published": "2026-11-27T05:52:10Z",
+       "summary": "PostgreSQL pg_restore executes arbitrary code due to missing non-plain archive validation",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 8.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "14.25.0",
+        "15.20.0",
+        "16.16.0",
+        "17.12.0",
+        "18.7.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116314",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00487,
+       "epss_percentile": 0.43629
       },
       {
        "id": "BIT-postgresql-2026-116313",
@@ -9954,996 +10980,49 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0044,
-       "epss_percentile": 0.40017
+       "epss_percentile": 0.39994
       },
       {
-       "id": "BIT-postgresql-2026-18447",
+       "id": "BIT-postgresql-2026-116312",
        "aliases": [
-        "CVE-2026-18447",
-        "DEBIAN-CVE-2026-18447"
+        "CVE-2026-116312"
        ],
        "cves": [
-        "CVE-2026-18447"
+        "CVE-2026-116312"
        ],
-       "published": "2026-11-12T15:17:51Z",
-       "summary": "PostgreSQL output parameter type confusion executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "advisory",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-18447",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00572,
-       "epss_percentile": 0.48907
-      },
-      {
-       "id": "BIT-postgresql-2026-6460",
-       "aliases": [
-        "CVE-2026-6460",
-        "DEBIAN-CVE-2026-6460"
-       ],
-       "cves": [
-        "CVE-2026-6460"
-       ],
-       "published": "2026-11-12T15:17:51Z",
-       "summary": "PostgreSQL type confusion after ALTER ... SET DATA TYPE executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "advisory",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-6460",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00635,
-       "epss_percentile": 0.52161
-      },
-      {
-       "id": "BIT-postgresql-2026-6467",
-       "aliases": [
-        "CVE-2026-6467",
-        "DEBIAN-CVE-2026-6467"
-       ],
-       "cves": [
-        "CVE-2026-6467"
-       ],
-       "published": "2026-11-12T15:17:51Z",
-       "summary": "PostgreSQL extension script schema mishandling executes arbitrary SQL",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 7.2,
-       "cvss_source": "advisory",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-6467",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00486,
-       "epss_percentile": 0.43625
-      },
-      {
-       "id": "BIT-postgresql-2026-16237",
-       "aliases": [
-        "CVE-2026-16237",
-        "DEBIAN-CVE-2026-16237"
-       ],
-       "cves": [
-        "CVE-2026-16237"
-       ],
-       "published": "2026-11-12T15:17:50Z",
-       "summary": "PostgreSQL INSERT ... ON CONFLICT can read or modify rows despite auto-updatable view WHERE condition",
+       "published": "2026-11-27T05:52:08Z",
+       "summary": "PostgreSQL MERGE can place the wrong row in a trigger transition table",
        "severity": "MEDIUM",
        "severity_source": "Bitnami",
        "cvss": 5.4,
-       "cvss_source": "advisory",
+       "cvss_source": "NVD",
        "fixed": [
-        "14.25.0",
         "15.20.0",
         "16.16.0",
         "17.12.0",
         "18.7.0"
        ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-16237",
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116312",
        "malicious": false,
        "kev": false,
        "kev_date_added": null,
-       "epss": 0.00251,
-       "epss_percentile": 0.17388
-      },
-      {
-       "id": "BIT-postgresql-2026-16240",
-       "aliases": [
-        "CVE-2026-16240",
-        "DEBIAN-CVE-2026-16240"
-       ],
-       "cves": [
-        "CVE-2026-16240"
-       ],
-       "published": "2026-11-12T15:17:50Z",
-       "summary": "PostgreSQL pg_basebackup can use backup manifest content as a format string",
-       "severity": "LOW",
-       "severity_source": "Bitnami",
-       "cvss": 3.7,
-       "cvss_source": "advisory",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-16240",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00256,
-       "epss_percentile": 0.1819
-      },
-      {
-       "id": "BIT-postgresql-2026-14661",
-       "aliases": [
-        "CVE-2026-14661",
-        "DEBIAN-CVE-2026-14661"
-       ],
-       "cves": [
-        "CVE-2026-14661"
-       ],
-       "published": "2026-11-12T15:17:49Z",
-       "summary": "PostgreSQL dblink and subscriptions can append to arbitrary files",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.1,
-       "cvss_source": "advisory",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-14661",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00412,
-       "epss_percentile": 0.37542
-      },
-      {
-       "id": "BIT-postgresql-2026-120153",
-       "aliases": [
-        "CVE-2026-120153",
-        "DEBIAN-CVE-2026-120153"
-       ],
-       "cves": [
-        "CVE-2026-120153"
-       ],
-       "published": "2026-11-12T15:17:44Z",
-       "summary": "PostgreSQL extension-script substitutions allow SQL injection through object names",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 7.2,
-       "cvss_source": "advisory",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120153",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00436,
-       "epss_percentile": 0.39698
-      },
-      {
-       "id": "BIT-postgresql-2026-120154",
-       "aliases": [
-        "CVE-2026-120154",
-        "DEBIAN-CVE-2026-120154"
-       ],
-       "cves": [
-        "CVE-2026-120154"
-       ],
-       "published": "2026-11-12T15:17:44Z",
-       "summary": "PostgreSQL INSERT ... ON CONFLICT can read rows despite row security policies",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 4.3,
-       "cvss_source": "advisory",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120154",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00285,
-       "epss_percentile": 0.22349
-      },
-      {
-       "id": "BIT-postgresql-2026-120145",
-       "aliases": [
-        "CVE-2026-120145",
-        "DEBIAN-CVE-2026-120145"
-       ],
-       "cves": [
-        "CVE-2026-120145"
-       ],
-       "published": "2026-11-12T15:17:43Z",
-       "summary": "PostgreSQL logical replication can write to subscriber system catalogs, executing arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "advisory",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120145",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.005,
-       "epss_percentile": 0.4453
-      },
-      {
-       "id": "BIT-postgresql-2026-120146",
-       "aliases": [
-        "CVE-2026-120146",
-        "DEBIAN-CVE-2026-120146"
-       ],
-       "cves": [
-        "CVE-2026-120146"
-       ],
-       "published": "2026-11-12T15:17:43Z",
-       "summary": "PostgreSQL REASSIGN OWNED bypasses role SET and CREATEDB checks",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 4.3,
-       "cvss_source": "advisory",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120146",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00211,
-       "epss_percentile": 0.11861
-      },
-      {
-       "id": "BIT-postgresql-2026-120147",
-       "aliases": [
-        "CVE-2026-120147",
-        "DEBIAN-CVE-2026-120147"
-       ],
-       "cves": [
-        "CVE-2026-120147"
-       ],
-       "published": "2026-11-12T15:17:43Z",
-       "summary": "PostgreSQL dblink reentrant disconnect use-after-free executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "advisory",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120147",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00555,
-       "epss_percentile": 0.47945
-      },
-      {
-       "id": "BIT-postgresql-2026-120148",
-       "aliases": [
-        "CVE-2026-120148",
-        "DEBIAN-CVE-2026-120148"
-       ],
-       "cves": [
-        "CVE-2026-120148"
-       ],
-       "published": "2026-11-12T15:17:43Z",
-       "summary": "PostgreSQL extended-statistics pseudo-type confusion executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.1,
-       "cvss_source": "advisory",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120148",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.0044,
-       "epss_percentile": 0.4002
-      },
-      {
-       "id": "BIT-postgresql-2026-120149",
-       "aliases": [
-        "CVE-2026-120149",
-        "DEBIAN-CVE-2026-120149"
-       ],
-       "cves": [
-        "CVE-2026-120149"
-       ],
-       "published": "2026-11-12T15:17:43Z",
-       "summary": "PostgreSQL FDW batch-insert mismatch executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "advisory",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120149",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00556,
-       "epss_percentile": 0.47995
-      },
-      {
-       "id": "BIT-postgresql-2026-120150",
-       "aliases": [
-        "CVE-2026-120150",
-        "DEBIAN-CVE-2026-120150"
-       ],
-       "cves": [
-        "CVE-2026-120150"
-       ],
-       "published": "2026-11-12T15:17:43Z",
-       "summary": "PostgreSQL expanded-record domain-check use-after-free executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "advisory",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120150",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00555,
-       "epss_percentile": 0.47945
-      },
-      {
-       "id": "BIT-postgresql-2026-120151",
-       "aliases": [
-        "CVE-2026-120151",
-        "DEBIAN-CVE-2026-120151"
-       ],
-       "cves": [
-        "CVE-2026-120151"
-       ],
-       "published": "2026-11-12T15:17:43Z",
-       "summary": "PostgreSQL plpgsql record-field type confusion executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "advisory",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120151",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00572,
-       "epss_percentile": 0.48908
-      },
-      {
-       "id": "BIT-postgresql-2026-120152",
-       "aliases": [
-        "CVE-2026-120152",
-        "DEBIAN-CVE-2026-120152"
-       ],
-       "cves": [
-        "CVE-2026-120152"
-       ],
-       "published": "2026-11-12T15:17:43Z",
-       "summary": "PostgreSQL pg_show_all_settings() use-after-free discloses memory",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 4.3,
-       "cvss_source": "advisory",
-       "fixed": [
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120152",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00264,
-       "epss_percentile": 0.19331
-      },
-      {
-       "id": "BIT-postgresql-2026-116335",
-       "aliases": [
-        "CVE-2026-116335",
-        "DEBIAN-CVE-2026-116335"
-       ],
-       "cves": [
-        "CVE-2026-116335"
-       ],
-       "published": "2026-11-12T15:17:42Z",
-       "summary": "PostgreSQL commutator or negator result-type confusion executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "advisory",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116335",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00532,
-       "epss_percentile": 0.46598
-      },
-      {
-       "id": "BIT-postgresql-2026-116336",
-       "aliases": [
-        "CVE-2026-116336",
-        "DEBIAN-CVE-2026-116336"
-       ],
-       "cves": [
-        "CVE-2026-116336"
-       ],
-       "published": "2026-11-12T15:17:42Z",
-       "summary": "PostgreSQL REINDEX CONCURRENTLY does not block DROP INDEX during index functions",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "advisory",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116336",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00562,
-       "epss_percentile": 0.48355
-      },
-      {
-       "id": "BIT-postgresql-2026-120139",
-       "aliases": [
-        "CVE-2026-120139",
-        "DEBIAN-CVE-2026-120139"
-       ],
-       "cves": [
-        "CVE-2026-120139"
-       ],
-       "published": "2026-11-12T15:17:42Z",
-       "summary": "PostgreSQL tuple-size integer wraparound executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "advisory",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120139",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00572,
-       "epss_percentile": 0.48908
-      },
-      {
-       "id": "BIT-postgresql-2026-120141",
-       "aliases": [
-        "CVE-2026-120141",
-        "DEBIAN-CVE-2026-120141"
-       ],
-       "cves": [
-        "CVE-2026-120141"
-       ],
-       "published": "2026-11-12T15:17:42Z",
-       "summary": "PostgreSQL materialized set-returning function type confusion executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "advisory",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120141",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00572,
-       "epss_percentile": 0.48908
-      },
-      {
-       "id": "BIT-postgresql-2026-120142",
-       "aliases": [
-        "CVE-2026-120142",
-        "DEBIAN-CVE-2026-120142"
-       ],
-       "cves": [
-        "CVE-2026-120142"
-       ],
-       "published": "2026-11-12T15:17:42Z",
-       "summary": "PostgreSQL dropped-column type confusion executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "advisory",
-       "fixed": [
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120142",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.0052,
-       "epss_percentile": 0.45861
-      },
-      {
-       "id": "BIT-postgresql-2026-120143",
-       "aliases": [
-        "CVE-2026-120143",
-        "DEBIAN-CVE-2026-120143"
-       ],
-       "cves": [
-        "CVE-2026-120143"
-       ],
-       "published": "2026-11-12T15:17:42Z",
-       "summary": "PostgreSQL transition-table cursor use-after-free executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "advisory",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120143",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.0052,
-       "epss_percentile": 0.45861
-      },
-      {
-       "id": "BIT-postgresql-2026-116326",
-       "aliases": [
-        "CVE-2026-116326",
-        "DEBIAN-CVE-2026-116326"
-       ],
-       "cves": [
-        "CVE-2026-116326"
-       ],
-       "published": "2026-11-12T15:17:41Z",
-       "summary": "PostgreSQL plperl tied-object exceptions follow stale sigjmp_buf",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "advisory",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116326",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00504,
-       "epss_percentile": 0.44825
-      },
-      {
-       "id": "BIT-postgresql-2026-116327",
-       "aliases": [
-        "CVE-2026-116327",
-        "DEBIAN-CVE-2026-116327"
-       ],
-       "cves": [
-        "CVE-2026-116327"
-       ],
-       "published": "2026-11-12T15:17:41Z",
-       "summary": "PostgreSQL security_barrier analysis can expose hidden values through indirect expressions",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 4.3,
-       "cvss_source": "advisory",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116327",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00274,
-       "epss_percentile": 0.20895
-      },
-      {
-       "id": "BIT-postgresql-2026-116328",
-       "aliases": [
-        "CVE-2026-116328",
-        "DEBIAN-CVE-2026-116328"
-       ],
-       "cves": [
-        "CVE-2026-116328"
-       ],
-       "published": "2026-11-12T15:17:41Z",
-       "summary": "PostgreSQL generation memory context integer wraparound executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "advisory",
-       "fixed": [
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116328",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00532,
-       "epss_percentile": 0.46597
-      },
-      {
-       "id": "BIT-postgresql-2026-116330",
-       "aliases": [
-        "CVE-2026-116330",
-        "DEBIAN-CVE-2026-116330"
-       ],
-       "cves": [
-        "CVE-2026-116330"
-       ],
-       "published": "2026-11-12T15:17:41Z",
-       "summary": "PostgreSQL pg_dump tar restore.sql fails to block psql command injection",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "advisory",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116330",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00456,
-       "epss_percentile": 0.41359
-      },
-      {
-       "id": "BIT-postgresql-2026-116331",
-       "aliases": [
-        "CVE-2026-116331",
-        "DEBIAN-CVE-2026-116331"
-       ],
-       "cves": [
-        "CVE-2026-116331"
-       ],
-       "published": "2026-11-12T15:17:41Z",
-       "summary": "PostgreSQL min/max aggregate type confusion executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "advisory",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116331",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00736,
-       "epss_percentile": 0.56213
-      },
-      {
-       "id": "BIT-postgresql-2026-116332",
-       "aliases": [
-        "CVE-2026-116332",
-        "DEBIAN-CVE-2026-116332"
-       ],
-       "cves": [
-        "CVE-2026-116332"
-       ],
-       "published": "2026-11-12T15:17:41Z",
-       "summary": "PostgreSQL portal setup use-after-free executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "advisory",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116332",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.0052,
-       "epss_percentile": 0.45861
-      },
-      {
-       "id": "BIT-postgresql-2026-116333",
-       "aliases": [
-        "CVE-2026-116333",
-        "DEBIAN-CVE-2026-116333"
-       ],
-       "cves": [
-        "CVE-2026-116333"
-       ],
-       "published": "2026-11-12T15:17:41Z",
-       "summary": "PostgreSQL parallel B-tree array scan reads beyond array bounds",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 6.5,
-       "cvss_source": "advisory",
-       "fixed": [
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116333",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00347,
-       "epss_percentile": 0.30228
-      },
-      {
-       "id": "BIT-postgresql-2026-116319",
-       "aliases": [
-        "CVE-2026-116319",
-        "DEBIAN-CVE-2026-116319"
-       ],
-       "cves": [
-        "CVE-2026-116319"
-       ],
-       "published": "2026-11-12T15:17:40Z",
-       "summary": "PostgreSQL plperl reentrant return_next() use-after-free executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "advisory",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116319",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00532,
-       "epss_percentile": 0.46598
-      },
-      {
-       "id": "BIT-postgresql-2026-116320",
-       "aliases": [
-        "CVE-2026-116320",
-        "DEBIAN-CVE-2026-116320"
-       ],
-       "cves": [
-        "CVE-2026-116320"
-       ],
-       "published": "2026-11-12T15:17:40Z",
-       "summary": "PostgreSQL plperl array and hash conversion use-after-free executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "advisory",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116320",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00467,
-       "epss_percentile": 0.42168
-      },
-      {
-       "id": "BIT-postgresql-2026-116321",
-       "aliases": [
-        "CVE-2026-116321",
-        "DEBIAN-CVE-2026-116321"
-       ],
-       "cves": [
-        "CVE-2026-116321"
-       ],
-       "published": "2026-11-12T15:17:40Z",
-       "summary": "PostgreSQL unterminated name value discloses server memory",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 4.3,
-       "cvss_source": "advisory",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116321",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00305,
-       "epss_percentile": 0.24929
-      },
-      {
-       "id": "BIT-postgresql-2026-116323",
-       "aliases": [
-        "CVE-2026-116323",
-        "DEBIAN-CVE-2026-116323"
-       ],
-       "cves": [
-        "CVE-2026-116323"
-       ],
-       "published": "2026-11-12T15:17:40Z",
-       "summary": "PostgreSQL pltcl reentrant result conversion use-after-free executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "advisory",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116323",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00467,
-       "epss_percentile": 0.42167
-      },
-      {
-       "id": "BIT-postgresql-2026-116325",
-       "aliases": [
-        "CVE-2026-116325",
-        "DEBIAN-CVE-2026-116325"
-       ],
-       "cves": [
-        "CVE-2026-116325"
-       ],
-       "published": "2026-11-12T15:17:40Z",
-       "summary": "PostgreSQL reindexdb index name quoting allows SQL injection",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.0,
-       "cvss_source": "advisory",
-       "fixed": [
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116325",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00291,
-       "epss_percentile": 0.2311
+       "epss": 0.00254,
+       "epss_percentile": 0.17859
       },
       {
        "id": "BIT-postgresql-2026-116311",
        "aliases": [
-        "CVE-2026-116311",
-        "DEBIAN-CVE-2026-116311"
+        "CVE-2026-116311"
        ],
        "cves": [
         "CVE-2026-116311"
        ],
-       "published": "2026-11-12T15:17:39Z",
+       "published": "2026-11-27T05:52:07Z",
        "summary": "PostgreSQL DROP OWNED can remove restrictive row security policies from non-owned tables",
        "severity": "MEDIUM",
        "severity_source": "Bitnami",
        "cvss": 5.4,
-       "cvss_source": "advisory",
+       "cvss_source": "NVD",
        "fixed": [
         "14.25.0",
         "15.20.0",
@@ -10956,283 +11035,47 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00233,
-       "epss_percentile": 0.14989
+       "epss_percentile": 0.14975
       },
       {
-       "id": "BIT-postgresql-2026-116312",
+       "id": "BIT-postgresql-2026-116310",
        "aliases": [
-        "CVE-2026-116312",
-        "DEBIAN-CVE-2026-116312"
+        "CVE-2026-116310"
        ],
        "cves": [
-        "CVE-2026-116312"
+        "CVE-2026-116310"
        ],
-       "published": "2026-11-12T15:17:39Z",
-       "summary": "PostgreSQL MERGE can place the wrong row in a trigger transition table",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 5.4,
-       "cvss_source": "advisory",
-       "fixed": [
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116312",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00254,
-       "epss_percentile": 0.17881
-      },
-      {
-       "id": "BIT-postgresql-2026-116314",
-       "aliases": [
-        "CVE-2026-116314",
-        "DEBIAN-CVE-2026-116314"
-       ],
-       "cves": [
-        "CVE-2026-116314"
-       ],
-       "published": "2026-11-12T15:17:39Z",
-       "summary": "PostgreSQL pg_restore executes arbitrary code due to missing non-plain archive validation",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "advisory",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116314",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00487,
-       "epss_percentile": 0.43649
-      },
-      {
-       "id": "BIT-postgresql-2026-116315",
-       "aliases": [
-        "CVE-2026-116315",
-        "DEBIAN-CVE-2026-116315"
-       ],
-       "cves": [
-        "CVE-2026-116315"
-       ],
-       "published": "2026-11-12T15:17:39Z",
-       "summary": "PostgreSQL tsvector_delete() heap buffer overflow executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "advisory",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116315",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00521,
-       "epss_percentile": 0.45912
-      },
-      {
-       "id": "BIT-postgresql-2026-116316",
-       "aliases": [
-        "CVE-2026-116316",
-        "DEBIAN-CVE-2026-116316"
-       ],
-       "cves": [
-        "CVE-2026-116316"
-       ],
-       "published": "2026-11-12T15:17:39Z",
-       "summary": "PostgreSQL security-restricted operations can create types in pg_temp, which later queries of the session find",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "advisory",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116316",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00422,
-       "epss_percentile": 0.38493
-      },
-      {
-       "id": "BIT-postgresql-2026-116317",
-       "aliases": [
-        "CVE-2026-116317",
-        "DEBIAN-CVE-2026-116317"
-       ],
-       "cves": [
-        "CVE-2026-116317"
-       ],
-       "published": "2026-11-12T15:17:39Z",
-       "summary": "PostgreSQL ts_rank_cd() heap buffer overflow may execute arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "advisory",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116317",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00533,
-       "epss_percentile": 0.46648
-      },
-      {
-       "id": "BIT-postgresql-2026-116304",
-       "aliases": [
-        "CVE-2026-116304",
-        "DEBIAN-CVE-2026-116304"
-       ],
-       "cves": [
-        "CVE-2026-116304"
-       ],
-       "published": "2026-11-12T15:17:38Z",
-       "summary": "PostgreSQL parallel RECORD typmod use-after-free executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "advisory",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116304",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00532,
-       "epss_percentile": 0.46598
-      },
-      {
-       "id": "BIT-postgresql-2026-116306",
-       "aliases": [
-        "CVE-2026-116306",
-        "DEBIAN-CVE-2026-116306"
-       ],
-       "cves": [
-        "CVE-2026-116306"
-       ],
-       "published": "2026-11-12T15:17:38Z",
-       "summary": "PostgreSQL composite-type change during field assignment executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "advisory",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116306",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00532,
-       "epss_percentile": 0.46598
-      },
-      {
-       "id": "BIT-postgresql-2026-116307",
-       "aliases": [
-        "CVE-2026-116307",
-        "DEBIAN-CVE-2026-116307"
-       ],
-       "cves": [
-        "CVE-2026-116307"
-       ],
-       "published": "2026-11-12T15:17:38Z",
-       "summary": "PostgreSQL plperl prepared-query use-after-free executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "advisory",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116307",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.0052,
-       "epss_percentile": 0.45861
-      },
-      {
-       "id": "BIT-postgresql-2026-116308",
-       "aliases": [
-        "CVE-2026-116308",
-        "DEBIAN-CVE-2026-116308"
-       ],
-       "cves": [
-        "CVE-2026-116308"
-       ],
-       "published": "2026-11-12T15:17:38Z",
-       "summary": "PostgreSQL dict_int reads beyond zero-length tokens",
+       "published": "2026-11-27T05:52:06Z",
+       "summary": "PostgreSQL COPY error context uses freed field storage",
        "severity": "MEDIUM",
        "severity_source": "Bitnami",
        "cvss": 4.3,
-       "cvss_source": "advisory",
+       "cvss_source": "NVD",
        "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
         "17.12.0",
         "18.7.0"
        ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116308",
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116310",
        "malicious": false,
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00298,
-       "epss_percentile": 0.24031
+       "epss_percentile": 0.24007
       },
       {
        "id": "BIT-postgresql-2026-116309",
        "aliases": [
-        "CVE-2026-116309",
-        "DEBIAN-CVE-2026-116309"
+        "CVE-2026-116309"
        ],
        "cves": [
         "CVE-2026-116309"
        ],
-       "published": "2026-11-12T15:17:38Z",
+       "published": "2026-11-27T05:52:05Z",
        "summary": "PostgreSQL plperl blessed-reference type confusion may execute arbitrary code",
        "severity": "HIGH",
        "severity_source": "Bitnami",
        "cvss": 8.8,
-       "cvss_source": "advisory",
+       "cvss_source": "NVD",
        "fixed": [
         "14.25.0",
         "15.20.0",
@@ -11245,49 +11088,134 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00532,
-       "epss_percentile": 0.46598
+       "epss_percentile": 0.46579
       },
       {
-       "id": "BIT-postgresql-2026-116310",
+       "id": "BIT-postgresql-2026-116308",
        "aliases": [
-        "CVE-2026-116310",
-        "DEBIAN-CVE-2026-116310"
+        "CVE-2026-116308"
        ],
        "cves": [
-        "CVE-2026-116310"
+        "CVE-2026-116308"
        ],
-       "published": "2026-11-12T15:17:38Z",
-       "summary": "PostgreSQL COPY error context uses freed field storage",
+       "published": "2026-11-27T05:52:04Z",
+       "summary": "PostgreSQL dict_int reads beyond zero-length tokens",
        "severity": "MEDIUM",
        "severity_source": "Bitnami",
        "cvss": 4.3,
-       "cvss_source": "advisory",
+       "cvss_source": "NVD",
        "fixed": [
+        "14.25.0",
+        "15.20.0",
+        "16.16.0",
         "17.12.0",
         "18.7.0"
        ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116310",
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116308",
        "malicious": false,
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00298,
-       "epss_percentile": 0.24031
+       "epss_percentile": 0.24007
+      },
+      {
+       "id": "BIT-postgresql-2026-116307",
+       "aliases": [
+        "CVE-2026-116307"
+       ],
+       "cves": [
+        "CVE-2026-116307"
+       ],
+       "published": "2026-11-27T05:52:03Z",
+       "summary": "PostgreSQL plperl prepared-query use-after-free executes arbitrary code",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 8.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "14.25.0",
+        "15.20.0",
+        "16.16.0",
+        "17.12.0",
+        "18.7.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116307",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.0052,
+       "epss_percentile": 0.45843
+      },
+      {
+       "id": "BIT-postgresql-2026-116306",
+       "aliases": [
+        "CVE-2026-116306"
+       ],
+       "cves": [
+        "CVE-2026-116306"
+       ],
+       "published": "2026-11-27T05:52:02Z",
+       "summary": "PostgreSQL composite-type change during field assignment executes arbitrary code",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 8.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "14.25.0",
+        "15.20.0",
+        "16.16.0",
+        "17.12.0",
+        "18.7.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116306",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00532,
+       "epss_percentile": 0.46578
+      },
+      {
+       "id": "BIT-postgresql-2026-116304",
+       "aliases": [
+        "CVE-2026-116304"
+       ],
+       "cves": [
+        "CVE-2026-116304"
+       ],
+       "published": "2026-11-27T05:52:01Z",
+       "summary": "PostgreSQL parallel RECORD typmod use-after-free executes arbitrary code",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 8.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "14.25.0",
+        "15.20.0",
+        "16.16.0",
+        "17.12.0",
+        "18.7.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116304",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00532,
+       "epss_percentile": 0.46578
       },
       {
        "id": "BIT-postgresql-2026-116303",
        "aliases": [
-        "CVE-2026-116303",
-        "DEBIAN-CVE-2026-116303"
+        "CVE-2026-116303"
        ],
        "cves": [
         "CVE-2026-116303"
        ],
-       "published": "2026-11-12T15:17:37Z",
+       "published": "2026-11-27T05:52:00Z",
        "summary": "PostgreSQL foreign key and JSON conversions bypass EXECUTE privilege on cast functions",
        "severity": "LOW",
        "severity_source": "Bitnami",
        "cvss": 3.1,
-       "cvss_source": "advisory",
+       "cvss_source": "NVD",
        "fixed": [
         "14.25.0",
         "15.20.0",
@@ -11300,7 +11228,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00237,
-       "epss_percentile": 0.1556
+       "epss_percentile": 0.15544
       }
      ]
     },
@@ -11343,7 +11271,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00563,
-       "epss_percentile": 0.4843
+       "epss_percentile": 0.48411
       }
      ]
     },
@@ -11392,7 +11320,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0024,
-       "epss_percentile": 0.16001
+       "epss_percentile": 0.15985
       },
       {
        "id": "BIT-mongodb-2026-118383",
@@ -11422,7 +11350,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00928,
-       "epss_percentile": 0.62174
+       "epss_percentile": 0.62187
       }
      ]
     }
