@@ -1,13 +1,13 @@
 # depweather forecast, 2026-12-13
 
-Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-13T07:34:02Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
+Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-13T21:28:58Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
 
 ## Numbers
 
-- Popular packages with a new advisory this week: 13 of 149
+- Popular packages with a new advisory this week: 12 of 149
 - Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 12
-- New CVEs in NVD today (UTC): 75
-- CVEs published in 2026-12 so far: 10,243 (same month last year: 5,491)
+- New CVEs in NVD today (UTC): 173
+- CVEs published in 2026-12 so far: 10,341 (same month last year: 5,491)
 
 ## By ecosystem
 
@@ -36,10 +36,6 @@ Vulnerabilities published in the last 7 days for 149 popular open-source package
 
 - **Carbon (nesbot/carbon)**: 2 advisories, worst medium; fixed in 3.15.2. Example: [GHSA-2v85-79j8-g549](https://osv.dev/vulnerability/GHSA-2v85-79j8-g549) Carbon: isoFormat() and translatedFormat() take quadratic time in the length of the format string
 
-### crates.io
-
-- **serde_json**: 3 advisories, worst low or unrated; fixed in 1.0.156, 1.0.157. Example: [RUSTSEC-2026-0659](https://osv.dev/vulnerability/RUSTSEC-2026-0659) Deserialization of `bool` in a map key can produce non-UTF-8 error message
-
 ### Go
 
 - **Go stdlib (stdlib)**: 6 advisories, worst low or unrated; fixed in 1.27.5, 1.26.12. Example: [GO-2026-7038](https://osv.dev/vulnerability/GO-2026-7038) Excessive memory consumption from unused JSON errors in decoding in encoding/json
@@ -50,6 +46,10 @@ Vulnerabilities published in the last 7 days for 149 popular open-source package
 No new advisories for the tracked packages.
 
 ### Maven
+
+No new advisories for the tracked packages.
+
+### crates.io
 
 No new advisories for the tracked packages.
 
