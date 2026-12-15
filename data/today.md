@@ -1,13 +1,13 @@
 # depweather forecast, 2026-12-15
 
-Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-15T01:33:02Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
+Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-15T13:56:56Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
 
 ## Numbers
 
 - Popular packages with a new advisory this week: 11 of 149
 - Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 11
-- New CVEs in NVD today (UTC): 5
-- CVEs published in 2026-12 so far: 11,183 (same month last year: 5,491)
+- New CVEs in NVD today (UTC): 285
+- CVEs published in 2026-12 so far: 11,463 (same month last year: 5,491)
 
 ## By ecosystem
 
@@ -20,7 +20,7 @@ Vulnerabilities published in the last 7 days for 149 popular open-source package
 ### Hex
 
 - **Phoenix**: 1 advisory, worst high; fixed in 1.5.17, 1.6.19, 1.7.26, 1.8.18. Example: [EEF-CVE-2026-121807](https://osv.dev/vulnerability/EEF-CVE-2026-121807) Excessive memory use when decoding socket messages
-- **LiveView (phoenix_live_view)**: 1 advisory, worst medium; fixed in 1.0.21, 1.1.35, 1.2.16. Example: [EEF-CVE-2026-144442](https://osv.dev/vulnerability/EEF-CVE-2026-144442) Cross-site scripting in Phoenix.Component.dynamic_tag/1 via attribute injection in the tag name
+- **LiveView (phoenix_live_view)**: 3 advisories, worst medium; fixed in 1.0.22, 1.1.36, 1.2.17, 1.0.21 and more. Example: [EEF-CVE-2026-147458](https://osv.dev/vulnerability/EEF-CVE-2026-147458) Swapped session and static tokens skip `live_session` `on_mount` hooks in Phoenix.LiveView.Session
 
 ### Runtimes & servers
 
