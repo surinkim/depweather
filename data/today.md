@@ -1,13 +1,13 @@
-# depweather forecast, 2026-12-14
+# depweather forecast, 2026-12-15
 
-Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-14T07:55:02Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
+Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-15T01:33:02Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
 
 ## Numbers
 
-- Popular packages with a new advisory this week: 12 of 149
-- Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 12
-- New CVEs in NVD today (UTC): 72
-- CVEs published in 2026-12 so far: 10,422 (same month last year: 5,491)
+- Popular packages with a new advisory this week: 11 of 149
+- Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 11
+- New CVEs in NVD today (UTC): 5
+- CVEs published in 2026-12 so far: 11,183 (same month last year: 5,491)
 
 ## By ecosystem
 
@@ -16,10 +16,6 @@ Vulnerabilities published in the last 7 days for 149 popular open-source package
 - **.NET runtime (Microsoft.NETCore.App.Runtime.linux-x64)**: 9 advisories, worst critical; fixed in 10.0.16, 11.0.1. Example: [GHSA-xgmw-vgg5-rr4v](https://osv.dev/vulnerability/GHSA-xgmw-vgg5-rr4v) Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerability
 - **ASP.NET Core (Microsoft.AspNetCore.App.Runtime.linux-x64)**: 13 advisories, worst high; fixed in 10.0.16, 11.0.1, 2.3.15. Example: [GHSA-fq9x-gv3c-8fxr](https://osv.dev/vulnerability/GHSA-fq9x-gv3c-8fxr) Microsoft Security Advisory CVE-2026-133289 - ASP.NET Core Denial of Service Vulnerability
 - **System.Text.Json**: 2 advisories, worst high; fixed in 10.0.16, 11.0.1. Example: [GHSA-mr7c-36pq-2g89](https://osv.dev/vulnerability/GHSA-mr7c-36pq-2g89) Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability
-
-### npm
-
-- **tar**: 2 advisories, worst high; fixed in 8.0.0. Example: [GHSA-5qxq-cgm8-6j7r](https://osv.dev/vulnerability/GHSA-5qxq-cgm8-6j7r) node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS
 
 ### Hex
 
@@ -40,6 +36,10 @@ Vulnerabilities published in the last 7 days for 149 popular open-source package
 
 - **Go stdlib (stdlib)**: 6 advisories, worst low or unrated; fixed in 1.27.5, 1.26.12. Example: [GO-2026-7038](https://osv.dev/vulnerability/GO-2026-7038) Excessive memory consumption from unused JSON errors in decoding in encoding/json
 - **x/net (golang.org/x/net)**: 2 advisories, worst low or unrated; fixed in 0.64.0. Example: [GO-2026-7051](https://osv.dev/vulnerability/GO-2026-7051) Excessive CPU consumption in IDNA processing in net/http
+
+### npm
+
+No new advisories for the tracked packages.
 
 ### PyPI
 
@@ -70,6 +70,5 @@ No new advisories for the tracked packages.
 - 2026-12-09: CVE-2026-145717, F5 BIG-IP APM: F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability
 - 2026-12-09: CVE-2026-144435, F5 AI Guardrails and Red Team: F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability
 - 2026-12-09: CVE-2026-131530, Cisco Secure Email Gateway: Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability
-- 2026-12-07: CVE-2026-145693, Microsoft Exchange Server: Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability
 
 Full data: https://depweather.com/data/latest.json
