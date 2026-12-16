@@ -1,13 +1,13 @@
-# depweather forecast, 2026-12-15
+# depweather forecast, 2026-12-16
 
-Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-15T13:56:56Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
+Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-16T02:17:03Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
 
 ## Numbers
 
-- Popular packages with a new advisory this week: 11 of 149
-- Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 11
-- New CVEs in NVD today (UTC): 285
-- CVEs published in 2026-12 so far: 11,463 (same month last year: 5,491)
+- Popular packages with a new advisory this week: 9 of 149
+- Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 13
+- New CVEs in NVD today (UTC): 240
+- CVEs published in 2026-12 so far: 12,266 (same month last year: 5,491)
 
 ## By ecosystem
 
@@ -32,11 +32,6 @@ Vulnerabilities published in the last 7 days for 149 popular open-source package
 
 - **Carbon (nesbot/carbon)**: 2 advisories, worst medium; fixed in 3.15.2. Example: [GHSA-2v85-79j8-g549](https://osv.dev/vulnerability/GHSA-2v85-79j8-g549) Carbon: isoFormat() and translatedFormat() take quadratic time in the length of the format string
 
-### Go
-
-- **Go stdlib (stdlib)**: 6 advisories, worst low or unrated; fixed in 1.27.5, 1.26.12. Example: [GO-2026-7038](https://osv.dev/vulnerability/GO-2026-7038) Excessive memory consumption from unused JSON errors in decoding in encoding/json
-- **x/net (golang.org/x/net)**: 2 advisories, worst low or unrated; fixed in 0.64.0. Example: [GO-2026-7051](https://osv.dev/vulnerability/GO-2026-7051) Excessive CPU consumption in IDNA processing in net/http
-
 ### npm
 
 No new advisories for the tracked packages.
@@ -53,12 +48,18 @@ No new advisories for the tracked packages.
 
 No new advisories for the tracked packages.
 
+### Go
+
+No new advisories for the tracked packages.
+
 ### RubyGems
 
 No new advisories for the tracked packages.
 
 ## Added to CISA KEV this week (all vendors)
 
+- 2026-12-15: CVE-2026-142119, ONLYOFFICE Workspace: ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability
+- 2026-12-15: CVE-2026-123903, Broadcom VMware vCenter Server: Broadcom VMware vCenter Server Improper Authentication Vulnerability
 - 2026-12-11: CVE-2026-140097, Vite Vite: Vite Improper Encoding or Escaping of Output Vulnerability
 - 2026-12-10: CVE-2026-136858, JetBrains TeamCity: JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability
 - 2026-12-10: CVE-2026-147577, Fortinet FortiAnalyzer and FortiManager: Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability

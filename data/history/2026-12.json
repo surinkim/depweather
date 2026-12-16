@@ -144,15 +144,19 @@
   "2026-12-08": {
    "packages": {
     "go/golang.org/x/net": {
-     "u": 2
+     "h": 2
     },
     "go/stdlib": {
-     "u": 6
+     "h": 4,
+     "l": 1,
+     "u": 1
     }
    },
    "ecosystems": {
     "go": {
-     "u": 6
+     "h": 4,
+     "l": 1,
+     "u": 1
     }
    }
   },
