@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-15T12:51:23Z",
+ "generated_at": "2026-12-16T06:40:42Z",
  "summary": {
-  "new_patches_7d": 5,
+  "new_patches_7d": 3,
   "images_pending": 0,
-  "high_cves": 8
+  "high_cves": 12
  },
  "languages": [
   {
@@ -98,7 +98,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-12T02:52:32.667484Z",
+         "built_at": "2026-12-16T05:52:25.355839Z",
          "match": "pushed-after"
         },
         {
@@ -108,7 +108,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-12T02:52:34.710695Z",
+         "built_at": "2026-12-16T05:52:29.904195Z",
          "match": "pushed-after"
         },
         {
@@ -118,7 +118,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-12T02:53:26.977043Z",
+         "built_at": "2026-12-16T05:53:22.934319Z",
          "match": "pushed-after"
         }
        ],
@@ -127,7 +127,7 @@
         "hours": null,
         "approx": false,
         "rebuilt": true,
-        "built_at": "2026-12-12T02:52:32.667484Z"
+        "built_at": "2026-12-16T05:52:25.355839Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
@@ -389,7 +389,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-12T02:51:02.165645Z",
+         "built_at": "2026-12-16T05:50:56.573905Z",
          "match": "pushed-after"
         },
         {
@@ -399,7 +399,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-12T02:51:18.699377Z",
+         "built_at": "2026-12-16T05:51:13.220132Z",
          "match": "pushed-after"
         },
         {
@@ -409,7 +409,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-12T02:52:14.577698Z",
+         "built_at": "2026-12-16T05:52:08.067406Z",
          "match": "pushed-after"
         }
        ],
@@ -418,7 +418,7 @@
         "hours": null,
         "approx": false,
         "rebuilt": true,
-        "built_at": "2026-12-12T02:51:02.165645Z"
+        "built_at": "2026-12-16T05:50:56.573905Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
@@ -675,7 +675,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-12T02:49:03.272236Z",
+         "built_at": "2026-12-16T05:48:57.148755Z",
          "match": "pushed-after"
         },
         {
@@ -685,7 +685,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-12T02:49:39.86513Z",
+         "built_at": "2026-12-16T05:49:36.018844Z",
          "match": "pushed-after"
         },
         {
@@ -695,7 +695,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-12T02:50:43.580572Z",
+         "built_at": "2026-12-16T05:50:37.817166Z",
          "match": "pushed-after"
         }
        ],
@@ -704,7 +704,7 @@
         "hours": null,
         "approx": false,
         "rebuilt": true,
-        "built_at": "2026-12-12T02:49:03.272236Z"
+        "built_at": "2026-12-16T05:48:57.148755Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
@@ -902,7 +902,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-12T02:47:12.494438Z",
+         "built_at": "2026-12-16T05:47:10.948511Z",
          "match": "pushed-after"
         },
         {
@@ -912,7 +912,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-12T02:47:42.428977Z",
+         "built_at": "2026-12-16T05:47:41.761029Z",
          "match": "pushed-after"
         },
         {
@@ -922,7 +922,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-12T02:48:44.79299Z",
+         "built_at": "2026-12-16T05:48:39.43168Z",
          "match": "pushed-after"
         }
        ],
@@ -931,7 +931,7 @@
         "hours": null,
         "approx": false,
         "rebuilt": true,
-        "built_at": "2026-12-12T02:47:12.494438Z"
+        "built_at": "2026-12-16T05:47:10.948511Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
@@ -1092,7 +1092,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-12T02:54:57.34895Z",
+         "built_at": "2026-12-16T05:54:50.605356Z",
          "match": "pushed-after"
         },
         {
@@ -1102,7 +1102,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-12T02:55:27.148949Z",
+         "built_at": "2026-12-16T05:55:19.404247Z",
          "match": "pushed-after"
         },
         {
@@ -1112,7 +1112,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-12T02:56:13.529146Z",
+         "built_at": "2026-12-16T05:55:59.48802Z",
          "match": "pushed-after"
         }
        ],
@@ -1121,7 +1121,7 @@
         "hours": null,
         "approx": false,
         "rebuilt": true,
-        "built_at": "2026-12-12T02:54:57.34895Z"
+        "built_at": "2026-12-16T05:54:50.605356Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
@@ -1251,8 +1251,37 @@
        "is_lts": false,
        "is_eol": false,
        "eol_from": null,
-       "high_cves": [],
-       "cvss_unrated": 6,
+       "high_cves": [
+        {
+         "id": "CVE-2026-97044",
+         "cvss": 7.5,
+         "cvss_source": "NVD",
+         "fixed_in": "1.27.5",
+         "url": "https://osv.dev/vulnerability/GO-2026-7051"
+        },
+        {
+         "id": "CVE-2026-97047",
+         "cvss": 7.5,
+         "cvss_source": "NVD",
+         "fixed_in": "1.27.5",
+         "url": "https://osv.dev/vulnerability/GO-2026-7052"
+        },
+        {
+         "id": "CVE-2026-97048",
+         "cvss": 7.5,
+         "cvss_source": "NVD",
+         "fixed_in": "1.27.5",
+         "url": "https://osv.dev/vulnerability/GO-2026-7037"
+        },
+        {
+         "id": "CVE-2026-97050",
+         "cvss": 7.5,
+         "cvss_source": "NVD",
+         "fixed_in": "1.27.5",
+         "url": "https://osv.dev/vulnerability/GO-2026-7038"
+        }
+       ],
+       "cvss_unrated": 1,
        "cve_sources": [
         "Go stdlib"
        ],
@@ -1307,8 +1336,30 @@
        "is_lts": false,
        "is_eol": false,
        "eol_from": null,
-       "high_cves": [],
-       "cvss_unrated": 5,
+       "high_cves": [
+        {
+         "id": "CVE-2026-97044",
+         "cvss": 7.5,
+         "cvss_source": "NVD",
+         "fixed_in": "1.26.12",
+         "url": "https://osv.dev/vulnerability/GO-2026-7051"
+        },
+        {
+         "id": "CVE-2026-97047",
+         "cvss": 7.5,
+         "cvss_source": "NVD",
+         "fixed_in": "1.26.12",
+         "url": "https://osv.dev/vulnerability/GO-2026-7052"
+        },
+        {
+         "id": "CVE-2026-97048",
+         "cvss": 7.5,
+         "cvss_source": "NVD",
+         "fixed_in": "1.26.12",
+         "url": "https://osv.dev/vulnerability/GO-2026-7037"
+        }
+       ],
+       "cvss_unrated": 1,
        "cve_sources": [
         "Go stdlib"
        ],
