@@ -263,6 +263,18 @@
      "l": 1
     }
    }
+  },
+  "2026-12-16": {
+   "packages": {
+    "hex/phoenix_live_view": {
+     "h": 1
+    }
+   },
+   "ecosystems": {
+    "hex": {
+     "h": 1
+    }
+   }
   }
  }
 }

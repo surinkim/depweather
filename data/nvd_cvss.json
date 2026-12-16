@@ -694,6 +694,11 @@
   "severity": "CRITICAL",
   "checked": "2026-11-27"
  },
+ "CVE-2026-134907": {
+  "cvss": 8.2,
+  "severity": "HIGH",
+  "checked": "2026-12-16"
+ },
  "CVE-2026-136716": {
   "cvss": 9.8,
   "severity": "CRITICAL",
