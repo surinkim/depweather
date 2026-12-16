@@ -1,13 +1,13 @@
 # depweather forecast, 2026-12-16
 
-Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-16T08:34:40Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
+Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-16T17:11:15Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
 
 ## Numbers
 
 - Popular packages with a new advisory this week: 9 of 149
 - Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 13
-- New CVEs in NVD today (UTC): 320
-- CVEs published in 2026-12 so far: 12,346 (same month last year: 5,491)
+- New CVEs in NVD today (UTC): 953
+- CVEs published in 2026-12 so far: 12,979 (same month last year: 5,491)
 
 ## By ecosystem
 
@@ -19,7 +19,7 @@ Vulnerabilities published in the last 7 days for 149 popular open-source package
 
 ### Hex
 
-- **LiveView (phoenix_live_view)**: 4 advisories, worst high; fixed in 1.0.22, 1.1.36, 1.2.17, 1.0.21 and more. Example: [EEF-CVE-2026-134907](https://osv.dev/vulnerability/EEF-CVE-2026-134907) phoenix_live_view: quadratic upload entry registration in Phoenix.LiveView.UploadConfig allows CPU and memory exhaustion
+- **LiveView (phoenix_live_view)**: 3 advisories, worst high; fixed in 1.0.22, 1.1.36, 1.2.17. Example: [EEF-CVE-2026-134907](https://osv.dev/vulnerability/EEF-CVE-2026-134907) phoenix_live_view: quadratic upload entry registration in Phoenix.LiveView.UploadConfig allows CPU and memory exhaustion
 - **Phoenix**: 1 advisory, worst high; fixed in 1.5.17, 1.6.19, 1.7.26, 1.8.18. Example: [EEF-CVE-2026-121807](https://osv.dev/vulnerability/EEF-CVE-2026-121807) Excessive memory use when decoding socket messages
 
 ### Runtimes & servers
