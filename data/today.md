@@ -1,13 +1,13 @@
 # depweather forecast, 2026-12-17
 
-Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-17T00:05:17Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
+Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-17T12:58:05Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
 
 ## Numbers
 
-- Popular packages with a new advisory this week: 14 of 149
+- Popular packages with a new advisory this week: 10 of 149
 - Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 29
-- New CVEs in NVD today (UTC): 0
-- CVEs published in 2026-12 so far: 13,298 (same month last year: 5,491)
+- New CVEs in NVD today (UTC): 12
+- CVEs published in 2026-12 so far: 13,310 (same month last year: 5,491)
 
 ## By ecosystem
 
@@ -20,9 +20,6 @@ Vulnerabilities published in the last 7 days for 149 popular open-source package
 
 - **Apache httpd (apache)**: 1 advisory, worst actively exploited (CISA KEV); fixed in 2.4.60. Example: [BIT-apache-2024-38474](https://osv.dev/vulnerability/BIT-apache-2024-38474) Apache HTTP Server weakness with encoded question marks in backreferences
 - **Tomcat**: 1 advisory, worst actively exploited (CISA KEV); fixed in 8.5.94, 9.0.81, 10.1.14. Example: [BIT-tomcat-2023-45648](https://osv.dev/vulnerability/BIT-tomcat-2023-45648) Apache Tomcat: Trailer header parsing too lenient
-- **MongoDB**: 1 advisory, worst high; fixed in 8.0.34, 8.3.13, 9.0.4. Example: [BIT-mongodb-2026-104004](https://osv.dev/vulnerability/BIT-mongodb-2026-104004) Collection validators using collation-accepting expressions can crash MongoDB Server on insert
-- **Python**: 1 advisory, worst medium; fixed in 3.16.0. Example: [BIT-libpython-2026-107784](https://osv.dev/vulnerability/BIT-libpython-2026-107784) tarfile extraction filters accept drive-relative paths on Windows
-- **nginx**: 1 advisory, worst medium; fixed in 1.24.0, 1.30.8, 1.31.10. Example: [BIT-nginx-2026-132779](https://osv.dev/vulnerability/BIT-nginx-2026-132779) NGINX ngx_http_write_filter_module module vulnerability
 
 ### Maven
 
@@ -30,14 +27,13 @@ Vulnerabilities published in the last 7 days for 149 popular open-source package
 
 ### NuGet
 
-- **.NET runtime (Microsoft.NETCore.App.Runtime.linux-x64)**: 9 advisories, worst critical; fixed in 10.0.16, 11.0.1. Example: [GHSA-xgmw-vgg5-rr4v](https://osv.dev/vulnerability/GHSA-xgmw-vgg5-rr4v) Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerability
-- **ASP.NET Core (Microsoft.AspNetCore.App.Runtime.linux-x64)**: 13 advisories, worst high; fixed in 10.0.16, 11.0.1, 2.3.15. Example: [GHSA-fq9x-gv3c-8fxr](https://osv.dev/vulnerability/GHSA-fq9x-gv3c-8fxr) Microsoft Security Advisory CVE-2026-133289 - ASP.NET Core Denial of Service Vulnerability
-- **System.Text.Json**: 2 advisories, worst high; fixed in 10.0.16, 11.0.1. Example: [GHSA-mr7c-36pq-2g89](https://osv.dev/vulnerability/GHSA-mr7c-36pq-2g89) Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability
+- **.NET runtime (Microsoft.NETCore.App.Runtime.linux-x64)**: 6 advisories, worst critical; fixed in 10.0.16, 11.0.1. Example: [GHSA-xgmw-vgg5-rr4v](https://osv.dev/vulnerability/GHSA-xgmw-vgg5-rr4v) Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerability
+- **ASP.NET Core (Microsoft.AspNetCore.App.Runtime.linux-x64)**: 3 advisories, worst high; fixed in 10.0.16, 11.0.1, 2.3.15. Example: [GHSA-fq9x-gv3c-8fxr](https://osv.dev/vulnerability/GHSA-fq9x-gv3c-8fxr) Microsoft Security Advisory CVE-2026-133289 - ASP.NET Core Denial of Service Vulnerability
+- **System.Text.Json**: 1 advisory, worst high; fixed in 10.0.16, 11.0.1. Example: [GHSA-mr7c-36pq-2g89](https://osv.dev/vulnerability/GHSA-mr7c-36pq-2g89) Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability
 
 ### Hex
 
 - **LiveView (phoenix_live_view)**: 3 advisories, worst high; fixed in 1.0.22, 1.1.36, 1.2.17. Example: [EEF-CVE-2026-134907](https://osv.dev/vulnerability/EEF-CVE-2026-134907) phoenix_live_view: quadratic upload entry registration in Phoenix.LiveView.UploadConfig allows CPU and memory exhaustion
-- **Phoenix**: 1 advisory, worst high; fixed in 1.5.17, 1.6.19, 1.7.26, 1.8.18. Example: [EEF-CVE-2026-121807](https://osv.dev/vulnerability/EEF-CVE-2026-121807) Excessive memory use when decoding socket messages
 
 ### Packagist
 
