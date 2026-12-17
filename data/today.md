@@ -1,13 +1,13 @@
 # depweather forecast, 2026-12-17
 
-Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-17T12:58:05Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
+Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-17T22:05:47Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
 
 ## Numbers
 
 - Popular packages with a new advisory this week: 10 of 149
-- Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 29
-- New CVEs in NVD today (UTC): 12
-- CVEs published in 2026-12 so far: 13,310 (same month last year: 5,491)
+- Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 32
+- New CVEs in NVD today (UTC): 783
+- CVEs published in 2026-12 so far: 14,081 (same month last year: 5,491)
 
 ## By ecosystem
 
@@ -25,19 +25,19 @@ Vulnerabilities published in the last 7 days for 149 popular open-source package
 
 - **Tomcat (embed) (org.apache.tomcat.embed:tomcat-embed-core)**: 1 advisory, worst actively exploited (CISA KEV); fixed in 11.0.0-M12, 10.1.14, 9.0.81, 8.5.94. Example: [GHSA-r6j3-px5g-cq3x](https://osv.dev/vulnerability/GHSA-r6j3-px5g-cq3x) Apache Tomcat Improper Input Validation vulnerability
 
+### Packagist
+
+- **Drupal core (drupal/core)**: 1 advisory, worst actively exploited (CISA KEV); fixed in 10.6.24, 11.4.15, 11.5.1, 12.0.1. Example: [DRUPAL-CORE-2026-020](https://osv.dev/vulnerability/DRUPAL-CORE-2026-020) The Drupal core JSON:API module generates an API server that implements the JSON:API specification, allowing Drupal data to be accessed over web services.
+
 ### NuGet
 
 - **.NET runtime (Microsoft.NETCore.App.Runtime.linux-x64)**: 6 advisories, worst critical; fixed in 10.0.16, 11.0.1. Example: [GHSA-xgmw-vgg5-rr4v](https://osv.dev/vulnerability/GHSA-xgmw-vgg5-rr4v) Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerability
-- **ASP.NET Core (Microsoft.AspNetCore.App.Runtime.linux-x64)**: 3 advisories, worst high; fixed in 10.0.16, 11.0.1, 2.3.15. Example: [GHSA-fq9x-gv3c-8fxr](https://osv.dev/vulnerability/GHSA-fq9x-gv3c-8fxr) Microsoft Security Advisory CVE-2026-133289 - ASP.NET Core Denial of Service Vulnerability
+- **ASP.NET Core (Microsoft.AspNetCore.App.Runtime.linux-x64)**: 2 advisories, worst high; fixed in 10.0.16, 11.0.1, 2.3.15. Example: [GHSA-fq9x-gv3c-8fxr](https://osv.dev/vulnerability/GHSA-fq9x-gv3c-8fxr) Microsoft Security Advisory CVE-2026-133289 - ASP.NET Core Denial of Service Vulnerability
 - **System.Text.Json**: 1 advisory, worst high; fixed in 10.0.16, 11.0.1. Example: [GHSA-mr7c-36pq-2g89](https://osv.dev/vulnerability/GHSA-mr7c-36pq-2g89) Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability
 
 ### Hex
 
 - **LiveView (phoenix_live_view)**: 3 advisories, worst high; fixed in 1.0.22, 1.1.36, 1.2.17. Example: [EEF-CVE-2026-134907](https://osv.dev/vulnerability/EEF-CVE-2026-134907) phoenix_live_view: quadratic upload entry registration in Phoenix.LiveView.UploadConfig allows CPU and memory exhaustion
-
-### Packagist
-
-- **Drupal core (drupal/core)**: 1 advisory, worst low or unrated; fixed in 10.6.24, 11.4.15, 11.5.1, 12.0.1. Example: [DRUPAL-CORE-2026-020](https://osv.dev/vulnerability/DRUPAL-CORE-2026-020) The Drupal core JSON:API module generates an API server that implements the JSON:API specification, allowing Drupal data to be accessed over web services.
 
 ### PyPI
 
@@ -57,6 +57,9 @@ No new advisories for the tracked packages.
 
 ## Added to CISA KEV this week (all vendors)
 
+- 2026-12-17: CVE-2026-151754, Barracuda Networks Email Security Gateway (ESG): Barracuda Email Security Gateway OS Command Injection Vulnerability
+- 2026-12-17: CVE-2026-154269, Drupal Core: Drupal Core Missing Authorization Vulnerability
+- 2026-12-17: CVE-2026-133146, Ping Identity PingAM: Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability
 - 2026-12-16: CVE-2022-32793, Apple Multiple Products: Apple Multiple Products Out-of-Bounds Write Vulnerability
 - 2026-12-16: CVE-2022-26771, Apple Multiple Products: Apple Multiple Products Out-of-Bounds Write Vulnerability
 - 2026-12-16: CVE-2024-3157, Google Chromium: Google Chromium Out-of-Bounds Write Vulnerability

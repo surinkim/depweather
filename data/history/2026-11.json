@@ -364,7 +364,7 @@
   "2026-11-27": {
    "packages": {
     "packagist/drupal/core": {
-     "c": 1,
+     "h": 1,
      "k": 1
     },
     "runtimes/apache": {
@@ -410,7 +410,7 @@
    },
    "ecosystems": {
     "packagist": {
-     "c": 1,
+     "h": 1,
      "k": 1
     },
     "runtimes": {

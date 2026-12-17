@@ -281,9 +281,6 @@
      "c": 1,
      "k": 1
     },
-    "packagist/drupal/core": {
-     "u": 1
-    },
     "runtimes/apache": {
      "c": 1,
      "k": 1
@@ -305,13 +302,24 @@
      "c": 2,
      "k": 2
     },
-    "packagist": {
-     "u": 1
-    },
     "runtimes": {
      "c": 1,
      "m": 1,
      "k": 2
+    }
+   }
+  },
+  "2026-12-17": {
+   "packages": {
+    "packagist/drupal/core": {
+     "u": 1,
+     "k": 1
+    }
+   },
+   "ecosystems": {
+    "packagist": {
+     "u": 1,
+     "k": 1
     }
    }
   }
