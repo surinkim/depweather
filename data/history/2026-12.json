@@ -148,15 +148,15 @@
     },
     "go/stdlib": {
      "h": 4,
-     "l": 1,
-     "u": 1
+     "m": 1,
+     "l": 1
     }
    },
    "ecosystems": {
     "go": {
      "h": 4,
-     "l": 1,
-     "u": 1
+     "m": 1,
+     "l": 1
     }
    }
   },
@@ -268,11 +268,50 @@
    "packages": {
     "hex/phoenix_live_view": {
      "h": 1
+    },
+    "maven/org.apache.tomcat.embed:tomcat-embed-core": {
+     "m": 1,
+     "k": 1
+    },
+    "npm/next": {
+     "c": 1,
+     "k": 1
+    },
+    "npm/vite": {
+     "c": 1,
+     "k": 1
+    },
+    "packagist/drupal/core": {
+     "u": 1
+    },
+    "runtimes/apache": {
+     "c": 1,
+     "k": 1
+    },
+    "runtimes/tomcat": {
+     "m": 1,
+     "k": 1
     }
    },
    "ecosystems": {
     "hex": {
      "h": 1
+    },
+    "maven": {
+     "m": 1,
+     "k": 1
+    },
+    "npm": {
+     "c": 2,
+     "k": 2
+    },
+    "packagist": {
+     "u": 1
+    },
+    "runtimes": {
+     "c": 1,
+     "m": 1,
+     "k": 2
     }
    }
   }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T17:11:15Z",
+ "generated_at": "2026-12-17T00:05:17Z",
  "window_days": 30,
  "survey": {
   "name": "Stack Overflow Developer Survey 2026",
@@ -14,7 +14,7 @@
   "kev_backfill": {
    "ok": true,
    "url": "https://api.osv.dev/v1/query",
-   "added": 0,
+   "added": 4,
    "errors": []
   },
   "osv_also": {
@@ -57,12 +57,12 @@
   }
  },
  "summary": {
-  "today_cves": 953,
+  "today_cves": 0,
   "month": "2026-12",
-  "month_cves": 12979,
+  "month_cves": 13298,
   "month_cves_last_year": 5491,
-  "kev_new_7d": 13,
-  "affected_packages_7d": 9,
+  "kev_new_7d": 29,
+  "affected_packages_7d": 14,
   "tracked_packages": 149
  },
  "monthly": [
@@ -120,11 +120,165 @@
   },
   {
    "month": "2026-12",
-   "count": 12979
+   "count": 13298
   }
  ],
  "monthly_is_stale": false,
  "kev_recent": [
+  {
+   "cve": "CVE-2022-32793",
+   "vendor": "Apple",
+   "product": "Multiple Products",
+   "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+   "date_added": "2026-12-16"
+  },
+  {
+   "cve": "CVE-2022-26771",
+   "vendor": "Apple",
+   "product": "Multiple Products",
+   "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+   "date_added": "2026-12-16"
+  },
+  {
+   "cve": "CVE-2024-3157",
+   "vendor": "Google",
+   "product": "Chromium",
+   "name": "Google Chromium Out-of-Bounds Write Vulnerability",
+   "date_added": "2026-12-16"
+  },
+  {
+   "cve": "CVE-2026-120017",
+   "vendor": "SAP",
+   "product": "NetWeaver AS ABAP and ABAP Platform",
+   "name": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+   "date_added": "2026-12-16"
+  },
+  {
+   "cve": "CVE-2025-29927",
+   "vendor": "Vercel",
+   "product": "Next.js",
+   "name": "Vercel Next.js Improper Authorization Vulnerability",
+   "date_added": "2026-12-16"
+  },
+  {
+   "cve": "CVE-2026-86934",
+   "vendor": "Claris",
+   "product": "FileMaker Server",
+   "name": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+   "date_added": "2026-12-16"
+  },
+  {
+   "cve": "CVE-2026-58072",
+   "vendor": "Veeam",
+   "product": "Service Provider Console",
+   "name": "Veeam Service Provider Console Path Traversal Vulnerability",
+   "date_added": "2026-12-16"
+  },
+  {
+   "cve": "CVE-2026-58073",
+   "vendor": "Veeam",
+   "product": "Service Provider Console",
+   "name": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "date_added": "2026-12-16"
+  },
+  {
+   "cve": "CVE-2026-41225",
+   "vendor": "F5",
+   "product": "BIG-IP",
+   "name": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+   "date_added": "2026-12-16"
+  },
+  {
+   "cve": "CVE-2025-54249",
+   "vendor": "Adobe",
+   "product": "Experience Manager",
+   "name": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+   "date_added": "2026-12-16"
+  },
+  {
+   "cve": "CVE-2025-4576",
+   "vendor": "Liferay",
+   "product": "Portal and DXP",
+   "name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+   "date_added": "2026-12-16"
+  },
+  {
+   "cve": "CVE-2025-4123",
+   "vendor": "Grafana",
+   "product": "Grafana",
+   "name": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+   "date_added": "2026-12-16"
+  },
+  {
+   "cve": "CVE-2025-4388",
+   "vendor": "Liferay",
+   "product": "Portal and DXP",
+   "name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+   "date_added": "2026-12-16"
+  },
+  {
+   "cve": "CVE-2025-46337",
+   "vendor": "ADOdb",
+   "product": "ADOdb",
+   "name": "ADOdb SQL Injection Vulnerability",
+   "date_added": "2026-12-16"
+  },
+  {
+   "cve": "CVE-2024-38474",
+   "vendor": "Apache",
+   "product": "HTTP Server",
+   "name": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+   "date_added": "2026-12-16"
+  },
+  {
+   "cve": "CVE-2024-25608",
+   "vendor": "Liferay",
+   "product": "Portal and DXP",
+   "name": "Liferay Portal and DXP Open Redirect Vulnerability",
+   "date_added": "2026-12-16"
+  },
+  {
+   "cve": "CVE-2024-37152",
+   "vendor": "Argo Project",
+   "product": "Argo CD",
+   "name": "Argo Project Argo CD Improper Authentication Vulnerability",
+   "date_added": "2026-12-16"
+  },
+  {
+   "cve": "CVE-2023-45648",
+   "vendor": "Apache",
+   "product": "Tomcat",
+   "name": "Apache Tomcat Improper Input Validation Vulnerability",
+   "date_added": "2026-12-16"
+  },
+  {
+   "cve": "CVE-2022-0342",
+   "vendor": "Zyxel",
+   "product": "Multiple Firewalls",
+   "name": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+   "date_added": "2026-12-16"
+  },
+  {
+   "cve": "CVE-2026-142383",
+   "vendor": "Fortinet",
+   "product": "FortiWeb",
+   "name": "Fortinet FortiWeb Path Traversal Vulnerability",
+   "date_added": "2026-12-16"
+  },
+  {
+   "cve": "CVE-2026-131524",
+   "vendor": "Cisco",
+   "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+   "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+   "date_added": "2026-12-16"
+  },
+  {
+   "cve": "CVE-2026-145705",
+   "vendor": "Microsoft",
+   "product": "Windows",
+   "name": "Microsoft Windows Out-of-bounds Read Vulnerability",
+   "date_added": "2026-12-16"
+  },
   {
    "cve": "CVE-2026-142119",
    "vendor": "ONLYOFFICE",
@@ -173,48 +327,6 @@
    "product": "Windows",
    "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
    "date_added": "2026-12-10"
-  },
-  {
-   "cve": "CVE-2026-23871",
-   "vendor": "Meta Platforms",
-   "product": "WhatsApp",
-   "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
-   "date_added": "2026-12-09"
-  },
-  {
-   "cve": "CVE-2026-52910",
-   "vendor": "Linux",
-   "product": "Kernel",
-   "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
-   "date_added": "2026-12-09"
-  },
-  {
-   "cve": "CVE-2026-142748",
-   "vendor": "Microsoft",
-   "product": ".NET Framework",
-   "name": "Microsoft .NET Framework Code Injection Vulnerability",
-   "date_added": "2026-12-09"
-  },
-  {
-   "cve": "CVE-2026-145717",
-   "vendor": "F5",
-   "product": "BIG-IP APM",
-   "name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
-   "date_added": "2026-12-09"
-  },
-  {
-   "cve": "CVE-2026-144435",
-   "vendor": "F5",
-   "product": "AI Guardrails and Red Team",
-   "name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
-   "date_added": "2026-12-09"
-  },
-  {
-   "cve": "CVE-2026-131530",
-   "vendor": "Cisco",
-   "product": "Secure Email Gateway",
-   "name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
-   "date_added": "2026-12-09"
   }
  ],
  "ecosystems": [
@@ -244,8 +356,8 @@
      "popularity": 95983522.0,
      "popularity_source": "npm downloads, last week",
      "survey": 20.6,
-     "worst_7d": "NONE",
-     "worst_30d": "MEDIUM",
+     "worst_7d": "CRITICAL",
+     "worst_30d": "CRITICAL",
      "vulns": [
       {
        "id": "GHSA-f3mh-rxg3-f5g2",
@@ -395,28 +507,31 @@
        "epss_percentile": 0.2646
       },
       {
-       "id": "GHSA-mfr8-8qww-v76h",
+       "id": "GHSA-f82v-jwr5-mffw",
        "aliases": [
-        "CVE-2026-119790"
+        "CVE-2025-29927"
        ],
        "cves": [
-        "CVE-2026-119790"
+        "CVE-2025-29927"
        ],
-       "published": "2026-11-16T18:51:22Z",
-       "summary": "Next.js: Information disclosure across root params when a 'use cache' function is called through unstable_cache()",
-       "severity": "MEDIUM",
+       "published": "2025-03-21T15:20:12Z",
+       "summary": "Authorization Bypass in Next.js Middleware",
+       "severity": "CRITICAL",
        "severity_source": "GitHub Advisory",
-       "cvss": 6.3,
-       "cvss_source": "NVD",
+       "cvss": 9.1,
+       "cvss_source": "advisory",
        "fixed": [
-        "16.4.5"
+        "13.5.9",
+        "14.2.25",
+        "15.2.3",
+        "12.3.5"
        ],
-       "url": "https://osv.dev/vulnerability/GHSA-mfr8-8qww-v76h",
+       "url": "https://osv.dev/vulnerability/GHSA-f82v-jwr5-mffw",
        "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00362,
-       "epss_percentile": 0.31826
+       "kev": true,
+       "kev_date_added": "2026-12-16",
+       "epss": 0.99225,
+       "epss_percentile": 0.99937
       }
      ]
     },
@@ -592,9 +707,37 @@
      "popularity": 320126999.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
-     "worst_7d": "NONE",
-     "worst_30d": "MEDIUM",
+     "worst_7d": "CRITICAL",
+     "worst_30d": "CRITICAL",
      "vulns": [
+      {
+       "id": "GHSA-p4f5-76q4-ffq7",
+       "aliases": [
+        "CVE-2026-140097"
+       ],
+       "cves": [
+        "CVE-2026-140097"
+       ],
+       "published": "2026-12-16T17:26:37Z",
+       "summary": "Vite: Network-exposed development server permits remote code execution",
+       "severity": "CRITICAL",
+       "severity_source": "GitHub Advisory",
+       "cvss": 9.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "8.3.7",
+        "8.2.5",
+        "8.1.7",
+        "7.3.8",
+        "6.4.6"
+       ],
+       "url": "https://osv.dev/vulnerability/GHSA-p4f5-76q4-ffq7",
+       "malicious": false,
+       "kev": true,
+       "kev_date_added": "2026-12-11",
+       "epss": 0.56382,
+       "epss_percentile": 0.99093
+      },
       {
        "id": "GHSA-qppr-rxr4-jjq2",
        "aliases": [
@@ -1841,9 +1984,38 @@
      "popularity": 1.0,
      "popularity_source": "fixed weight",
      "survey": null,
-     "worst_7d": "NONE",
-     "worst_30d": "NONE",
-     "vulns": []
+     "worst_7d": "MEDIUM",
+     "worst_30d": "MEDIUM",
+     "vulns": [
+      {
+       "id": "GHSA-r6j3-px5g-cq3x",
+       "aliases": [
+        "BIT-tomcat-2023-45648",
+        "CVE-2023-45648"
+       ],
+       "cves": [
+        "CVE-2023-45648"
+       ],
+       "published": "2023-10-10T21:31:12Z",
+       "summary": "Apache Tomcat Improper Input Validation vulnerability",
+       "severity": "MEDIUM",
+       "severity_source": "GitHub Advisory",
+       "cvss": 5.3,
+       "cvss_source": "advisory",
+       "fixed": [
+        "11.0.0-M12",
+        "10.1.14",
+        "9.0.81",
+        "8.5.94"
+       ],
+       "url": "https://osv.dev/vulnerability/GHSA-r6j3-px5g-cq3x",
+       "malicious": false,
+       "kev": true,
+       "kev_date_added": "2026-12-16",
+       "epss": 0.05883,
+       "epss_percentile": 0.93535
+      }
+     ]
     },
     {
      "key": "maven/com.google.guava:guava",
@@ -2705,7 +2877,7 @@
      "key": "crates/axum",
      "name": "axum",
      "label": "axum",
-     "popularity": 207397964.0,
+     "popularity": 208317843.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": 3.6,
      "worst_7d": "NONE",
@@ -2716,7 +2888,7 @@
      "key": "crates/deno",
      "name": "deno",
      "label": "Deno",
-     "popularity": 2135.0,
+     "popularity": 2136.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": 4.0,
      "worst_7d": "NONE",
@@ -2727,7 +2899,7 @@
      "key": "crates/tokio",
      "name": "tokio",
      "label": "tokio",
-     "popularity": 380471491.0,
+     "popularity": 382160296.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2738,7 +2910,7 @@
      "key": "crates/hyper",
      "name": "hyper",
      "label": "hyper",
-     "popularity": 354100438.0,
+     "popularity": 355637077.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2749,7 +2921,7 @@
      "key": "crates/reqwest",
      "name": "reqwest",
      "label": "reqwest",
-     "popularity": 325323510.0,
+     "popularity": 326737644.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2760,7 +2932,7 @@
      "key": "crates/h2",
      "name": "h2",
      "label": "h2",
-     "popularity": 273018861.0,
+     "popularity": 274152250.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2771,7 +2943,7 @@
      "key": "crates/rustls",
      "name": "rustls",
      "label": "rustls",
-     "popularity": 349663436.0,
+     "popularity": 351187970.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2782,7 +2954,7 @@
      "key": "crates/openssl",
      "name": "openssl",
      "label": "openssl",
-     "popularity": 100622365.0,
+     "popularity": 101027868.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2793,7 +2965,7 @@
      "key": "crates/ring",
      "name": "ring",
      "label": "ring",
-     "popularity": 293196985.0,
+     "popularity": 294565552.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2804,7 +2976,7 @@
      "key": "crates/serde_json",
      "name": "serde_json",
      "label": "serde_json",
-     "popularity": 539188660.0,
+     "popularity": 541665683.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2876,7 +3048,7 @@
      "key": "crates/regex",
      "name": "regex",
      "label": "regex",
-     "popularity": 403769912.0,
+     "popularity": 405588660.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2887,7 +3059,7 @@
      "key": "crates/url",
      "name": "url",
      "label": "url",
-     "popularity": 336021478.0,
+     "popularity": 337580024.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2921,7 +3093,7 @@
      "key": "crates/sqlx",
      "name": "sqlx",
      "label": "sqlx",
-     "popularity": 72119846.0,
+     "popularity": 72442138.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2932,7 +3104,7 @@
      "key": "crates/zip",
      "name": "zip",
      "label": "zip",
-     "popularity": 129723316.0,
+     "popularity": 130286647.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3513,7 +3685,7 @@
      "key": "packagist/symfony/http-kernel",
      "name": "symfony/http-kernel",
      "label": "Symfony",
-     "popularity": 40152711.0,
+     "popularity": 41703235.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": 4.0,
      "worst_7d": "NONE",
@@ -3874,12 +4046,39 @@
      "key": "packagist/drupal/core",
      "name": "drupal/core",
      "label": "Drupal core",
-     "popularity": 2011626.0,
+     "popularity": 2064579.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": 2.0,
-     "worst_7d": "NONE",
+     "worst_7d": "UNKNOWN",
      "worst_30d": "CRITICAL",
      "vulns": [
+      {
+       "id": "DRUPAL-CORE-2026-020",
+       "aliases": [
+        "CVE-2026-154269"
+       ],
+       "cves": [
+        "CVE-2026-154269"
+       ],
+       "published": "2026-12-16T18:32:08Z",
+       "summary": "The Drupal core JSON:API module generates an API server that implements the JSON:API specification, allowing Drupal data to be accessed over web services.",
+       "severity": "UNKNOWN",
+       "severity_source": null,
+       "cvss": null,
+       "cvss_source": null,
+       "fixed": [
+        "10.6.24",
+        "11.4.15",
+        "11.5.1",
+        "12.0.1"
+       ],
+       "url": "https://osv.dev/vulnerability/DRUPAL-CORE-2026-020",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": null,
+       "epss_percentile": null
+      },
       {
        "id": "DRUPAL-CORE-2026-019",
        "aliases": [
@@ -3967,7 +4166,7 @@
      "key": "packagist/guzzlehttp/guzzle",
      "name": "guzzlehttp/guzzle",
      "label": "Guzzle",
-     "popularity": 44614240.0,
+     "popularity": 44377098.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3978,7 +4177,7 @@
      "key": "packagist/guzzlehttp/psr7",
      "name": "guzzlehttp/psr7",
      "label": "guzzle/psr7",
-     "popularity": 45367898.0,
+     "popularity": 46501616.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3989,7 +4188,7 @@
      "key": "packagist/monolog/monolog",
      "name": "monolog/monolog",
      "label": "Monolog",
-     "popularity": 42703034.0,
+     "popularity": 42428904.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4000,7 +4199,7 @@
      "key": "packagist/twig/twig",
      "name": "twig/twig",
      "label": "Twig",
-     "popularity": 16416763.0,
+     "popularity": 16874040.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4011,7 +4210,7 @@
      "key": "packagist/phpunit/phpunit",
      "name": "phpunit/phpunit",
      "label": "PHPUnit",
-     "popularity": 38580670.0,
+     "popularity": 39726766.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4022,7 +4221,7 @@
      "key": "packagist/league/flysystem",
      "name": "league/flysystem",
      "label": "Flysystem",
-     "popularity": 35738248.0,
+     "popularity": 36670874.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4044,10 +4243,10 @@
      "key": "packagist/nesbot/carbon",
      "name": "nesbot/carbon",
      "label": "Carbon",
-     "popularity": 35993394.0,
+     "popularity": 36459391.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
-     "worst_7d": "MEDIUM",
+     "worst_7d": "NONE",
      "worst_30d": "MEDIUM",
      "vulns": [
       {
@@ -4104,7 +4303,7 @@
      "key": "packagist/phpmailer/phpmailer",
      "name": "phpmailer/phpmailer",
      "label": "PHPMailer",
-     "popularity": 5330083.0,
+     "popularity": 5372060.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4115,7 +4314,7 @@
      "key": "packagist/firebase/php-jwt",
      "name": "firebase/php-jwt",
      "label": "php-jwt",
-     "popularity": 28720131.0,
+     "popularity": 29437527.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4126,7 +4325,7 @@
      "key": "packagist/phpseclib/phpseclib",
      "name": "phpseclib/phpseclib",
      "label": "phpseclib",
-     "popularity": 25769214.0,
+     "popularity": 25727068.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4287,10 +4486,10 @@
        ],
        "published": "2026-12-08T23:02:11Z",
        "summary": "Small field names can pin large Content-Disposition headers in memory in mime/multipart",
-       "severity": "UNKNOWN",
-       "severity_source": null,
-       "cvss": null,
-       "cvss_source": null,
+       "severity": "MEDIUM",
+       "severity_source": "NVD",
+       "cvss": 5.9,
+       "cvss_source": "NVD",
        "fixed": [
         "1.26.12",
         "1.27.5"
@@ -4537,7 +4736,7 @@
      "key": "rubygems/rails",
      "name": "rails",
      "label": "Ruby on Rails",
-     "popularity": 833266472.0,
+     "popularity": 833432050.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": 5.7,
      "worst_7d": "NONE",
@@ -4548,7 +4747,7 @@
      "key": "rubygems/rack",
      "name": "rack",
      "label": "rack",
-     "popularity": 1416441804.0,
+     "popularity": 1416835705.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4689,7 +4888,7 @@
      "key": "rubygems/nokogiri",
      "name": "nokogiri",
      "label": "nokogiri",
-     "popularity": 1323822062.0,
+     "popularity": 1324157081.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4700,7 +4899,7 @@
      "key": "rubygems/puma",
      "name": "puma",
      "label": "puma",
-     "popularity": 646681160.0,
+     "popularity": 646896275.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4711,7 +4910,7 @@
      "key": "rubygems/devise",
      "name": "devise",
      "label": "devise",
-     "popularity": 311222223.0,
+     "popularity": 311297241.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4722,7 +4921,7 @@
      "key": "rubygems/sidekiq",
      "name": "sidekiq",
      "label": "sidekiq",
-     "popularity": 355857765.0,
+     "popularity": 355949591.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4733,7 +4932,7 @@
      "key": "rubygems/faraday",
      "name": "faraday",
      "label": "faraday",
-     "popularity": 1324019544.0,
+     "popularity": 1324309240.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4744,7 +4943,7 @@
      "key": "rubygems/net-imap",
      "name": "net-imap",
      "label": "net-imap",
-     "popularity": 421308944.0,
+     "popularity": 421484383.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -8462,8 +8661,8 @@
      "popularity": 1.0,
      "popularity_source": "fixed weight",
      "survey": null,
-     "worst_7d": "NONE",
-     "worst_30d": "HIGH",
+     "worst_7d": "CRITICAL",
+     "worst_30d": "CRITICAL",
      "vulns": [
       {
        "id": "BIT-apache-2026-109163",
@@ -8536,6 +8735,30 @@
        "kev_date_added": null,
        "epss": 0.28224,
        "epss_percentile": 0.98192
+      },
+      {
+       "id": "BIT-apache-2024-38474",
+       "aliases": [
+        "CVE-2024-38474"
+       ],
+       "cves": [
+        "CVE-2024-38474"
+       ],
+       "published": "2024-07-03T07:17:14Z",
+       "summary": "Apache HTTP Server weakness with encoded question marks in backreferences",
+       "severity": "CRITICAL",
+       "severity_source": "Bitnami",
+       "cvss": 9.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "2.4.60"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-apache-2024-38474",
+       "malicious": false,
+       "kev": true,
+       "kev_date_added": "2026-12-16",
+       "epss": 0.02456,
+       "epss_percentile": 0.85204
       }
      ]
     },
@@ -8546,7 +8769,7 @@
      "popularity": 1.0,
      "popularity_source": "fixed weight",
      "survey": null,
-     "worst_7d": "NONE",
+     "worst_7d": "MEDIUM",
      "worst_30d": "CRITICAL",
      "vulns": [
       {
@@ -8969,6 +9192,33 @@
        "kev_date_added": null,
        "epss": 0.00285,
        "epss_percentile": 0.22161
+      },
+      {
+       "id": "BIT-tomcat-2023-45648",
+       "aliases": [
+        "CVE-2023-45648",
+        "GHSA-r6j3-px5g-cq3x"
+       ],
+       "cves": [
+        "CVE-2023-45648"
+       ],
+       "published": "2024-03-06T11:07:43Z",
+       "summary": "Apache Tomcat: Trailer header parsing too lenient",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 5.3,
+       "cvss_source": "NVD",
+       "fixed": [
+        "8.5.94",
+        "9.0.81",
+        "10.1.14"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-tomcat-2023-45648",
+       "malicious": false,
+       "kev": true,
+       "kev_date_added": "2026-12-16",
+       "epss": 0.05883,
+       "epss_percentile": 0.93535
       }
      ]
     },
