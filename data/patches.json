@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T18:08:23Z",
+ "generated_at": "2026-12-17T00:22:33Z",
  "summary": {
   "new_patches_7d": 0,
   "images_pending": 0,
@@ -1281,7 +1281,7 @@
          "url": "https://osv.dev/vulnerability/GO-2026-7038"
         }
        ],
-       "cvss_unrated": 1,
+       "cvss_unrated": 0,
        "cve_sources": [
         "Go stdlib"
        ],
@@ -1359,7 +1359,7 @@
          "url": "https://osv.dev/vulnerability/GO-2026-7037"
         }
        ],
-       "cvss_unrated": 1,
+       "cvss_unrated": 0,
        "cve_sources": [
         "Go stdlib"
        ],
@@ -2149,41 +2149,6 @@
    "kind": "image",
    "text_en": "Java 11 Eclipse Temurin 11.0.33.1+1: Docker Hub image updated",
    "text_ko": "Java 11 Eclipse Temurin 11.0.33.1+1: Docker Hub 이미지 반영"
-  },
-  {
-   "key": "patch:java/25/azul-zulu:25.38.201",
-   "at": "2026-11-17T00:00:00Z",
-   "kind": "patch",
-   "text_en": "Java 25 Azul Zulu 25.38.201 released",
-   "text_ko": "Java 25 Azul Zulu 25.38.201 배포"
-  },
-  {
-   "key": "patch:java/21/azul-zulu:21.54.201",
-   "at": "2026-11-17T00:00:00Z",
-   "kind": "patch",
-   "text_en": "Java 21 Azul Zulu 21.54.201 released",
-   "text_ko": "Java 21 Azul Zulu 21.54.201 배포"
-  },
-  {
-   "key": "patch:java/17/azul-zulu:17.70.201",
-   "at": "2026-11-17T00:00:00Z",
-   "kind": "patch",
-   "text_en": "Java 17 Azul Zulu 17.70.201 released",
-   "text_ko": "Java 17 Azul Zulu 17.70.201 배포"
-  },
-  {
-   "key": "patch:java/11/azul-zulu:11.92.201",
-   "at": "2026-11-17T00:00:00Z",
-   "kind": "patch",
-   "text_en": "Java 11 Azul Zulu 11.92.201 released",
-   "text_ko": "Java 11 Azul Zulu 11.92.201 배포"
-  },
-  {
-   "key": "patch:java/8/azul-zulu:8.98.0.201",
-   "at": "2026-11-17T00:00:00Z",
-   "kind": "patch",
-   "text_en": "Java 8 Azul Zulu 8.98.0.201 released",
-   "text_ko": "Java 8 Azul Zulu 8.98.0.201 배포"
   }
  ],
  "cve_definition": {
