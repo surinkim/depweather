@@ -1,13 +1,13 @@
 # depweather forecast, 2026-12-18
 
-Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-18T12:39:54Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
+Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-18T21:59:26Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
 
 ## Numbers
 
 - Popular packages with a new advisory this week: 8 of 149
-- Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 28
-- New CVEs in NVD today (UTC): 291
-- CVEs published in 2026-12 so far: 14,414 (same month last year: 5,491)
+- Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 38
+- New CVEs in NVD today (UTC): 593
+- CVEs published in 2026-12 so far: 14,716 (same month last year: 5,491)
 
 ## By ecosystem
 
@@ -55,6 +55,16 @@ No new advisories for the tracked packages.
 
 ## Added to CISA KEV this week (all vendors)
 
+- 2026-12-18: CVE-2026-152070, Acronis Acronis Backup: Acronis Backup Improper Authorization Vulnerability
+- 2026-12-18: CVE-2026-152079, Acronis Acronis Backup: Acronis Backup OS Command Injection Vulnerability
+- 2026-12-18: CVE-2026-146888, Mitel MiCollab: Mitel MiCollab OS Command Injection Vulnerability
+- 2026-12-18: CVE-2026-146879, Mitel MiCollab: Mitel MiCollab Use of Hard-coded Credentials Vulnerability
+- 2026-12-18: CVE-2026-146868, Mitel MiCollab and MiVoice: Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability
+- 2026-12-18: CVE-2026-146859, Mitel MiCollab: Mitel MiCollab OS Command Injection Vulnerability
+- 2026-12-18: CVE-2026-146857, Mitel MiCollab: Mitel MiCollab SQL Injection Vulnerability
+- 2026-12-18: CVE-2026-155117, Mitel MiCollab: Mitel MiCollab Untrusted Search Path Vulnerability
+- 2026-12-18: CVE-2026-155111, Mitel MiCollab: Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability
+- 2026-12-18: CVE-2026-155112, Mitel MiCollab: Mitel MiCollab OS Command Injection Vulnerability
 - 2026-12-17: CVE-2026-151754, Barracuda Networks Email Security Gateway (ESG): Barracuda Email Security Gateway OS Command Injection Vulnerability
 - 2026-12-17: CVE-2026-154269, Drupal Core: Drupal Core Missing Authorization Vulnerability
 - 2026-12-17: CVE-2026-133146, Ping Identity PingAM: Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability
