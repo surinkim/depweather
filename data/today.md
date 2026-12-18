@@ -1,13 +1,13 @@
-# depweather forecast, 2026-12-17
+# depweather forecast, 2026-12-18
 
-Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-17T22:05:47Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
+Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-18T12:39:54Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
 
 ## Numbers
 
-- Popular packages with a new advisory this week: 10 of 149
-- Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 32
-- New CVEs in NVD today (UTC): 783
-- CVEs published in 2026-12 so far: 14,081 (same month last year: 5,491)
+- Popular packages with a new advisory this week: 8 of 149
+- Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 28
+- New CVEs in NVD today (UTC): 291
+- CVEs published in 2026-12 so far: 14,414 (same month last year: 5,491)
 
 ## By ecosystem
 
@@ -31,9 +31,7 @@ Vulnerabilities published in the last 7 days for 149 popular open-source package
 
 ### NuGet
 
-- **.NET runtime (Microsoft.NETCore.App.Runtime.linux-x64)**: 6 advisories, worst critical; fixed in 10.0.16, 11.0.1. Example: [GHSA-xgmw-vgg5-rr4v](https://osv.dev/vulnerability/GHSA-xgmw-vgg5-rr4v) Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerability
-- **ASP.NET Core (Microsoft.AspNetCore.App.Runtime.linux-x64)**: 2 advisories, worst high; fixed in 10.0.16, 11.0.1, 2.3.15. Example: [GHSA-fq9x-gv3c-8fxr](https://osv.dev/vulnerability/GHSA-fq9x-gv3c-8fxr) Microsoft Security Advisory CVE-2026-133289 - ASP.NET Core Denial of Service Vulnerability
-- **System.Text.Json**: 1 advisory, worst high; fixed in 10.0.16, 11.0.1. Example: [GHSA-mr7c-36pq-2g89](https://osv.dev/vulnerability/GHSA-mr7c-36pq-2g89) Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability
+- **.NET runtime (Microsoft.NETCore.App.Runtime.linux-x64)**: 2 advisories, worst critical; fixed in 10.0.16, 11.0.1. Example: [GHSA-xgmw-vgg5-rr4v](https://osv.dev/vulnerability/GHSA-xgmw-vgg5-rr4v) Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerability
 
 ### Hex
 
@@ -85,9 +83,5 @@ No new advisories for the tracked packages.
 - 2026-12-15: CVE-2026-142119, ONLYOFFICE Workspace: ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability
 - 2026-12-15: CVE-2026-123903, Broadcom VMware vCenter Server: Broadcom VMware vCenter Server Improper Authentication Vulnerability
 - 2026-12-11: CVE-2026-140097, Vite Vite: Vite Improper Encoding or Escaping of Output Vulnerability
-- 2026-12-10: CVE-2026-136858, JetBrains TeamCity: JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability
-- 2026-12-10: CVE-2026-147577, Fortinet FortiAnalyzer and FortiManager: Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability
-- 2026-12-10: CVE-2026-0342, Palo Alto Networks PAN-OS: Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability
-- 2026-12-10: CVE-2026-105519, Microsoft Windows: Microsoft Windows Improper Resolution of Path Equivalence Vulnerability
 
 Full data: https://depweather.com/data/latest.json

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T22:05:47Z",
+ "generated_at": "2026-12-18T12:39:54Z",
  "window_days": 30,
  "survey": {
   "name": "Stack Overflow Developer Survey 2026",
@@ -23,7 +23,7 @@
    "ecosystems": {
     "Debian": {
      "ok": true,
-     "added": 10
+     "added": 0
     }
    }
   },
@@ -57,12 +57,12 @@
   }
  },
  "summary": {
-  "today_cves": 783,
+  "today_cves": 291,
   "month": "2026-12",
-  "month_cves": 14081,
+  "month_cves": 14414,
   "month_cves_last_year": 5491,
-  "kev_new_7d": 32,
-  "affected_packages_7d": 10,
+  "kev_new_7d": 28,
+  "affected_packages_7d": 8,
   "tracked_packages": 149
  },
  "monthly": [
@@ -120,7 +120,7 @@
   },
   {
    "month": "2026-12",
-   "count": 14081
+   "count": 14414
   }
  ],
  "monthly_is_stale": false,
@@ -320,34 +320,6 @@
    "product": "Vite",
    "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
    "date_added": "2026-12-11"
-  },
-  {
-   "cve": "CVE-2026-136858",
-   "vendor": "JetBrains",
-   "product": "TeamCity",
-   "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
-   "date_added": "2026-12-10"
-  },
-  {
-   "cve": "CVE-2026-147577",
-   "vendor": "Fortinet",
-   "product": "FortiAnalyzer and FortiManager",
-   "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
-   "date_added": "2026-12-10"
-  },
-  {
-   "cve": "CVE-2026-0342",
-   "vendor": "Palo Alto Networks",
-   "product": "PAN-OS",
-   "name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
-   "date_added": "2026-12-10"
-  },
-  {
-   "cve": "CVE-2026-105519",
-   "vendor": "Microsoft",
-   "product": "Windows",
-   "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
-   "date_added": "2026-12-10"
   }
  ],
  "ecosystems": [
@@ -363,7 +335,7 @@
      "key": "npm/react",
      "name": "react",
      "label": "React",
-     "popularity": 298691392.0,
+     "popularity": 298903560.0,
      "popularity_source": "npm downloads, last week",
      "survey": 41.5,
      "worst_7d": "NONE",
@@ -374,7 +346,7 @@
      "key": "npm/next",
      "name": "next",
      "label": "Next.js",
-     "popularity": 96628899.0,
+     "popularity": 96620915.0,
      "popularity_source": "npm downloads, last week",
      "survey": 20.6,
      "worst_7d": "CRITICAL",
@@ -536,7 +508,7 @@
      "key": "npm/jquery",
      "name": "jquery",
      "label": "jQuery",
-     "popularity": 15966077.0,
+     "popularity": 15974322.0,
      "popularity_source": "npm downloads, last week",
      "survey": 19.7,
      "worst_7d": "NONE",
@@ -547,7 +519,7 @@
      "key": "npm/vue",
      "name": "vue",
      "label": "Vue.js",
-     "popularity": 28762864.0,
+     "popularity": 28913973.0,
      "popularity_source": "npm downloads, last week",
      "survey": 17.2,
      "worst_7d": "NONE",
@@ -558,7 +530,7 @@
      "key": "npm/@angular/core",
      "name": "@angular/core",
      "label": "Angular",
-     "popularity": 9446365.0,
+     "popularity": 9419462.0,
      "popularity_source": "npm downloads, last week",
      "survey": 16.0,
      "worst_7d": "NONE",
@@ -569,7 +541,7 @@
      "key": "npm/express",
      "name": "express",
      "label": "Express",
-     "popularity": 228528396.0,
+     "popularity": 227725750.0,
      "popularity_source": "npm downloads, last week",
      "survey": 15.6,
      "worst_7d": "NONE",
@@ -580,7 +552,7 @@
      "key": "npm/svelte",
      "name": "svelte",
      "label": "Svelte",
-     "popularity": 11606029.0,
+     "popularity": 11676350.0,
      "popularity_source": "npm downloads, last week",
      "survey": 7.8,
      "worst_7d": "NONE",
@@ -591,7 +563,7 @@
      "key": "npm/astro",
      "name": "astro",
      "label": "Astro",
-     "popularity": 14184336.0,
+     "popularity": 14205881.0,
      "popularity_source": "npm downloads, last week",
      "survey": 6.2,
      "worst_7d": "NONE",
@@ -602,7 +574,7 @@
      "key": "npm/angular",
      "name": "angular",
      "label": "AngularJS",
-     "popularity": 643207.0,
+     "popularity": 641328.0,
      "popularity_source": "npm downloads, last week",
      "survey": 6.0,
      "worst_7d": "NONE",
@@ -613,7 +585,7 @@
      "key": "npm/@nestjs/core",
      "name": "@nestjs/core",
      "label": "NestJS",
-     "popularity": 26909869.0,
+     "popularity": 26923943.0,
      "popularity_source": "npm downloads, last week",
      "survey": 5.8,
      "worst_7d": "NONE",
@@ -624,7 +596,7 @@
      "key": "npm/@sveltejs/kit",
      "name": "@sveltejs/kit",
      "label": "SvelteKit",
-     "popularity": 5447417.0,
+     "popularity": 5482984.0,
      "popularity_source": "npm downloads, last week",
      "survey": 5.6,
      "worst_7d": "NONE",
@@ -635,7 +607,7 @@
      "key": "npm/htmx.org",
      "name": "htmx.org",
      "label": "htmx",
-     "popularity": 658083.0,
+     "popularity": 655285.0,
      "popularity_source": "npm downloads, last week",
      "survey": 5.4,
      "worst_7d": "NONE",
@@ -646,7 +618,7 @@
      "key": "npm/nuxt",
      "name": "nuxt",
      "label": "Nuxt",
-     "popularity": 3870329.0,
+     "popularity": 3893216.0,
      "popularity_source": "npm downloads, last week",
      "survey": 4.4,
      "worst_7d": "NONE",
@@ -657,7 +629,7 @@
      "key": "npm/fastify",
      "name": "fastify",
      "label": "Fastify",
-     "popularity": 25841254.0,
+     "popularity": 25938432.0,
      "popularity_source": "npm downloads, last week",
      "survey": 3.5,
      "worst_7d": "NONE",
@@ -668,7 +640,7 @@
      "key": "npm/hono",
      "name": "hono",
      "label": "Hono",
-     "popularity": 128794586.0,
+     "popularity": 128548072.0,
      "popularity_source": "npm downloads, last week",
      "survey": 2.8,
      "worst_7d": "NONE",
@@ -679,7 +651,7 @@
      "key": "npm/axios",
      "name": "axios",
      "label": "axios",
-     "popularity": 157645875.0,
+     "popularity": 157285901.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -690,7 +662,7 @@
      "key": "npm/lodash",
      "name": "lodash",
      "label": "lodash",
-     "popularity": 221516647.0,
+     "popularity": 220921994.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -701,7 +673,7 @@
      "key": "npm/vite",
      "name": "vite",
      "label": "vite",
-     "popularity": 322141710.0,
+     "popularity": 323233691.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "CRITICAL",
@@ -765,7 +737,7 @@
      "key": "npm/webpack",
      "name": "webpack",
      "label": "webpack",
-     "popularity": 78462943.0,
+     "popularity": 78257198.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -776,7 +748,7 @@
      "key": "npm/undici",
      "name": "undici",
      "label": "undici",
-     "popularity": 398166713.0,
+     "popularity": 397530741.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -787,7 +759,7 @@
      "key": "npm/ws",
      "name": "ws",
      "label": "ws",
-     "popularity": 486889134.0,
+     "popularity": 500214311.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -826,7 +798,7 @@
      "key": "npm/jsonwebtoken",
      "name": "jsonwebtoken",
      "label": "jsonwebtoken",
-     "popularity": 92222579.0,
+     "popularity": 92298436.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -837,7 +809,7 @@
      "key": "npm/form-data",
      "name": "form-data",
      "label": "form-data",
-     "popularity": 268271159.0,
+     "popularity": 267894844.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -848,7 +820,7 @@
      "key": "npm/tar",
      "name": "tar",
      "label": "tar",
-     "popularity": 134259319.0,
+     "popularity": 133568531.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -1422,7 +1394,7 @@
      "key": "pypi/fastapi",
      "name": "fastapi",
      "label": "FastAPI",
-     "popularity": 139678157.0,
+     "popularity": 139352559.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": 18.5,
      "worst_7d": "NONE",
@@ -1433,7 +1405,7 @@
      "key": "pypi/flask",
      "name": "flask",
      "label": "Flask",
-     "popularity": 36580499.0,
+     "popularity": 36367875.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": 12.5,
      "worst_7d": "NONE",
@@ -1444,7 +1416,7 @@
      "key": "pypi/django",
      "name": "django",
      "label": "Django",
-     "popularity": 13514035.0,
+     "popularity": 13439197.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": 11.3,
      "worst_7d": "NONE",
@@ -1638,7 +1610,7 @@
      "key": "pypi/requests",
      "name": "requests",
      "label": "requests",
-     "popularity": 352219996.0,
+     "popularity": 351308322.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1649,7 +1621,7 @@
      "key": "pypi/urllib3",
      "name": "urllib3",
      "label": "urllib3",
-     "popularity": 391497824.0,
+     "popularity": 396187767.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1660,7 +1632,7 @@
      "key": "pypi/certifi",
      "name": "certifi",
      "label": "certifi",
-     "popularity": 418230091.0,
+     "popularity": 416528758.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1671,7 +1643,7 @@
      "key": "pypi/cryptography",
      "name": "cryptography",
      "label": "cryptography",
-     "popularity": 358035346.0,
+     "popularity": 357658185.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1682,7 +1654,7 @@
      "key": "pypi/setuptools",
      "name": "setuptools",
      "label": "setuptools",
-     "popularity": 262584959.0,
+     "popularity": 261935838.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1693,7 +1665,7 @@
      "key": "pypi/pyyaml",
      "name": "pyyaml",
      "label": "pyyaml",
-     "popularity": 361294488.0,
+     "popularity": 363648263.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1704,7 +1676,7 @@
      "key": "pypi/pydantic",
      "name": "pydantic",
      "label": "pydantic",
-     "popularity": 308911837.0,
+     "popularity": 308258562.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1715,7 +1687,7 @@
      "key": "pypi/numpy",
      "name": "numpy",
      "label": "numpy",
-     "popularity": 272770156.0,
+     "popularity": 273468324.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1726,7 +1698,7 @@
      "key": "pypi/pandas",
      "name": "pandas",
      "label": "pandas",
-     "popularity": 179553721.0,
+     "popularity": 179768363.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1737,7 +1709,7 @@
      "key": "pypi/jinja2",
      "name": "jinja2",
      "label": "jinja2",
-     "popularity": 173265272.0,
+     "popularity": 173063120.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1748,7 +1720,7 @@
      "key": "pypi/starlette",
      "name": "starlette",
      "label": "starlette",
-     "popularity": 188011180.0,
+     "popularity": 187670109.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1759,7 +1731,7 @@
      "key": "pypi/uvicorn",
      "name": "uvicorn",
      "label": "uvicorn",
-     "popularity": 192453713.0,
+     "popularity": 192921001.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1770,7 +1742,7 @@
      "key": "pypi/httpx",
      "name": "httpx",
      "label": "httpx",
-     "popularity": 223467341.0,
+     "popularity": 222634846.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1781,7 +1753,7 @@
      "key": "pypi/aiohttp",
      "name": "aiohttp",
      "label": "aiohttp",
-     "popularity": 143332018.0,
+     "popularity": 143716617.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1792,7 +1764,7 @@
      "key": "pypi/pillow",
      "name": "pillow",
      "label": "pillow",
-     "popularity": 172383730.0,
+     "popularity": 173428777.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1803,7 +1775,7 @@
      "key": "pypi/pyjwt",
      "name": "pyjwt",
      "label": "pyjwt",
-     "popularity": 190849775.0,
+     "popularity": 190665758.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1814,7 +1786,7 @@
      "key": "pypi/sqlalchemy",
      "name": "sqlalchemy",
      "label": "sqlalchemy",
-     "popularity": 114326944.0,
+     "popularity": 114546441.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1825,7 +1797,7 @@
      "key": "pypi/lxml",
      "name": "lxml",
      "label": "lxml",
-     "popularity": 105996224.0,
+     "popularity": 105324408.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1836,7 +1808,7 @@
      "key": "pypi/protobuf",
      "name": "protobuf",
      "label": "protobuf",
-     "popularity": 205743022.0,
+     "popularity": 205753973.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1847,7 +1819,7 @@
      "key": "pypi/transformers",
      "name": "transformers",
      "label": "transformers",
-     "popularity": 27761511.0,
+     "popularity": 27789595.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1858,7 +1830,7 @@
      "key": "pypi/torch",
      "name": "torch",
      "label": "torch",
-     "popularity": 12818926.0,
+     "popularity": 12971435.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -2119,7 +2091,7 @@
      "popularity": 1.0,
      "popularity_source": "fixed weight",
      "survey": 19.9,
-     "worst_7d": "HIGH",
+     "worst_7d": "NONE",
      "worst_30d": "HIGH",
      "vulns": [
       {
@@ -2706,7 +2678,7 @@
      "popularity": 1.0,
      "popularity_source": "fixed weight",
      "survey": null,
-     "worst_7d": "HIGH",
+     "worst_7d": "NONE",
      "worst_30d": "HIGH",
      "vulns": [
       {
@@ -2874,7 +2846,7 @@
      "key": "crates/axum",
      "name": "axum",
      "label": "axum",
-     "popularity": 209963141.0,
+     "popularity": 211435191.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": 3.6,
      "worst_7d": "NONE",
@@ -2885,7 +2857,7 @@
      "key": "crates/deno",
      "name": "deno",
      "label": "Deno",
-     "popularity": 2118.0,
+     "popularity": 2111.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": 4.0,
      "worst_7d": "NONE",
@@ -2896,7 +2868,7 @@
      "key": "crates/tokio",
      "name": "tokio",
      "label": "tokio",
-     "popularity": 385096005.0,
+     "popularity": 387659485.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2907,7 +2879,7 @@
      "key": "crates/hyper",
      "name": "hyper",
      "label": "hyper",
-     "popularity": 358386194.0,
+     "popularity": 360772342.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2918,7 +2890,7 @@
      "key": "crates/reqwest",
      "name": "reqwest",
      "label": "reqwest",
-     "popularity": 329011858.0,
+     "popularity": 331069278.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2929,7 +2901,7 @@
      "key": "crates/h2",
      "name": "h2",
      "label": "h2",
-     "popularity": 275970143.0,
+     "popularity": 277660378.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2940,7 +2912,7 @@
      "key": "crates/rustls",
      "name": "rustls",
      "label": "rustls",
-     "popularity": 353845960.0,
+     "popularity": 356147554.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2951,7 +2923,7 @@
      "key": "crates/openssl",
      "name": "openssl",
      "label": "openssl",
-     "popularity": 101547208.0,
+     "popularity": 102049226.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2962,7 +2934,7 @@
      "key": "crates/ring",
      "name": "ring",
      "label": "ring",
-     "popularity": 297246155.0,
+     "popularity": 299373648.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2973,7 +2945,7 @@
      "key": "crates/serde_json",
      "name": "serde_json",
      "label": "serde_json",
-     "popularity": 546163548.0,
+     "popularity": 549770500.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3045,7 +3017,7 @@
      "key": "crates/regex",
      "name": "regex",
      "label": "regex",
-     "popularity": 408773944.0,
+     "popularity": 411339712.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3056,7 +3028,7 @@
      "key": "crates/url",
      "name": "url",
      "label": "url",
-     "popularity": 340512851.0,
+     "popularity": 342856288.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3090,7 +3062,7 @@
      "key": "crates/sqlx",
      "name": "sqlx",
      "label": "sqlx",
-     "popularity": 72979334.0,
+     "popularity": 73425848.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3101,7 +3073,7 @@
      "key": "crates/zip",
      "name": "zip",
      "label": "zip",
-     "popularity": 131267136.0,
+     "popularity": 132099629.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3122,7 +3094,7 @@
      "key": "packagist/laravel/framework",
      "name": "laravel/framework",
      "label": "Laravel",
-     "popularity": 33834790.0,
+     "popularity": 32999328.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": 7.6,
      "worst_7d": "NONE",
@@ -3682,7 +3654,7 @@
      "key": "packagist/symfony/http-kernel",
      "name": "symfony/http-kernel",
      "label": "Symfony",
-     "popularity": 41720096.0,
+     "popularity": 41973542.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": 4.0,
      "worst_7d": "NONE",
@@ -4043,10 +4015,10 @@
      "key": "packagist/drupal/core",
      "name": "drupal/core",
      "label": "Drupal core",
-     "popularity": 2144285.0,
+     "popularity": 2050142.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": 2.0,
-     "worst_7d": "UNKNOWN",
+     "worst_7d": "MEDIUM",
      "worst_30d": "CRITICAL",
      "vulns": [
       {
@@ -4059,10 +4031,10 @@
        ],
        "published": "2026-12-16T18:32:08Z",
        "summary": "The Drupal core JSON:API module generates an API server that implements the JSON:API specification, allowing Drupal data to be accessed over web services.",
-       "severity": "UNKNOWN",
-       "severity_source": null,
-       "cvss": null,
-       "cvss_source": null,
+       "severity": "MEDIUM",
+       "severity_source": "NVD",
+       "cvss": 5.3,
+       "cvss_source": "NVD",
        "fixed": [
         "10.6.24",
         "11.4.15",
@@ -4107,32 +4079,6 @@
        "epss_percentile": 0.99073
       },
       {
-       "id": "DRUPAL-CORE-2026-018",
-       "aliases": [
-        "CVE-2026-132166"
-       ],
-       "cves": [
-        "CVE-2026-132166"
-       ],
-       "published": "2026-11-18T17:50:21Z",
-       "summary": "Drupal core contains a chain of methods that could be exploitable when an insecure deserialization vulnerability exists on the site. This so-called \"gadget chain\" presents no direct threat, but is a vector that can be used to achieve remote code execution if the application deserializes untrusted da",
-       "severity": "MEDIUM",
-       "severity_source": "NVD",
-       "cvss": 6.6,
-       "cvss_source": "NVD",
-       "fixed": [
-        "10.6.22",
-        "11.3.22",
-        "11.4.13"
-       ],
-       "url": "https://osv.dev/vulnerability/DRUPAL-CORE-2026-018",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00656,
-       "epss_percentile": 0.53074
-      },
-      {
        "id": "GHSA-rxxp-22w8-2353",
        "aliases": [
         "BIT-drupal-2026-132165",
@@ -4166,7 +4112,7 @@
      "key": "packagist/guzzlehttp/guzzle",
      "name": "guzzlehttp/guzzle",
      "label": "Guzzle",
-     "popularity": 44441756.0,
+     "popularity": 45995859.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4177,7 +4123,7 @@
      "key": "packagist/guzzlehttp/psr7",
      "name": "guzzlehttp/psr7",
      "label": "guzzle/psr7",
-     "popularity": 46742433.0,
+     "popularity": 45909185.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4188,7 +4134,7 @@
      "key": "packagist/monolog/monolog",
      "name": "monolog/monolog",
      "label": "Monolog",
-     "popularity": 42166923.0,
+     "popularity": 42093437.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4199,7 +4145,7 @@
      "key": "packagist/twig/twig",
      "name": "twig/twig",
      "label": "Twig",
-     "popularity": 16713974.0,
+     "popularity": 17081748.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4210,7 +4156,7 @@
      "key": "packagist/phpunit/phpunit",
      "name": "phpunit/phpunit",
      "label": "PHPUnit",
-     "popularity": 38856150.0,
+     "popularity": 40330799.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4221,7 +4167,7 @@
      "key": "packagist/league/flysystem",
      "name": "league/flysystem",
      "label": "Flysystem",
-     "popularity": 36141327.0,
+     "popularity": 36198679.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4232,7 +4178,7 @@
      "key": "packagist/league/commonmark",
      "name": "league/commonmark",
      "label": "CommonMark",
-     "popularity": 34945999.0,
+     "popularity": 34185746.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4243,7 +4189,7 @@
      "key": "packagist/nesbot/carbon",
      "name": "nesbot/carbon",
      "label": "Carbon",
-     "popularity": 36767091.0,
+     "popularity": 36274819.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4303,7 +4249,7 @@
      "key": "packagist/phpmailer/phpmailer",
      "name": "phpmailer/phpmailer",
      "label": "PHPMailer",
-     "popularity": 5317552.0,
+     "popularity": 5247602.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4314,7 +4260,7 @@
      "key": "packagist/firebase/php-jwt",
      "name": "firebase/php-jwt",
      "label": "php-jwt",
-     "popularity": 29293047.0,
+     "popularity": 28952221.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4325,7 +4271,7 @@
      "key": "packagist/phpseclib/phpseclib",
      "name": "phpseclib/phpseclib",
      "label": "phpseclib",
-     "popularity": 26007659.0,
+     "popularity": 25497127.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4352,6 +4298,31 @@
      "worst_7d": "NONE",
      "worst_30d": "HIGH",
      "vulns": [
+      {
+       "id": "GO-2026-7051",
+       "aliases": [
+        "CVE-2026-97044"
+       ],
+       "cves": [
+        "CVE-2026-97044"
+       ],
+       "published": "2026-12-08T23:02:11Z",
+       "summary": "Excessive CPU consumption in IDNA processing in net/http",
+       "severity": "HIGH",
+       "severity_source": "NVD",
+       "cvss": 7.5,
+       "cvss_source": "NVD",
+       "fixed": [
+        "1.26.12",
+        "1.27.5"
+       ],
+       "url": "https://osv.dev/vulnerability/GO-2026-7051",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.01302,
+       "epss_percentile": 0.71953
+      },
       {
        "id": "GO-2026-7038",
        "aliases": [
@@ -4425,31 +4396,6 @@
        "kev_date_added": null,
        "epss": 0.01142,
        "epss_percentile": 0.68295
-      },
-      {
-       "id": "GO-2026-7051",
-       "aliases": [
-        "CVE-2026-97044"
-       ],
-       "cves": [
-        "CVE-2026-97044"
-       ],
-       "published": "2026-12-08T23:02:11Z",
-       "summary": "Excessive CPU consumption in IDNA processing in net/http",
-       "severity": "HIGH",
-       "severity_source": "NVD",
-       "cvss": 7.5,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.26.12",
-        "1.27.5"
-       ],
-       "url": "https://osv.dev/vulnerability/GO-2026-7051",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.01302,
-       "epss_percentile": 0.71953
       },
       {
        "id": "GO-2026-7052",
@@ -4736,7 +4682,7 @@
      "key": "rubygems/rails",
      "name": "rails",
      "label": "Ruby on Rails",
-     "popularity": 833998202.0,
+     "popularity": 834307351.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": 5.7,
      "worst_7d": "NONE",
@@ -4747,7 +4693,7 @@
      "key": "rubygems/rack",
      "name": "rack",
      "label": "rack",
-     "popularity": 1417732220.0,
+     "popularity": 1418185190.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4888,7 +4834,7 @@
      "key": "rubygems/nokogiri",
      "name": "nokogiri",
      "label": "nokogiri",
-     "popularity": 1324928748.0,
+     "popularity": 1325399333.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4899,7 +4845,7 @@
      "key": "rubygems/puma",
      "name": "puma",
      "label": "puma",
-     "popularity": 647482752.0,
+     "popularity": 647799986.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4910,7 +4856,7 @@
      "key": "rubygems/devise",
      "name": "devise",
      "label": "devise",
-     "popularity": 311498738.0,
+     "popularity": 311610648.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4921,7 +4867,7 @@
      "key": "rubygems/sidekiq",
      "name": "sidekiq",
      "label": "sidekiq",
-     "popularity": 356208977.0,
+     "popularity": 356345423.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4932,7 +4878,7 @@
      "key": "rubygems/faraday",
      "name": "faraday",
      "label": "faraday",
-     "popularity": 1325192739.0,
+     "popularity": 1325646443.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4943,7 +4889,7 @@
      "key": "rubygems/net-imap",
      "name": "net-imap",
      "label": "net-imap",
-     "popularity": 422048958.0,
+     "popularity": 422351237.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4964,7 +4910,7 @@
      "key": "hex/phoenix",
      "name": "phoenix",
      "label": "Phoenix",
-     "popularity": 774450.0,
+     "popularity": 770900.0,
      "popularity_source": "Hex downloads, last week",
      "survey": 2.5,
      "worst_7d": "NONE",
@@ -5060,7 +5006,7 @@
      "key": "hex/phoenix_live_view",
      "name": "phoenix_live_view",
      "label": "LiveView",
-     "popularity": 595136.0,
+     "popularity": 592415.0,
      "popularity_source": "Hex downloads, last week",
      "survey": null,
      "worst_7d": "HIGH",
@@ -5207,7 +5153,7 @@
      "key": "hex/plug",
      "name": "plug",
      "label": "plug",
-     "popularity": 891128.0,
+     "popularity": 888576.0,
      "popularity_source": "Hex downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -5218,7 +5164,7 @@
      "key": "hex/ecto",
      "name": "ecto",
      "label": "ecto",
-     "popularity": 712704.0,
+     "popularity": 718967.0,
      "popularity_source": "Hex downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -5229,7 +5175,7 @@
      "key": "hex/cowboy",
      "name": "cowboy",
      "label": "cowboy",
-     "popularity": 442280.0,
+     "popularity": 445907.0,
      "popularity_source": "Hex downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -5240,7 +5186,7 @@
      "key": "hex/hackney",
      "name": "hackney",
      "label": "hackney",
-     "popularity": 347058.0,
+     "popularity": 356424.0,
      "popularity_source": "Hex downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -7825,6 +7771,309 @@
        "epss_percentile": 0.23441
       },
       {
+       "id": "BIT-java-2026-114947",
+       "aliases": [
+        "BIT-java-min-2026-114947",
+        "BIT-jre-2026-114947",
+        "CVE-2026-114947"
+       ],
+       "cves": [
+        "CVE-2026-114947"
+       ],
+       "published": "2026-11-27T05:46:11Z",
+       "summary": "Vulnerability in Oracle Java SE (component: JSSE). Supported versions that are affected are Oracle Java SE: 25.0.5.0.3 and 27.0.1.0.3. Difficult to exploit vulnerability allows unauthenticated attacker with network access via TLS to compromise Oracle Java SE. Successful attacks of this vulnerability",
+       "severity": "LOW",
+       "severity_source": "Bitnami",
+       "cvss": 3.7,
+       "cvss_source": "NVD",
+       "fixed": [
+        "25.0.5-1",
+        "27.0.1-1"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-java-2026-114947",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.0013,
+       "epss_percentile": 0.02716
+      },
+      {
+       "id": "BIT-java-2026-114946",
+       "aliases": [
+        "BIT-java-min-2026-114946",
+        "BIT-jre-2026-114946",
+        "CVE-2026-114946"
+       ],
+       "cves": [
+        "CVE-2026-114946"
+       ],
+       "published": "2026-11-27T05:46:10Z",
+       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Compiler). Supported versions that are affected are Oracle Java SE: 8u511b33, 8u511b33-perf, 11.0.33.0.3, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle Graa",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 4.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "1.8.0",
+        "8.0.513",
+        "11.0.33-1",
+        "17.0.21-1",
+        "21.0.13-1",
+        "25.0.5-1",
+        "27.0.1-1"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-java-2026-114946",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00214,
+       "epss_percentile": 0.12144
+      },
+      {
+       "id": "BIT-java-2026-114945",
+       "aliases": [
+        "BIT-java-min-2026-114945",
+        "BIT-jre-2026-114945",
+        "CVE-2026-114945"
+       ],
+       "cves": [
+        "CVE-2026-114945"
+       ],
+       "published": "2026-11-27T05:46:09Z",
+       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK product of Oracle Java SE (component: Libraries). Supported versions that are affected are Oracle Java SE: 21.0.13.0.3, 25.0.5.0.3 and 27.0.1.0.3; Oracle GraalVM for JDK: 21.0.13.0.3. Easily exploitable vulnerability allows unauthenticated ",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 5.3,
+       "cvss_source": "NVD",
+       "fixed": [
+        "21.0.13-1",
+        "25.0.5-1",
+        "27.0.1-1"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-java-2026-114945",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00214,
+       "epss_percentile": 0.12195
+      },
+      {
+       "id": "BIT-java-2026-114944",
+       "aliases": [
+        "BIT-java-min-2026-114944",
+        "BIT-jre-2026-114944",
+        "CVE-2026-114944"
+       ],
+       "cves": [
+        "CVE-2026-114944"
+       ],
+       "published": "2026-11-27T05:46:08Z",
+       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Core Java Libraries). Supported versions that are affected are Oracle Java SE: 8u511b33, 8u511b33-perf, 11.0.33.0.3, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; ",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 5.9,
+       "cvss_source": "NVD",
+       "fixed": [
+        "1.8.0",
+        "8.0.513",
+        "11.0.33-1",
+        "17.0.21-1",
+        "21.0.13-1",
+        "25.0.5-1",
+        "27.0.1-1"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-java-2026-114944",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00215,
+       "epss_percentile": 0.12292
+      },
+      {
+       "id": "BIT-java-2026-114943",
+       "aliases": [
+        "BIT-java-min-2026-114943",
+        "BIT-jre-2026-114943",
+        "CVE-2026-114943"
+       ],
+       "cves": [
+        "CVE-2026-114943"
+       ],
+       "published": "2026-11-27T05:46:07Z",
+       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Hotspot). Supported versions that are affected are Oracle Java SE: 8u511b33-perf, 11.0.33.0.3, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM for JDK",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 6.5,
+       "cvss_source": "NVD",
+       "fixed": [
+        "1.8.0",
+        "8.0.513",
+        "11.0.33-1",
+        "17.0.21-1",
+        "21.0.13-1",
+        "25.0.5-1",
+        "27.0.1-1"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-java-2026-114943",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00239,
+       "epss_percentile": 0.1572
+      },
+      {
+       "id": "BIT-java-2026-114942",
+       "aliases": [
+        "BIT-java-min-2026-114942",
+        "BIT-jre-2026-114942",
+        "CVE-2026-114942"
+       ],
+       "cves": [
+        "CVE-2026-114942"
+       ],
+       "published": "2026-11-27T05:46:06Z",
+       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK product of Oracle Java SE (component: Libraries). Supported versions that are affected are Oracle Java SE: 21.0.13.0.3, 25.0.5.0.3 and 27.0.1.0.3; Oracle GraalVM for JDK: 21.0.13.0.3. Difficult to exploit vulnerability allows unauthenticate",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 7.0,
+       "cvss_source": "NVD",
+       "fixed": [
+        "21.0.13-1",
+        "25.0.5-1",
+        "27.0.1-1"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-java-2026-114942",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00215,
+       "epss_percentile": 0.1224
+      },
+      {
+       "id": "BIT-java-2026-114941",
+       "aliases": [
+        "BIT-java-min-2026-114941",
+        "BIT-jre-2026-114941",
+        "CVE-2026-114941"
+       ],
+       "cves": [
+        "CVE-2026-114941"
+       ],
+       "published": "2026-11-27T05:46:05Z",
+       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK product of Oracle Java SE (component: Compiler). Supported versions that are affected are Oracle Java SE: 21.0.13.0.3, 25.0.5.0.3 and 27.0.1.0.3; Oracle GraalVM for JDK: 21.0.13.0.3. Difficult to exploit vulnerability allows unauthenticated",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 7.0,
+       "cvss_source": "NVD",
+       "fixed": [
+        "21.0.13-1",
+        "25.0.5-1",
+        "27.0.1-1"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-java-2026-114941",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00215,
+       "epss_percentile": 0.1224
+      },
+      {
+       "id": "BIT-java-2026-114940",
+       "aliases": [
+        "BIT-java-min-2026-114940",
+        "BIT-jre-2026-114940",
+        "CVE-2026-114940"
+       ],
+       "cves": [
+        "CVE-2026-114940"
+       ],
+       "published": "2026-11-27T05:46:04Z",
+       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: JSSE). Supported versions that are affected are Oracle Java SE: 8u511b33, 8u511b33-perf, 11.0.33.0.3, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM ",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 7.4,
+       "cvss_source": "NVD",
+       "fixed": [
+        "1.8.0",
+        "8.0.513",
+        "11.0.33-1",
+        "17.0.21-1",
+        "21.0.13-1",
+        "25.0.5-1",
+        "27.0.1-1"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-java-2026-114940",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.0031,
+       "epss_percentile": 0.25361
+      },
+      {
+       "id": "BIT-java-2026-114939",
+       "aliases": [
+        "BIT-java-min-2026-114939",
+        "BIT-jre-2026-114939",
+        "CVE-2026-114939"
+       ],
+       "cves": [
+        "CVE-2026-114939"
+       ],
+       "published": "2026-11-27T05:46:03Z",
+       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: JGSS). Supported versions that are affected are Oracle Java SE: 8u511b33, 8u511b33-perf, 11.0.33.0.3, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM ",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 7.4,
+       "cvss_source": "NVD",
+       "fixed": [
+        "1.8.0",
+        "8.0.513",
+        "11.0.33-1",
+        "17.0.21-1",
+        "21.0.13-1",
+        "25.0.5-1",
+        "27.0.1-1"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-java-2026-114939",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.0031,
+       "epss_percentile": 0.25361
+      },
+      {
+       "id": "BIT-java-2026-114938",
+       "aliases": [
+        "BIT-java-min-2026-114938",
+        "BIT-jre-2026-114938",
+        "CVE-2026-114938"
+       ],
+       "cves": [
+        "CVE-2026-114938"
+       ],
+       "published": "2026-11-27T05:46:02Z",
+       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Compiler). Supported versions that are affected are Oracle Java SE: 8u511b33-perf, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM for JDK: 17.0.21.0.",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 8.1,
+       "cvss_source": "NVD",
+       "fixed": [
+        "1.8.0",
+        "8.0.513",
+        "11.0.33",
+        "17.0.21-1",
+        "21.0.13-1",
+        "25.0.5-1",
+        "27.0.1-1"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-java-2026-114938",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.71965,
+       "epss_percentile": 0.99448
+      },
+      {
        "id": "BIT-java-2026-101737",
        "aliases": [
         "BIT-java-min-2026-101737",
@@ -7881,319 +8130,6 @@
        "kev_date_added": null,
        "epss": 0.00325,
        "epss_percentile": 0.27232
-      },
-      {
-       "id": "BIT-java-2026-114940",
-       "aliases": [
-        "BIT-java-min-2026-114940",
-        "BIT-jre-2026-114940",
-        "CVE-2026-114940",
-        "DEBIAN-CVE-2026-114940"
-       ],
-       "cves": [
-        "CVE-2026-114940"
-       ],
-       "published": "2026-11-17T22:18:24Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: JSSE). Supported versions that are affected are Oracle Java SE: 8u511b33, 8u511b33-perf, 11.0.33.0.3, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM ",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 7.4,
-       "cvss_source": "advisory",
-       "fixed": [
-        "1.8.0",
-        "8.0.513",
-        "11.0.33-1",
-        "17.0.21-1",
-        "21.0.13-1",
-        "25.0.5-1",
-        "27.0.1-1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-114940",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.0031,
-       "epss_percentile": 0.25361
-      },
-      {
-       "id": "BIT-java-2026-114941",
-       "aliases": [
-        "BIT-java-min-2026-114941",
-        "BIT-jre-2026-114941",
-        "CVE-2026-114941",
-        "DEBIAN-CVE-2026-114941"
-       ],
-       "cves": [
-        "CVE-2026-114941"
-       ],
-       "published": "2026-11-17T22:18:24Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK product of Oracle Java SE (component: Compiler). Supported versions that are affected are Oracle Java SE: 21.0.13.0.3, 25.0.5.0.3 and 27.0.1.0.3; Oracle GraalVM for JDK: 21.0.13.0.3. Difficult to exploit vulnerability allows unauthenticated",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 7.0,
-       "cvss_source": "advisory",
-       "fixed": [
-        "21.0.13-1",
-        "25.0.5-1",
-        "27.0.1-1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-114941",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00215,
-       "epss_percentile": 0.1224
-      },
-      {
-       "id": "BIT-java-2026-114942",
-       "aliases": [
-        "BIT-java-min-2026-114942",
-        "BIT-jre-2026-114942",
-        "CVE-2026-114942",
-        "DEBIAN-CVE-2026-114942"
-       ],
-       "cves": [
-        "CVE-2026-114942"
-       ],
-       "published": "2026-11-17T22:18:24Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK product of Oracle Java SE (component: Libraries). Supported versions that are affected are Oracle Java SE: 21.0.13.0.3, 25.0.5.0.3 and 27.0.1.0.3; Oracle GraalVM for JDK: 21.0.13.0.3. Difficult to exploit vulnerability allows unauthenticate",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 7.0,
-       "cvss_source": "advisory",
-       "fixed": [
-        "21.0.13-1",
-        "25.0.5-1",
-        "27.0.1-1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-114942",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00215,
-       "epss_percentile": 0.1224
-      },
-      {
-       "id": "BIT-java-2026-114943",
-       "aliases": [
-        "BIT-java-min-2026-114943",
-        "BIT-jre-2026-114943",
-        "CVE-2026-114943",
-        "DEBIAN-CVE-2026-114943"
-       ],
-       "cves": [
-        "CVE-2026-114943"
-       ],
-       "published": "2026-11-17T22:18:24Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Hotspot). Supported versions that are affected are Oracle Java SE: 8u511b33-perf, 11.0.33.0.3, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM for JDK",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 6.5,
-       "cvss_source": "advisory",
-       "fixed": [
-        "1.8.0",
-        "8.0.513",
-        "11.0.33-1",
-        "17.0.21-1",
-        "21.0.13-1",
-        "25.0.5-1",
-        "27.0.1-1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-114943",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00239,
-       "epss_percentile": 0.1572
-      },
-      {
-       "id": "BIT-java-2026-114944",
-       "aliases": [
-        "BIT-java-min-2026-114944",
-        "BIT-jre-2026-114944",
-        "CVE-2026-114944",
-        "DEBIAN-CVE-2026-114944"
-       ],
-       "cves": [
-        "CVE-2026-114944"
-       ],
-       "published": "2026-11-17T22:18:24Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Core Java Libraries). Supported versions that are affected are Oracle Java SE: 8u511b33, 8u511b33-perf, 11.0.33.0.3, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; ",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 5.9,
-       "cvss_source": "advisory",
-       "fixed": [
-        "1.8.0",
-        "8.0.513",
-        "11.0.33-1",
-        "17.0.21-1",
-        "21.0.13-1",
-        "25.0.5-1",
-        "27.0.1-1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-114944",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00215,
-       "epss_percentile": 0.12292
-      },
-      {
-       "id": "BIT-java-2026-114945",
-       "aliases": [
-        "BIT-java-min-2026-114945",
-        "BIT-jre-2026-114945",
-        "CVE-2026-114945",
-        "DEBIAN-CVE-2026-114945"
-       ],
-       "cves": [
-        "CVE-2026-114945"
-       ],
-       "published": "2026-11-17T22:18:24Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK product of Oracle Java SE (component: Libraries). Supported versions that are affected are Oracle Java SE: 21.0.13.0.3, 25.0.5.0.3 and 27.0.1.0.3; Oracle GraalVM for JDK: 21.0.13.0.3. Easily exploitable vulnerability allows unauthenticated ",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 5.3,
-       "cvss_source": "advisory",
-       "fixed": [
-        "21.0.13-1",
-        "25.0.5-1",
-        "27.0.1-1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-114945",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00214,
-       "epss_percentile": 0.12195
-      },
-      {
-       "id": "BIT-java-2026-114946",
-       "aliases": [
-        "BIT-java-min-2026-114946",
-        "BIT-jre-2026-114946",
-        "CVE-2026-114946",
-        "DEBIAN-CVE-2026-114946"
-       ],
-       "cves": [
-        "CVE-2026-114946"
-       ],
-       "published": "2026-11-17T22:18:24Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Compiler). Supported versions that are affected are Oracle Java SE: 8u511b33, 8u511b33-perf, 11.0.33.0.3, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle Graa",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 4.8,
-       "cvss_source": "advisory",
-       "fixed": [
-        "1.8.0",
-        "8.0.513",
-        "11.0.33-1",
-        "17.0.21-1",
-        "21.0.13-1",
-        "25.0.5-1",
-        "27.0.1-1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-114946",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00214,
-       "epss_percentile": 0.12144
-      },
-      {
-       "id": "BIT-java-2026-114947",
-       "aliases": [
-        "BIT-java-min-2026-114947",
-        "BIT-jre-2026-114947",
-        "CVE-2026-114947",
-        "DEBIAN-CVE-2026-114947"
-       ],
-       "cves": [
-        "CVE-2026-114947"
-       ],
-       "published": "2026-11-17T22:18:24Z",
-       "summary": "Vulnerability in Oracle Java SE (component: JSSE). Supported versions that are affected are Oracle Java SE: 25.0.5.0.3 and 27.0.1.0.3. Difficult to exploit vulnerability allows unauthenticated attacker with network access via TLS to compromise Oracle Java SE. Successful attacks of this vulnerability",
-       "severity": "LOW",
-       "severity_source": "Bitnami",
-       "cvss": 3.7,
-       "cvss_source": "advisory",
-       "fixed": [
-        "25.0.5-1",
-        "27.0.1-1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-114947",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.0013,
-       "epss_percentile": 0.02716
-      },
-      {
-       "id": "BIT-java-2026-114938",
-       "aliases": [
-        "BIT-java-min-2026-114938",
-        "BIT-jre-2026-114938",
-        "CVE-2026-114938",
-        "DEBIAN-CVE-2026-114938"
-       ],
-       "cves": [
-        "CVE-2026-114938"
-       ],
-       "published": "2026-11-17T22:18:23Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Compiler). Supported versions that are affected are Oracle Java SE: 8u511b33-perf, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM for JDK: 17.0.21.0.",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.1,
-       "cvss_source": "advisory",
-       "fixed": [
-        "1.8.0",
-        "8.0.513",
-        "11.0.33",
-        "17.0.21-1",
-        "21.0.13-1",
-        "25.0.5-1",
-        "27.0.1-1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-114938",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.71965,
-       "epss_percentile": 0.99448
-      },
-      {
-       "id": "BIT-java-2026-114939",
-       "aliases": [
-        "BIT-java-min-2026-114939",
-        "BIT-jre-2026-114939",
-        "CVE-2026-114939",
-        "DEBIAN-CVE-2026-114939"
-       ],
-       "cves": [
-        "CVE-2026-114939"
-       ],
-       "published": "2026-11-17T22:18:23Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: JGSS). Supported versions that are affected are Oracle Java SE: 8u511b33, 8u511b33-perf, 11.0.33.0.3, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM ",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 7.4,
-       "cvss_source": "advisory",
-       "fixed": [
-        "1.8.0",
-        "8.0.513",
-        "11.0.33-1",
-        "17.0.21-1",
-        "21.0.13-1",
-        "25.0.5-1",
-        "27.0.1-1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-114939",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.0031,
-       "epss_percentile": 0.25361
       }
      ]
     },
