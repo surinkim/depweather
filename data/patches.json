@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T22:54:45Z",
+ "generated_at": "2026-12-18T02:31:11Z",
  "summary": {
   "new_patches_7d": 1,
   "images_pending": 0,
@@ -98,7 +98,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-16T08:49:28.940017Z",
+         "built_at": "2026-12-17T23:52:31.509947Z",
          "match": "pushed-after"
         },
         {
@@ -108,7 +108,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-16T05:52:29.904195Z",
+         "built_at": "2026-12-17T23:52:33.58763Z",
          "match": "pushed-after"
         },
         {
@@ -118,7 +118,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-16T08:49:47.308086Z",
+         "built_at": "2026-12-17T23:53:24.853058Z",
          "match": "pushed-after"
         }
        ],
@@ -127,7 +127,7 @@
         "hours": null,
         "approx": false,
         "rebuilt": true,
-        "built_at": "2026-12-16T05:52:29.904195Z"
+        "built_at": "2026-12-17T23:52:31.509947Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
@@ -389,7 +389,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-16T05:50:56.573905Z",
+         "built_at": "2026-12-17T23:51:00.664165Z",
          "match": "pushed-after"
         },
         {
@@ -399,7 +399,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-16T05:51:13.220132Z",
+         "built_at": "2026-12-17T23:51:17.2986Z",
          "match": "pushed-after"
         },
         {
@@ -409,7 +409,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-16T05:52:08.067406Z",
+         "built_at": "2026-12-17T23:52:13.25767Z",
          "match": "pushed-after"
         }
        ],
@@ -418,7 +418,7 @@
         "hours": null,
         "approx": false,
         "rebuilt": true,
-        "built_at": "2026-12-16T05:50:56.573905Z"
+        "built_at": "2026-12-17T23:51:00.664165Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
@@ -675,7 +675,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-16T08:48:13.030376Z",
+         "built_at": "2026-12-17T23:49:03.787415Z",
          "match": "pushed-after"
         },
         {
@@ -685,7 +685,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-16T05:49:36.018844Z",
+         "built_at": "2026-12-17T23:49:39.7904Z",
          "match": "pushed-after"
         },
         {
@@ -695,7 +695,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-16T08:48:51.482261Z",
+         "built_at": "2026-12-17T23:50:41.698546Z",
          "match": "pushed-after"
         }
        ],
@@ -704,7 +704,7 @@
         "hours": null,
         "approx": false,
         "rebuilt": true,
-        "built_at": "2026-12-16T05:49:36.018844Z"
+        "built_at": "2026-12-17T23:49:03.787415Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
@@ -902,7 +902,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-16T08:47:07.677019Z",
+         "built_at": "2026-12-17T23:47:13.707644Z",
          "match": "pushed-after"
         },
         {
@@ -912,7 +912,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-16T05:47:41.761029Z",
+         "built_at": "2026-12-17T23:47:43.73611Z",
          "match": "pushed-after"
         },
         {
@@ -922,7 +922,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-16T08:47:59.201423Z",
+         "built_at": "2026-12-17T23:48:45.511591Z",
          "match": "pushed-after"
         }
        ],
@@ -931,7 +931,7 @@
         "hours": null,
         "approx": false,
         "rebuilt": true,
-        "built_at": "2026-12-16T05:47:41.761029Z"
+        "built_at": "2026-12-17T23:47:13.707644Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
@@ -1092,7 +1092,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-16T08:50:13.872244Z",
+         "built_at": "2026-12-17T23:54:54.502488Z",
          "match": "pushed-after"
         },
         {
@@ -1102,7 +1102,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-16T08:50:19.728444Z",
+         "built_at": "2026-12-17T23:55:23.354408Z",
          "match": "pushed-after"
         },
         {
@@ -1112,7 +1112,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-16T08:50:55.247416Z",
+         "built_at": "2026-12-17T23:56:09.414693Z",
          "match": "pushed-after"
         }
        ],
@@ -1121,7 +1121,7 @@
         "hours": null,
         "approx": false,
         "rebuilt": true,
-        "built_at": "2026-12-16T08:50:13.872244Z"
+        "built_at": "2026-12-17T23:54:54.502488Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
@@ -1395,62 +1395,6 @@
        "workaround_dockerfile": null
       }
      ]
-    },
-    {
-     "name": "1.25",
-     "is_lts": false,
-     "is_eol": true,
-     "eol_from": "2026-08-19",
-     "inline": true,
-     "distros": [
-      {
-       "id": "official",
-       "label": "Go",
-       "latest_patch": "1.25.14",
-       "released_at": "2026-08-19T14:43:56Z",
-       "released_precision": "time",
-       "released_source": "github-tag",
-       "release_url": "https://go.dev/doc/devel/release#go1.25.minor",
-       "is_lts": false,
-       "is_eol": true,
-       "eol_from": "2026-08-19",
-       "high_cves": [],
-       "cvss_unrated": 0,
-       "cve_sources": [
-        "Go stdlib"
-       ],
-       "images": [
-        {
-         "registry": "dockerhub",
-         "repo": "library/golang",
-         "tag": "1.25",
-         "exact": false,
-         "exists": true,
-         "contains_latest": true,
-         "built_at": "2026-08-19T18:45:16.822633Z",
-         "match": "digest"
-        },
-        {
-         "registry": "dockerhub",
-         "repo": "library/golang",
-         "tag": "1.25.14",
-         "exact": true,
-         "exists": true,
-         "contains_latest": true,
-         "built_at": "2026-08-19T18:46:45.350552Z",
-         "match": "digest"
-        }
-       ],
-       "image_status": {
-        "state": "reflected",
-        "hours": 4,
-        "approx": false,
-        "built_at": "2026-08-19T18:45:16.822633Z"
-       },
-       "image_note": null,
-       "workaround_dockerfile": null
-      }
-     ]
     }
    ]
   },
@@ -1486,8 +1430,8 @@
          "tag": "26",
          "exact": false,
          "exists": true,
-         "contains_latest": false,
-         "built_at": "2026-12-17T20:38:59.962315Z",
+         "contains_latest": true,
+         "built_at": "2026-12-17T23:38:54.424087Z",
          "match": "digest"
         },
         {
@@ -1497,15 +1441,15 @@
          "exact": true,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-17T20:40:13.490428Z",
+         "built_at": "2026-12-17T23:39:34.951677Z",
          "match": "digest"
         }
        ],
        "image_status": {
         "state": "reflected",
-        "hours": 5,
+        "hours": 8,
         "approx": false,
-        "built_at": "2026-12-17T20:40:13.490428Z"
+        "built_at": "2026-12-17T23:38:54.424087Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
@@ -2168,15 +2112,15 @@
    "failed": 0
   },
   "github": {
-   "ok": 24,
+   "ok": 23,
    "failed": 0
   },
   "dockerhub": {
-   "ok": 24,
+   "ok": 23,
    "failed": 0
   },
   "osv": {
-   "ok": 34,
+   "ok": 33,
    "failed": 0
   }
  }
