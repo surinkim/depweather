@@ -1,13 +1,13 @@
-# depweather forecast, 2026-12-18
+# depweather forecast, 2026-12-19
 
-Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-18T21:59:26Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
+Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-19T11:59:13Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
 
 ## Numbers
 
-- Popular packages with a new advisory this week: 8 of 149
-- Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 38
-- New CVEs in NVD today (UTC): 593
-- CVEs published in 2026-12 so far: 14,716 (same month last year: 5,491)
+- Popular packages with a new advisory this week: 7 of 149
+- Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 37
+- New CVEs in NVD today (UTC): 8
+- CVEs published in 2026-12 so far: 14,724 (same month last year: 5,491)
 
 ## By ecosystem
 
@@ -29,15 +29,15 @@ Vulnerabilities published in the last 7 days for 149 popular open-source package
 
 - **Drupal core (drupal/core)**: 1 advisory, worst actively exploited (CISA KEV); fixed in 10.6.24, 11.4.15, 11.5.1, 12.0.1. Example: [DRUPAL-CORE-2026-020](https://osv.dev/vulnerability/DRUPAL-CORE-2026-020) The Drupal core JSON:API module generates an API server that implements the JSON:API specification, allowing Drupal data to be accessed over web services.
 
-### NuGet
-
-- **.NET runtime (Microsoft.NETCore.App.Runtime.linux-x64)**: 2 advisories, worst critical; fixed in 10.0.16, 11.0.1. Example: [GHSA-xgmw-vgg5-rr4v](https://osv.dev/vulnerability/GHSA-xgmw-vgg5-rr4v) Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerability
-
 ### Hex
 
 - **LiveView (phoenix_live_view)**: 3 advisories, worst high; fixed in 1.0.22, 1.1.36, 1.2.17. Example: [EEF-CVE-2026-134907](https://osv.dev/vulnerability/EEF-CVE-2026-134907) phoenix_live_view: quadratic upload entry registration in Phoenix.LiveView.UploadConfig allows CPU and memory exhaustion
 
 ### PyPI
+
+No new advisories for the tracked packages.
+
+### NuGet
 
 No new advisories for the tracked packages.
 
@@ -92,6 +92,5 @@ No new advisories for the tracked packages.
 - 2026-12-16: CVE-2026-145705, Microsoft Windows: Microsoft Windows Out-of-bounds Read Vulnerability
 - 2026-12-15: CVE-2026-142119, ONLYOFFICE Workspace: ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability
 - 2026-12-15: CVE-2026-123903, Broadcom VMware vCenter Server: Broadcom VMware vCenter Server Improper Authentication Vulnerability
-- 2026-12-11: CVE-2026-140097, Vite Vite: Vite Improper Encoding or Escaping of Output Vulnerability
 
 Full data: https://depweather.com/data/latest.json
