@@ -1,6 +1,6 @@
 # depweather forecast, 2026-12-19
 
-Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-19T11:59:13Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
+Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-19T21:18:46Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
 
 ## Numbers
 
