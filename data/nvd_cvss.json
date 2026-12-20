@@ -539,11 +539,6 @@
   "severity": "HIGH",
   "checked": "2026-11-27"
  },
- "CVE-2026-126334": {
-  "cvss": 6.0,
-  "severity": "MEDIUM",
-  "checked": "2026-11-20"
- },
  "CVE-2026-126714": {
   "cvss": 9.2,
   "severity": "CRITICAL",
