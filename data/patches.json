@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T22:21:18Z",
+ "generated_at": "2026-12-20T01:13:35Z",
  "summary": {
   "new_patches_7d": 1,
   "images_pending": 0,
@@ -1881,8 +1881,8 @@
          "tag": "3.12",
          "exact": false,
          "exists": true,
-         "contains_latest": false,
-         "built_at": "2026-12-19T11:07:32.650784Z",
+         "contains_latest": true,
+         "built_at": "2026-12-19T23:07:03.075137Z",
          "match": "digest"
         },
         {
@@ -1939,7 +1939,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-19T11:06:42.497043Z",
+         "built_at": "2026-12-19T23:06:28.061321Z",
          "match": "digest"
         },
         {
@@ -1949,7 +1949,7 @@
          "exact": true,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-19T11:07:11.283572Z",
+         "built_at": "2026-12-19T23:06:46.831475Z",
          "match": "digest"
         }
        ],
@@ -1958,7 +1958,7 @@
         "hours": null,
         "approx": false,
         "rebuilt": true,
-        "built_at": "2026-12-19T11:06:42.497043Z"
+        "built_at": "2026-12-19T23:06:28.061321Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
