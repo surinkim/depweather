@@ -322,6 +322,41 @@
      "k": 1
     }
    }
+  },
+  "2026-12-20": {
+   "packages": {
+    "runtimes/apache": {
+     "c": 2,
+     "h": 2,
+     "m": 4,
+     "l": 6
+    },
+    "runtimes/java": {
+     "c": 2
+    },
+    "runtimes/mongodb": {
+     "h": 1
+    },
+    "runtimes/nginx": {
+     "m": 6
+    },
+    "runtimes/node": {
+     "h": 4,
+     "m": 12,
+     "l": 1
+    },
+    "runtimes/python": {
+     "m": 2
+    }
+   },
+   "ecosystems": {
+    "runtimes": {
+     "c": 4,
+     "h": 7,
+     "m": 24,
+     "l": 7
+    }
+   }
   }
  }
 }

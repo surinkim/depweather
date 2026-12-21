@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T21:37:16Z",
+ "generated_at": "2026-12-21T15:10:02Z",
  "window_days": 30,
  "survey": {
   "name": "Stack Overflow Developer Survey 2026",
@@ -34,7 +34,7 @@
   "epss": {
    "ok": true,
    "url": "https://epss.empiricalsecurity.com/epss_scores-current.csv.gz",
-   "score_date": "2026-12-20"
+   "score_date": "2026-12-21"
   },
   "nvd": {
    "ok": true,
@@ -57,12 +57,12 @@
   }
  },
  "summary": {
-  "today_cves": 493,
+  "today_cves": 141,
   "month": "2026-12",
-  "month_cves": 15217,
+  "month_cves": 15379,
   "month_cves_last_year": 5491,
   "kev_new_7d": 37,
-  "affected_packages_7d": 7,
+  "affected_packages_7d": 12,
   "tracked_packages": 149
  },
  "monthly": [
@@ -120,7 +120,7 @@
   },
   {
    "month": "2026-12",
-   "count": 15217
+   "count": 15379
   }
  ],
  "monthly_is_stale": false,
@@ -398,7 +398,7 @@
      "key": "npm/react",
      "name": "react",
      "label": "React",
-     "popularity": 297588376.0,
+     "popularity": 296927188.0,
      "popularity_source": "npm downloads, last week",
      "survey": 41.5,
      "worst_7d": "NONE",
@@ -409,7 +409,7 @@
      "key": "npm/next",
      "name": "next",
      "label": "Next.js",
-     "popularity": 95722617.0,
+     "popularity": 95723648.0,
      "popularity_source": "npm downloads, last week",
      "survey": 20.6,
      "worst_7d": "CRITICAL",
@@ -448,7 +448,7 @@
      "key": "npm/jquery",
      "name": "jquery",
      "label": "jQuery",
-     "popularity": 16074057.0,
+     "popularity": 16091568.0,
      "popularity_source": "npm downloads, last week",
      "survey": 19.7,
      "worst_7d": "NONE",
@@ -459,7 +459,7 @@
      "key": "npm/vue",
      "name": "vue",
      "label": "Vue.js",
-     "popularity": 29226817.0,
+     "popularity": 29618567.0,
      "popularity_source": "npm downloads, last week",
      "survey": 17.2,
      "worst_7d": "NONE",
@@ -470,7 +470,7 @@
      "key": "npm/@angular/core",
      "name": "@angular/core",
      "label": "Angular",
-     "popularity": 9360578.0,
+     "popularity": 9320488.0,
      "popularity_source": "npm downloads, last week",
      "survey": 16.0,
      "worst_7d": "NONE",
@@ -481,7 +481,7 @@
      "key": "npm/express",
      "name": "express",
      "label": "Express",
-     "popularity": 225677090.0,
+     "popularity": 224986697.0,
      "popularity_source": "npm downloads, last week",
      "survey": 15.6,
      "worst_7d": "NONE",
@@ -492,7 +492,7 @@
      "key": "npm/svelte",
      "name": "svelte",
      "label": "Svelte",
-     "popularity": 11713801.0,
+     "popularity": 11747900.0,
      "popularity_source": "npm downloads, last week",
      "survey": 7.8,
      "worst_7d": "NONE",
@@ -503,7 +503,7 @@
      "key": "npm/astro",
      "name": "astro",
      "label": "Astro",
-     "popularity": 14177334.0,
+     "popularity": 14175141.0,
      "popularity_source": "npm downloads, last week",
      "survey": 6.2,
      "worst_7d": "NONE",
@@ -514,7 +514,7 @@
      "key": "npm/angular",
      "name": "angular",
      "label": "AngularJS",
-     "popularity": 658436.0,
+     "popularity": 668634.0,
      "popularity_source": "npm downloads, last week",
      "survey": 6.0,
      "worst_7d": "NONE",
@@ -525,7 +525,7 @@
      "key": "npm/@nestjs/core",
      "name": "@nestjs/core",
      "label": "NestJS",
-     "popularity": 26761310.0,
+     "popularity": 26743289.0,
      "popularity_source": "npm downloads, last week",
      "survey": 5.8,
      "worst_7d": "NONE",
@@ -536,7 +536,7 @@
      "key": "npm/@sveltejs/kit",
      "name": "@sveltejs/kit",
      "label": "SvelteKit",
-     "popularity": 5479726.0,
+     "popularity": 5514614.0,
      "popularity_source": "npm downloads, last week",
      "survey": 5.6,
      "worst_7d": "NONE",
@@ -547,7 +547,7 @@
      "key": "npm/htmx.org",
      "name": "htmx.org",
      "label": "htmx",
-     "popularity": 640929.0,
+     "popularity": 630275.0,
      "popularity_source": "npm downloads, last week",
      "survey": 5.4,
      "worst_7d": "NONE",
@@ -558,7 +558,7 @@
      "key": "npm/nuxt",
      "name": "nuxt",
      "label": "Nuxt",
-     "popularity": 3892655.0,
+     "popularity": 3911826.0,
      "popularity_source": "npm downloads, last week",
      "survey": 4.4,
      "worst_7d": "NONE",
@@ -569,7 +569,7 @@
      "key": "npm/fastify",
      "name": "fastify",
      "label": "Fastify",
-     "popularity": 25825995.0,
+     "popularity": 25728999.0,
      "popularity_source": "npm downloads, last week",
      "survey": 3.5,
      "worst_7d": "NONE",
@@ -580,7 +580,7 @@
      "key": "npm/hono",
      "name": "hono",
      "label": "Hono",
-     "popularity": 127081947.0,
+     "popularity": 126516741.0,
      "popularity_source": "npm downloads, last week",
      "survey": 2.8,
      "worst_7d": "NONE",
@@ -591,7 +591,7 @@
      "key": "npm/axios",
      "name": "axios",
      "label": "axios",
-     "popularity": 155776997.0,
+     "popularity": 155264429.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -602,7 +602,7 @@
      "key": "npm/lodash",
      "name": "lodash",
      "label": "lodash",
-     "popularity": 219573923.0,
+     "popularity": 219027435.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -613,7 +613,7 @@
      "key": "npm/vite",
      "name": "vite",
      "label": "vite",
-     "popularity": 322261077.0,
+     "popularity": 321874516.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "CRITICAL",
@@ -645,7 +645,7 @@
        "kev": true,
        "kev_date_added": "2026-12-11",
        "epss": 0.59478,
-       "epss_percentile": 0.99163
+       "epss_percentile": 0.99164
       },
       {
        "id": "GHSA-qppr-rxr4-jjq2",
@@ -669,7 +669,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01654,
-       "epss_percentile": 0.7789
+       "epss_percentile": 0.77901
       }
      ]
     },
@@ -677,7 +677,7 @@
      "key": "npm/webpack",
      "name": "webpack",
      "label": "webpack",
-     "popularity": 78085546.0,
+     "popularity": 78142918.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -688,7 +688,7 @@
      "key": "npm/undici",
      "name": "undici",
      "label": "undici",
-     "popularity": 394348862.0,
+     "popularity": 394000386.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -699,7 +699,7 @@
      "key": "npm/ws",
      "name": "ws",
      "label": "ws",
-     "popularity": 500960764.0,
+     "popularity": 500128684.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -730,7 +730,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00994,
-       "epss_percentile": 0.64416
+       "epss_percentile": 0.64427
       }
      ]
     },
@@ -738,7 +738,7 @@
      "key": "npm/jsonwebtoken",
      "name": "jsonwebtoken",
      "label": "jsonwebtoken",
-     "popularity": 91271990.0,
+     "popularity": 91055137.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -749,7 +749,7 @@
      "key": "npm/form-data",
      "name": "form-data",
      "label": "form-data",
-     "popularity": 266306455.0,
+     "popularity": 265964794.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -760,7 +760,7 @@
      "key": "npm/tar",
      "name": "tar",
      "label": "tar",
-     "popularity": 131565163.0,
+     "popularity": 130820272.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -788,7 +788,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00826,
-       "epss_percentile": 0.59261
+       "epss_percentile": 0.59268
       },
       {
        "id": "GHSA-343g-5v7x-x325",
@@ -812,7 +812,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00826,
-       "epss_percentile": 0.59259
+       "epss_percentile": 0.59269
       },
       {
        "id": "GHSA-9239-v992-p74f",
@@ -836,7 +836,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.008,
-       "epss_percentile": 0.58395
+       "epss_percentile": 0.58406
       },
       {
        "id": "GHSA-xm6h-2993-3ch9",
@@ -860,7 +860,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0081,
-       "epss_percentile": 0.58738
+       "epss_percentile": 0.58749
       },
       {
        "id": "GHSA-9hmx-4f52-v64x",
@@ -884,7 +884,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00647,
-       "epss_percentile": 0.52679
+       "epss_percentile": 0.52685
       },
       {
        "id": "GHSA-wpwg-r92p-fjjh",
@@ -908,7 +908,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00701,
-       "epss_percentile": 0.54961
+       "epss_percentile": 0.54972
       },
       {
        "id": "GHSA-rgjp-p5j7-w36x",
@@ -932,7 +932,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00826,
-       "epss_percentile": 0.59256
+       "epss_percentile": 0.59267
       },
       {
        "id": "GHSA-qv2w-fc3h-pm27",
@@ -956,7 +956,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00687,
-       "epss_percentile": 0.54411
+       "epss_percentile": 0.54423
       },
       {
        "id": "GHSA-p96f-8xj2-g85p",
@@ -980,7 +980,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00332,
-       "epss_percentile": 0.28045
+       "epss_percentile": 0.28055
       },
       {
        "id": "GHSA-mpg7-vg3p-wc3m",
@@ -1004,7 +1004,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01174,
-       "epss_percentile": 0.69197
+       "epss_percentile": 0.69213
       },
       {
        "id": "GHSA-ffhw-4r4q-5cwv",
@@ -1028,7 +1028,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00438,
-       "epss_percentile": 0.39653
+       "epss_percentile": 0.39647
       },
       {
        "id": "GHSA-7c32-79xj-j3jp",
@@ -1052,7 +1052,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00866,
-       "epss_percentile": 0.6048
+       "epss_percentile": 0.60494
       },
       {
        "id": "GHSA-72fp-85cc-g945",
@@ -1076,7 +1076,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00838,
-       "epss_percentile": 0.59601
+       "epss_percentile": 0.5961
       },
       {
        "id": "GHSA-ph3c-p786-j4rp",
@@ -1100,7 +1100,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00889,
-       "epss_percentile": 0.61158
+       "epss_percentile": 0.61173
       },
       {
        "id": "GHSA-mhqm-9wj8-w7r4",
@@ -1124,7 +1124,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00917,
-       "epss_percentile": 0.62022
+       "epss_percentile": 0.62033
       },
       {
        "id": "GHSA-jmj2-9c5q-vw73",
@@ -1148,7 +1148,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00986,
-       "epss_percentile": 0.64188
+       "epss_percentile": 0.64199
       },
       {
        "id": "GHSA-hqgx-p3r3-2cfg",
@@ -1172,7 +1172,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00942,
-       "epss_percentile": 0.62811
+       "epss_percentile": 0.62823
       },
       {
        "id": "GHSA-gvrf-jx37-rjv5",
@@ -1196,7 +1196,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00942,
-       "epss_percentile": 0.62811
+       "epss_percentile": 0.62823
       },
       {
        "id": "GHSA-6wwr-g865-f46r",
@@ -1220,7 +1220,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00917,
-       "epss_percentile": 0.62022
+       "epss_percentile": 0.62034
       },
       {
        "id": "GHSA-4pf9-5fpx-xmr6",
@@ -1244,7 +1244,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00942,
-       "epss_percentile": 0.62811
+       "epss_percentile": 0.62823
       },
       {
        "id": "GHSA-3wwj-8j6r-q339",
@@ -1268,7 +1268,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00942,
-       "epss_percentile": 0.6281
+       "epss_percentile": 0.62823
       },
       {
        "id": "GHSA-98v3-7xjr-fg83",
@@ -1292,7 +1292,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00587,
-       "epss_percentile": 0.49607
+       "epss_percentile": 0.49612
       },
       {
        "id": "GHSA-25mm-r35j-6hgm",
@@ -1316,7 +1316,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00668,
-       "epss_percentile": 0.5358
+       "epss_percentile": 0.53592
       }
      ]
     }
@@ -1334,7 +1334,7 @@
      "key": "pypi/fastapi",
      "name": "fastapi",
      "label": "FastAPI",
-     "popularity": 139275402.0,
+     "popularity": 139514448.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": 18.5,
      "worst_7d": "NONE",
@@ -1345,7 +1345,7 @@
      "key": "pypi/flask",
      "name": "flask",
      "label": "Flask",
-     "popularity": 36208481.0,
+     "popularity": 36209232.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": 12.5,
      "worst_7d": "NONE",
@@ -1356,7 +1356,7 @@
      "key": "pypi/django",
      "name": "django",
      "label": "Django",
-     "popularity": 13391579.0,
+     "popularity": 13314223.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": 11.3,
      "worst_7d": "NONE",
@@ -1386,7 +1386,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01121,
-       "epss_percentile": 0.67889
+       "epss_percentile": 0.67905
       },
       {
        "id": "GHSA-hp5x-9rj6-742r",
@@ -1412,7 +1412,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.02441,
-       "epss_percentile": 0.85183
+       "epss_percentile": 0.85193
       },
       {
        "id": "GHSA-863v-qwvv-xg3r",
@@ -1438,7 +1438,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01107,
-       "epss_percentile": 0.67567
+       "epss_percentile": 0.67583
       },
       {
        "id": "GHSA-2q44-jvmf-fqjp",
@@ -1464,7 +1464,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00544,
-       "epss_percentile": 0.47197
+       "epss_percentile": 0.47198
       },
       {
        "id": "GHSA-q4vj-h54x-h77f",
@@ -1490,7 +1490,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01033,
-       "epss_percentile": 0.65506
+       "epss_percentile": 0.65518
       },
       {
        "id": "GHSA-fh3p-824r-m74q",
@@ -1516,7 +1516,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.03348,
-       "epss_percentile": 0.89311
+       "epss_percentile": 0.89319
       },
       {
        "id": "GHSA-c7wh-8726-4mmj",
@@ -1542,7 +1542,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01939,
-       "epss_percentile": 0.81263
+       "epss_percentile": 0.81274
       }
      ]
     },
@@ -1550,7 +1550,7 @@
      "key": "pypi/requests",
      "name": "requests",
      "label": "requests",
-     "popularity": 350384793.0,
+     "popularity": 350404892.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1561,7 +1561,7 @@
      "key": "pypi/urllib3",
      "name": "urllib3",
      "label": "urllib3",
-     "popularity": 403237875.0,
+     "popularity": 406414507.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1572,7 +1572,7 @@
      "key": "pypi/certifi",
      "name": "certifi",
      "label": "certifi",
-     "popularity": 415660253.0,
+     "popularity": 416014855.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1583,7 +1583,7 @@
      "key": "pypi/cryptography",
      "name": "cryptography",
      "label": "cryptography",
-     "popularity": 358580738.0,
+     "popularity": 359156411.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1594,7 +1594,7 @@
      "key": "pypi/setuptools",
      "name": "setuptools",
      "label": "setuptools",
-     "popularity": 261652484.0,
+     "popularity": 262415943.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1605,7 +1605,7 @@
      "key": "pypi/pyyaml",
      "name": "pyyaml",
      "label": "pyyaml",
-     "popularity": 367213483.0,
+     "popularity": 368278105.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1616,7 +1616,7 @@
      "key": "pypi/pydantic",
      "name": "pydantic",
      "label": "pydantic",
-     "popularity": 308362730.0,
+     "popularity": 308773393.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1627,7 +1627,7 @@
      "key": "pypi/numpy",
      "name": "numpy",
      "label": "numpy",
-     "popularity": 273159196.0,
+     "popularity": 272587313.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1638,7 +1638,7 @@
      "key": "pypi/pandas",
      "name": "pandas",
      "label": "pandas",
-     "popularity": 177927472.0,
+     "popularity": 176782475.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1649,7 +1649,7 @@
      "key": "pypi/jinja2",
      "name": "jinja2",
      "label": "jinja2",
-     "popularity": 170626605.0,
+     "popularity": 169503639.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1660,7 +1660,7 @@
      "key": "pypi/starlette",
      "name": "starlette",
      "label": "starlette",
-     "popularity": 192011586.0,
+     "popularity": 193785908.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1671,7 +1671,7 @@
      "key": "pypi/uvicorn",
      "name": "uvicorn",
      "label": "uvicorn",
-     "popularity": 193622100.0,
+     "popularity": 193947043.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1682,7 +1682,7 @@
      "key": "pypi/httpx",
      "name": "httpx",
      "label": "httpx",
-     "popularity": 221126715.0,
+     "popularity": 220966568.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1693,7 +1693,7 @@
      "key": "pypi/aiohttp",
      "name": "aiohttp",
      "label": "aiohttp",
-     "popularity": 144502078.0,
+     "popularity": 145292474.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1704,7 +1704,7 @@
      "key": "pypi/pillow",
      "name": "pillow",
      "label": "pillow",
-     "popularity": 175430114.0,
+     "popularity": 176363135.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1715,7 +1715,7 @@
      "key": "pypi/pyjwt",
      "name": "pyjwt",
      "label": "pyjwt",
-     "popularity": 191008630.0,
+     "popularity": 191984897.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1726,7 +1726,7 @@
      "key": "pypi/sqlalchemy",
      "name": "sqlalchemy",
      "label": "sqlalchemy",
-     "popularity": 113862362.0,
+     "popularity": 113449184.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1737,7 +1737,7 @@
      "key": "pypi/lxml",
      "name": "lxml",
      "label": "lxml",
-     "popularity": 104116739.0,
+     "popularity": 103823243.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1748,7 +1748,7 @@
      "key": "pypi/protobuf",
      "name": "protobuf",
      "label": "protobuf",
-     "popularity": 205831133.0,
+     "popularity": 206962067.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1759,7 +1759,7 @@
      "key": "pypi/transformers",
      "name": "transformers",
      "label": "transformers",
-     "popularity": 27502503.0,
+     "popularity": 27694888.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1770,7 +1770,7 @@
      "key": "pypi/torch",
      "name": "torch",
      "label": "torch",
-     "popularity": 13320919.0,
+     "popularity": 13417235.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1922,7 +1922,7 @@
        "kev": true,
        "kev_date_added": "2026-12-16",
        "epss": 0.27812,
-       "epss_percentile": 0.98182
+       "epss_percentile": 0.98183
       }
      ]
     },
@@ -2057,7 +2057,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01125,
-       "epss_percentile": 0.67985
+       "epss_percentile": 0.68001
       },
       {
        "id": "GHSA-cxwx-m655-xx65",
@@ -2083,7 +2083,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01046,
-       "epss_percentile": 0.65912
+       "epss_percentile": 0.65925
       },
       {
        "id": "GHSA-c5hg-8685-jpp7",
@@ -2108,7 +2108,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00809,
-       "epss_percentile": 0.587
+       "epss_percentile": 0.58711
       },
       {
        "id": "GHSA-c35g-x539-955v",
@@ -2134,7 +2134,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01359,
-       "epss_percentile": 0.73219
+       "epss_percentile": 0.73233
       },
       {
        "id": "GHSA-ffhp-5cmr-mj35",
@@ -2160,7 +2160,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0136,
-       "epss_percentile": 0.73254
+       "epss_percentile": 0.73269
       },
       {
        "id": "GHSA-47mj-p88x-hjwc",
@@ -2185,7 +2185,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00804,
-       "epss_percentile": 0.58539
+       "epss_percentile": 0.5855
       },
       {
        "id": "GHSA-vq9m-jrff-ch65",
@@ -2209,7 +2209,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01223,
-       "epss_percentile": 0.70333
+       "epss_percentile": 0.70349
       },
       {
        "id": "GHSA-rqwp-67g9-2w53",
@@ -2233,7 +2233,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01976,
-       "epss_percentile": 0.81613
+       "epss_percentile": 0.81622
       },
       {
        "id": "GHSA-33rp-vg57-m8mm",
@@ -2258,7 +2258,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00468,
-       "epss_percentile": 0.42042
+       "epss_percentile": 0.42038
       },
       {
        "id": "GHSA-47j5-f64q-w7xc",
@@ -2283,7 +2283,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01875,
-       "epss_percentile": 0.80559
+       "epss_percentile": 0.8057
       },
       {
        "id": "GHSA-xvjv-g278-r2pg",
@@ -2307,7 +2307,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01894,
-       "epss_percentile": 0.80759
+       "epss_percentile": 0.80772
       },
       {
        "id": "GHSA-7r29-2rcm-vc52",
@@ -2331,7 +2331,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01894,
-       "epss_percentile": 0.80759
+       "epss_percentile": 0.80772
       },
       {
        "id": "GHSA-r8j6-g85r-97q8",
@@ -2356,7 +2356,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01224,
-       "epss_percentile": 0.70383
+       "epss_percentile": 0.70399
       }
      ]
     },
@@ -2435,7 +2435,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01892,
-       "epss_percentile": 0.80735
+       "epss_percentile": 0.80748
       },
       {
        "id": "GHSA-jwwr-vjj5-fwh3",
@@ -2460,7 +2460,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00452,
-       "epss_percentile": 0.40817
+       "epss_percentile": 0.40809
       },
       {
        "id": "GHSA-qq45-j3hf-6c4j",
@@ -2485,7 +2485,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00488,
-       "epss_percentile": 0.4353
+       "epss_percentile": 0.43523
       },
       {
        "id": "GHSA-h75v-rcgg-854x",
@@ -2510,7 +2510,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00444,
-       "epss_percentile": 0.40217
+       "epss_percentile": 0.40209
       },
       {
        "id": "GHSA-v6gj-8rrw-2vg5",
@@ -2535,7 +2535,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.012,
-       "epss_percentile": 0.69802
+       "epss_percentile": 0.69818
       },
       {
        "id": "GHSA-jhxf-6qff-p2jg",
@@ -2560,7 +2560,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.02386,
-       "epss_percentile": 0.84824
+       "epss_percentile": 0.84833
       },
       {
        "id": "GHSA-f3q6-ghr7-mw27",
@@ -2585,7 +2585,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00819,
-       "epss_percentile": 0.5906
+       "epss_percentile": 0.5907
       }
      ]
     },
@@ -2644,7 +2644,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01892,
-       "epss_percentile": 0.80735
+       "epss_percentile": 0.80748
       },
       {
        "id": "GHSA-jhxf-6qff-p2jg",
@@ -2669,7 +2669,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.02386,
-       "epss_percentile": 0.84824
+       "epss_percentile": 0.84833
       }
      ]
     },
@@ -2786,7 +2786,7 @@
      "key": "crates/axum",
      "name": "axum",
      "label": "axum",
-     "popularity": 214229565.0,
+     "popularity": 214129182.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": 3.6,
      "worst_7d": "NONE",
@@ -2797,7 +2797,7 @@
      "key": "crates/deno",
      "name": "deno",
      "label": "Deno",
-     "popularity": 2123.0,
+     "popularity": 2115.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": 4.0,
      "worst_7d": "NONE",
@@ -2808,7 +2808,7 @@
      "key": "crates/tokio",
      "name": "tokio",
      "label": "tokio",
-     "popularity": 393258256.0,
+     "popularity": 393284279.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2819,7 +2819,7 @@
      "key": "crates/hyper",
      "name": "hyper",
      "label": "hyper",
-     "popularity": 365486589.0,
+     "popularity": 365297775.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2830,7 +2830,7 @@
      "key": "crates/reqwest",
      "name": "reqwest",
      "label": "reqwest",
-     "popularity": 334836713.0,
+     "popularity": 334463195.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2841,7 +2841,7 @@
      "key": "crates/h2",
      "name": "h2",
      "label": "h2",
-     "popularity": 280602078.0,
+     "popularity": 280028766.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2852,7 +2852,7 @@
      "key": "crates/rustls",
      "name": "rustls",
      "label": "rustls",
-     "popularity": 360980226.0,
+     "popularity": 360891639.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2863,7 +2863,7 @@
      "key": "crates/openssl",
      "name": "openssl",
      "label": "openssl",
-     "popularity": 102833540.0,
+     "popularity": 102455534.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2874,7 +2874,7 @@
      "key": "crates/ring",
      "name": "ring",
      "label": "ring",
-     "popularity": 304130974.0,
+     "popularity": 304580889.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2885,7 +2885,7 @@
      "key": "crates/serde_json",
      "name": "serde_json",
      "label": "serde_json",
-     "popularity": 558223987.0,
+     "popularity": 558484300.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2957,7 +2957,7 @@
      "key": "crates/regex",
      "name": "regex",
      "label": "regex",
-     "popularity": 416754571.0,
+     "popularity": 416448319.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2968,7 +2968,7 @@
      "key": "crates/url",
      "name": "url",
      "label": "url",
-     "popularity": 347970329.0,
+     "popularity": 348262554.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2979,7 +2979,7 @@
      "key": "crates/sqlx",
      "name": "sqlx",
      "label": "sqlx",
-     "popularity": 74296516.0,
+     "popularity": 74247612.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2990,7 +2990,7 @@
      "key": "crates/zip",
      "name": "zip",
      "label": "zip",
-     "popularity": 133847074.0,
+     "popularity": 133865302.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3011,7 +3011,7 @@
      "key": "packagist/laravel/framework",
      "name": "laravel/framework",
      "label": "Laravel",
-     "popularity": 32670606.0,
+     "popularity": 32669593.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": 7.6,
      "worst_7d": "NONE",
@@ -3040,7 +3040,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01084,
-       "epss_percentile": 0.66972
+       "epss_percentile": 0.66986
       },
       {
        "id": "GHSA-ww2c-pqp9-rvrq",
@@ -3064,7 +3064,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00222,
-       "epss_percentile": 0.13249
+       "epss_percentile": 0.13243
       },
       {
        "id": "GHSA-ch34-gjmh-c4hp",
@@ -3089,7 +3089,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00327,
-       "epss_percentile": 0.27495
+       "epss_percentile": 0.27501
       },
       {
        "id": "GHSA-h84h-g58v-xg2h",
@@ -3114,7 +3114,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0059,
-       "epss_percentile": 0.49782
+       "epss_percentile": 0.49788
       },
       {
        "id": "GHSA-h2hg-mfj4-rg7q",
@@ -3139,7 +3139,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0062,
-       "epss_percentile": 0.51352
+       "epss_percentile": 0.51358
       },
       {
        "id": "GHSA-wwq3-m3j5-wv66",
@@ -3164,7 +3164,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0044,
-       "epss_percentile": 0.3981
+       "epss_percentile": 0.39803
       },
       {
        "id": "GHSA-f3ph-5p6j-34xr",
@@ -3189,7 +3189,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00396,
-       "epss_percentile": 0.35608
+       "epss_percentile": 0.35603
       },
       {
        "id": "GHSA-cgwv-q695-mj8g",
@@ -3239,7 +3239,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00299,
-       "epss_percentile": 0.239
+       "epss_percentile": 0.23907
       },
       {
        "id": "GHSA-hxc4-wvjf-r59p",
@@ -3264,7 +3264,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00427,
-       "epss_percentile": 0.38712
+       "epss_percentile": 0.38702
       },
       {
        "id": "GHSA-9966-43cq-4mpr",
@@ -3289,7 +3289,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00292,
-       "epss_percentile": 0.2301
+       "epss_percentile": 0.23013
       },
       {
        "id": "GHSA-gvpq-g4gw-8p4x",
@@ -3314,7 +3314,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00585,
-       "epss_percentile": 0.49515
+       "epss_percentile": 0.49519
       },
       {
        "id": "GHSA-cvfq-f547-rv2g",
@@ -3339,7 +3339,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00538,
-       "epss_percentile": 0.46821
+       "epss_percentile": 0.46819
       },
       {
        "id": "GHSA-hmj2-jgmw-v4m4",
@@ -3364,7 +3364,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00689,
-       "epss_percentile": 0.54501
+       "epss_percentile": 0.54515
       },
       {
        "id": "GHSA-559m-v249-7qw2",
@@ -3389,7 +3389,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00206,
-       "epss_percentile": 0.10835
+       "epss_percentile": 0.10823
       },
       {
        "id": "GHSA-5xc4-gpwg-p8wq",
@@ -3414,7 +3414,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00354,
-       "epss_percentile": 0.30869
+       "epss_percentile": 0.30875
       },
       {
        "id": "GHSA-6pxv-c29g-cc5h",
@@ -3439,7 +3439,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00458,
-       "epss_percentile": 0.41309
+       "epss_percentile": 0.41302
       },
       {
        "id": "GHSA-vfxr-r8f8-gfmp",
@@ -3463,7 +3463,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00424,
-       "epss_percentile": 0.38462
+       "epss_percentile": 0.38451
       },
       {
        "id": "GHSA-v5ch-g375-82r6",
@@ -3488,7 +3488,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00384,
-       "epss_percentile": 0.34384
+       "epss_percentile": 0.34378
       },
       {
        "id": "GHSA-6rv8-qj5v-p8ch",
@@ -3513,7 +3513,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00384,
-       "epss_percentile": 0.34384
+       "epss_percentile": 0.34378
       },
       {
        "id": "GHSA-cq3g-fj94-c8p3",
@@ -3538,7 +3538,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00426,
-       "epss_percentile": 0.38592
+       "epss_percentile": 0.38581
       },
       {
        "id": "GHSA-8h64-cpq2-9h2g",
@@ -3563,7 +3563,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00643,
-       "epss_percentile": 0.52451
+       "epss_percentile": 0.52457
       }
      ]
     },
@@ -3571,7 +3571,7 @@
      "key": "packagist/symfony/http-kernel",
      "name": "symfony/http-kernel",
      "label": "Symfony",
-     "popularity": 40313873.0,
+     "popularity": 40282651.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": 4.0,
      "worst_7d": "NONE",
@@ -3602,7 +3602,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00272,
-       "epss_percentile": 0.20459
+       "epss_percentile": 0.20449
       },
       {
        "id": "GHSA-8f57-m8wj-x65w",
@@ -3629,7 +3629,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00337,
-       "epss_percentile": 0.28707
+       "epss_percentile": 0.28716
       },
       {
        "id": "GHSA-q8jq-xrf4-v5j8",
@@ -3655,7 +3655,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00239,
-       "epss_percentile": 0.1564
+       "epss_percentile": 0.15633
       },
       {
        "id": "GHSA-c76g-9c4c-gxrw",
@@ -3681,7 +3681,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00262,
-       "epss_percentile": 0.18784
+       "epss_percentile": 0.18776
       },
       {
        "id": "GHSA-wm2w-4mgj-vw33",
@@ -3707,7 +3707,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0085,
-       "epss_percentile": 0.5999
+       "epss_percentile": 0.60001
       },
       {
        "id": "GHSA-5w3m-mfwg-9f8r",
@@ -3734,7 +3734,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00322,
-       "epss_percentile": 0.26826
+       "epss_percentile": 0.26836
       },
       {
        "id": "GHSA-4qpf-57w4-m3wc",
@@ -3761,7 +3761,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00207,
-       "epss_percentile": 0.11059
+       "epss_percentile": 0.11048
       },
       {
        "id": "GHSA-gq53-v8w2-gjhj",
@@ -3788,7 +3788,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00393,
-       "epss_percentile": 0.35312
+       "epss_percentile": 0.35308
       },
       {
        "id": "GHSA-hqp2-7rr8-hf26",
@@ -3816,7 +3816,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00327,
-       "epss_percentile": 0.27503
+       "epss_percentile": 0.2751
       },
       {
        "id": "GHSA-wg5q-m2ww-f3c9",
@@ -3843,7 +3843,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00233,
-       "epss_percentile": 0.14772
+       "epss_percentile": 0.14768
       },
       {
        "id": "GHSA-c7hm-wqwp-f9v8",
@@ -3870,7 +3870,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00228,
-       "epss_percentile": 0.14084
+       "epss_percentile": 0.14079
       },
       {
        "id": "GHSA-h38r-xrmh-cwhr",
@@ -3897,7 +3897,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00542,
-       "epss_percentile": 0.47102
+       "epss_percentile": 0.47103
       },
       {
        "id": "GHSA-xqw3-x93m-887x",
@@ -3924,7 +3924,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00472,
-       "epss_percentile": 0.42324
+       "epss_percentile": 0.42319
       }
      ]
     },
@@ -3932,7 +3932,7 @@
      "key": "packagist/drupal/core",
      "name": "drupal/core",
      "label": "Drupal core",
-     "popularity": 1982022.0,
+     "popularity": 2018819.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": 2.0,
      "worst_7d": "MEDIUM",
@@ -3941,6 +3941,7 @@
       {
        "id": "DRUPAL-CORE-2026-020",
        "aliases": [
+        "BIT-drupal-2026-154269",
         "CVE-2026-154269"
        ],
        "cves": [
@@ -3963,7 +3964,7 @@
        "kev": true,
        "kev_date_added": "2026-12-17",
        "epss": 0.01687,
-       "epss_percentile": 0.78298
+       "epss_percentile": 0.78309
       },
       {
        "id": "GHSA-qqvx-wc6h-6prm",
@@ -4029,7 +4030,7 @@
      "key": "packagist/guzzlehttp/guzzle",
      "name": "guzzlehttp/guzzle",
      "label": "Guzzle",
-     "popularity": 44405956.0,
+     "popularity": 44093247.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4040,7 +4041,7 @@
      "key": "packagist/guzzlehttp/psr7",
      "name": "guzzlehttp/psr7",
      "label": "guzzle/psr7",
-     "popularity": 45611398.0,
+     "popularity": 45255559.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4051,7 +4052,7 @@
      "key": "packagist/monolog/monolog",
      "name": "monolog/monolog",
      "label": "Monolog",
-     "popularity": 41734465.0,
+     "popularity": 41516332.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4062,7 +4063,7 @@
      "key": "packagist/twig/twig",
      "name": "twig/twig",
      "label": "Twig",
-     "popularity": 16268651.0,
+     "popularity": 16646467.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4073,7 +4074,7 @@
      "key": "packagist/phpunit/phpunit",
      "name": "phpunit/phpunit",
      "label": "PHPUnit",
-     "popularity": 38717723.0,
+     "popularity": 38633673.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4084,7 +4085,7 @@
      "key": "packagist/league/flysystem",
      "name": "league/flysystem",
      "label": "Flysystem",
-     "popularity": 36100278.0,
+     "popularity": 36457538.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4095,7 +4096,7 @@
      "key": "packagist/league/commonmark",
      "name": "league/commonmark",
      "label": "CommonMark",
-     "popularity": 34162665.0,
+     "popularity": 34255201.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4106,7 +4107,7 @@
      "key": "packagist/nesbot/carbon",
      "name": "nesbot/carbon",
      "label": "Carbon",
-     "popularity": 35896552.0,
+     "popularity": 36534940.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4134,7 +4135,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0084,
-       "epss_percentile": 0.59683
+       "epss_percentile": 0.59692
       },
       {
        "id": "GHSA-5m4p-gmwq-gpww",
@@ -4166,7 +4167,7 @@
      "key": "packagist/phpmailer/phpmailer",
      "name": "phpmailer/phpmailer",
      "label": "PHPMailer",
-     "popularity": 5158640.0,
+     "popularity": 5170416.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4177,7 +4178,7 @@
      "key": "packagist/firebase/php-jwt",
      "name": "firebase/php-jwt",
      "label": "php-jwt",
-     "popularity": 28483863.0,
+     "popularity": 28886620.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4188,7 +4189,7 @@
      "key": "packagist/phpseclib/phpseclib",
      "name": "phpseclib/phpseclib",
      "label": "phpseclib",
-     "popularity": 25130171.0,
+     "popularity": 25651955.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4216,82 +4217,9 @@
      "worst_30d": "HIGH",
      "vulns": [
       {
-       "id": "GO-2026-7051",
-       "aliases": [
-        "CVE-2026-97044"
-       ],
-       "cves": [
-        "CVE-2026-97044"
-       ],
-       "published": "2026-12-08T23:02:11Z",
-       "summary": "Excessive CPU consumption in IDNA processing in net/http",
-       "severity": "HIGH",
-       "severity_source": "NVD",
-       "cvss": 7.5,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.26.12",
-        "1.27.5"
-       ],
-       "url": "https://osv.dev/vulnerability/GO-2026-7051",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.01254,
-       "epss_percentile": 0.71064
-      },
-      {
-       "id": "GO-2026-7038",
-       "aliases": [
-        "CVE-2026-97050"
-       ],
-       "cves": [
-        "CVE-2026-97050"
-       ],
-       "published": "2026-12-08T23:02:11Z",
-       "summary": "Excessive memory consumption from unused JSON errors in decoding in encoding/json",
-       "severity": "HIGH",
-       "severity_source": "NVD",
-       "cvss": 7.5,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.27.5"
-       ],
-       "url": "https://osv.dev/vulnerability/GO-2026-7038",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.01142,
-       "epss_percentile": 0.68374
-      },
-      {
-       "id": "GO-2026-7049",
-       "aliases": [
-        "CVE-2026-97053"
-       ],
-       "cves": [
-        "CVE-2026-97053"
-       ],
-       "published": "2026-12-08T23:02:11Z",
-       "summary": "HTTPS proxy HTTP/2 connection pooled under target authority in net/http",
-       "severity": "LOW",
-       "severity_source": "NVD",
-       "cvss": 3.7,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.26.12",
-        "1.27.5"
-       ],
-       "url": "https://osv.dev/vulnerability/GO-2026-7049",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00731,
-       "epss_percentile": 0.56083
-      },
-      {
        "id": "GO-2026-7037",
        "aliases": [
+        "BIT-golang-2026-97048",
         "CVE-2026-97048"
        ],
        "cves": [
@@ -4312,11 +4240,63 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01142,
-       "epss_percentile": 0.68374
+       "epss_percentile": 0.68391
+      },
+      {
+       "id": "GO-2026-7051",
+       "aliases": [
+        "BIT-golang-2026-97044",
+        "CVE-2026-97044"
+       ],
+       "cves": [
+        "CVE-2026-97044"
+       ],
+       "published": "2026-12-08T23:02:11Z",
+       "summary": "Excessive CPU consumption in IDNA processing in net/http",
+       "severity": "HIGH",
+       "severity_source": "NVD",
+       "cvss": 7.5,
+       "cvss_source": "NVD",
+       "fixed": [
+        "1.26.12",
+        "1.27.5"
+       ],
+       "url": "https://osv.dev/vulnerability/GO-2026-7051",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.01254,
+       "epss_percentile": 0.71079
+      },
+      {
+       "id": "GO-2026-7038",
+       "aliases": [
+        "BIT-golang-2026-97050",
+        "CVE-2026-97050"
+       ],
+       "cves": [
+        "CVE-2026-97050"
+       ],
+       "published": "2026-12-08T23:02:11Z",
+       "summary": "Excessive memory consumption from unused JSON errors in decoding in encoding/json",
+       "severity": "HIGH",
+       "severity_source": "NVD",
+       "cvss": 7.5,
+       "cvss_source": "NVD",
+       "fixed": [
+        "1.27.5"
+       ],
+       "url": "https://osv.dev/vulnerability/GO-2026-7038",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.01142,
+       "epss_percentile": 0.68391
       },
       {
        "id": "GO-2026-7052",
        "aliases": [
+        "BIT-golang-2026-97047",
         "CVE-2026-97047"
        ],
        "cves": [
@@ -4337,11 +4317,12 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01254,
-       "epss_percentile": 0.71064
+       "epss_percentile": 0.7108
       },
       {
        "id": "GO-2026-7039",
        "aliases": [
+        "BIT-golang-2026-97049",
         "CVE-2026-97049"
        ],
        "cves": [
@@ -4362,7 +4343,33 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01003,
-       "epss_percentile": 0.64713
+       "epss_percentile": 0.64726
+      },
+      {
+       "id": "GO-2026-7049",
+       "aliases": [
+        "BIT-golang-2026-97053",
+        "CVE-2026-97053"
+       ],
+       "cves": [
+        "CVE-2026-97053"
+       ],
+       "published": "2026-12-08T23:02:11Z",
+       "summary": "HTTPS proxy HTTP/2 connection pooled under target authority in net/http",
+       "severity": "LOW",
+       "severity_source": "NVD",
+       "cvss": 3.7,
+       "cvss_source": "NVD",
+       "fixed": [
+        "1.26.12",
+        "1.27.5"
+       ],
+       "url": "https://osv.dev/vulnerability/GO-2026-7049",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00731,
+       "epss_percentile": 0.56094
       }
      ]
     },
@@ -4379,6 +4386,7 @@
       {
        "id": "GO-2026-7051",
        "aliases": [
+        "BIT-golang-2026-97044",
         "CVE-2026-97044"
        ],
        "cves": [
@@ -4398,11 +4406,12 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01254,
-       "epss_percentile": 0.71064
+       "epss_percentile": 0.71079
       },
       {
        "id": "GO-2026-7052",
        "aliases": [
+        "BIT-golang-2026-97047",
         "CVE-2026-97047"
        ],
        "cves": [
@@ -4422,7 +4431,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01254,
-       "epss_percentile": 0.71064
+       "epss_percentile": 0.7108
       }
      ]
     },
@@ -4599,7 +4608,7 @@
      "key": "rubygems/rails",
      "name": "rails",
      "label": "Ruby on Rails",
-     "popularity": 835013664.0,
+     "popularity": 835330563.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": 5.7,
      "worst_7d": "NONE",
@@ -4610,7 +4619,7 @@
      "key": "rubygems/rack",
      "name": "rack",
      "label": "rack",
-     "popularity": 1419364548.0,
+     "popularity": 1419909520.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4639,7 +4648,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00644,
-       "epss_percentile": 0.52523
+       "epss_percentile": 0.52529
       },
       {
        "id": "GHSA-f7cc-57h7-qrcg",
@@ -4665,7 +4674,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00607,
-       "epss_percentile": 0.50647
+       "epss_percentile": 0.50651
       },
       {
        "id": "GHSA-mhj6-xc86-54m8",
@@ -4691,7 +4700,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00818,
-       "epss_percentile": 0.58995
+       "epss_percentile": 0.59006
       },
       {
        "id": "GHSA-r243-pfwh-7rpx",
@@ -4717,7 +4726,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00568,
-       "epss_percentile": 0.48591
+       "epss_percentile": 0.48593
       },
       {
        "id": "GHSA-frgv-948x-h96g",
@@ -4743,7 +4752,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00477,
-       "epss_percentile": 0.4272
+       "epss_percentile": 0.42714
       }
      ]
     },
@@ -4751,7 +4760,7 @@
      "key": "rubygems/nokogiri",
      "name": "nokogiri",
      "label": "nokogiri",
-     "popularity": 1326484935.0,
+     "popularity": 1326970622.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4762,7 +4771,7 @@
      "key": "rubygems/puma",
      "name": "puma",
      "label": "puma",
-     "popularity": 648580748.0,
+     "popularity": 648965110.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4773,7 +4782,7 @@
      "key": "rubygems/devise",
      "name": "devise",
      "label": "devise",
-     "popularity": 311868035.0,
+     "popularity": 311997925.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4784,7 +4793,7 @@
      "key": "rubygems/sidekiq",
      "name": "sidekiq",
      "label": "sidekiq",
-     "popularity": 356644642.0,
+     "popularity": 356804014.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4795,7 +4804,7 @@
      "key": "rubygems/faraday",
      "name": "faraday",
      "label": "faraday",
-     "popularity": 1326599329.0,
+     "popularity": 1327077125.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4806,7 +4815,7 @@
      "key": "rubygems/net-imap",
      "name": "net-imap",
      "label": "net-imap",
-     "popularity": 423110191.0,
+     "popularity": 423460314.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4827,7 +4836,7 @@
      "key": "hex/phoenix",
      "name": "phoenix",
      "label": "Phoenix",
-     "popularity": 748877.0,
+     "popularity": 749142.0,
      "popularity_source": "Hex downloads, last week",
      "survey": 2.5,
      "worst_7d": "NONE",
@@ -4859,63 +4868,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00985,
-       "epss_percentile": 0.6414
-      },
-      {
-       "id": "EEF-CVE-2026-128361",
-       "aliases": [
-        "CVE-2026-128361",
-        "GHSA-pvfx-rx4x-phrr"
-       ],
-       "cves": [
-        "CVE-2026-128361"
-       ],
-       "published": "2026-11-21T11:09:51Z",
-       "summary": "Unsanitized presence key crashes Presence tracker",
-       "severity": "HIGH",
-       "severity_source": "NVD",
-       "cvss": 8.2,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.5.16",
-        "1.6.18",
-        "1.7.25",
-        "1.8.17"
-       ],
-       "url": "https://osv.dev/vulnerability/EEF-CVE-2026-128361",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00815,
-       "epss_percentile": 0.58909
-      },
-      {
-       "id": "EEF-CVE-2026-129344",
-       "aliases": [
-        "CVE-2026-129344",
-        "GHSA-5vmc-qgf8-rw36"
-       ],
-       "cves": [
-        "CVE-2026-129344"
-       ],
-       "published": "2026-11-21T10:59:15Z",
-       "summary": "Client-selected V1 serializer crashes shared broadcast dispatch on binary payloads",
-       "severity": "HIGH",
-       "severity_source": "NVD",
-       "cvss": 8.2,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.5.16",
-        "1.6.18",
-        "1.7.25",
-        "1.8.17"
-       ],
-       "url": "https://osv.dev/vulnerability/EEF-CVE-2026-129344",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00968,
-       "epss_percentile": 0.63619
+       "epss_percentile": 0.64153
       }
      ]
     },
@@ -4923,7 +4876,7 @@
      "key": "hex/phoenix_live_view",
      "name": "phoenix_live_view",
      "label": "LiveView",
-     "popularity": 583812.0,
+     "popularity": 580742.0,
      "popularity_source": "Hex downloads, last week",
      "survey": null,
      "worst_7d": "HIGH",
@@ -4954,7 +4907,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00885,
-       "epss_percentile": 0.61041
+       "epss_percentile": 0.61057
       },
       {
        "id": "EEF-CVE-2026-144882",
@@ -4981,7 +4934,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00676,
-       "epss_percentile": 0.53931
+       "epss_percentile": 0.53944
       },
       {
        "id": "EEF-CVE-2026-147458",
@@ -5008,7 +4961,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00727,
-       "epss_percentile": 0.55908
+       "epss_percentile": 0.55918
       },
       {
        "id": "EEF-CVE-2026-144442",
@@ -5035,7 +4988,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0083,
-       "epss_percentile": 0.59371
+       "epss_percentile": 0.5938
       }
      ]
     },
@@ -5043,7 +4996,7 @@
      "key": "hex/plug",
      "name": "plug",
      "label": "plug",
-     "popularity": 859826.0,
+     "popularity": 859137.0,
      "popularity_source": "Hex downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -5054,7 +5007,7 @@
      "key": "hex/ecto",
      "name": "ecto",
      "label": "ecto",
-     "popularity": 703742.0,
+     "popularity": 705799.0,
      "popularity_source": "Hex downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -5065,7 +5018,7 @@
      "key": "hex/cowboy",
      "name": "cowboy",
      "label": "cowboy",
-     "popularity": 443828.0,
+     "popularity": 446405.0,
      "popularity_source": "Hex downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -5076,7 +5029,7 @@
      "key": "hex/hackney",
      "name": "hackney",
      "label": "hackney",
-     "popularity": 355084.0,
+     "popularity": 356265.0,
      "popularity_source": "Hex downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -5131,7 +5084,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00839,
-       "epss_percentile": 0.59642
+       "epss_percentile": 0.59651
       },
       {
        "id": "BIT-libphp-2026-129538",
@@ -5161,7 +5114,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.12818,
-       "epss_percentile": 0.9649
+       "epss_percentile": 0.96492
       },
       {
        "id": "BIT-libphp-2026-129506",
@@ -5191,7 +5144,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01938,
-       "epss_percentile": 0.81245
+       "epss_percentile": 0.81256
       },
       {
        "id": "BIT-libphp-2026-129501",
@@ -5219,7 +5172,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0065,
-       "epss_percentile": 0.52813
+       "epss_percentile": 0.5282
       },
       {
        "id": "BIT-libphp-2026-129496",
@@ -5249,7 +5202,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.11073,
-       "epss_percentile": 0.96136
+       "epss_percentile": 0.96139
       },
       {
        "id": "BIT-libphp-2026-129481",
@@ -5278,7 +5231,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.08638,
-       "epss_percentile": 0.95349
+       "epss_percentile": 0.95353
       },
       {
        "id": "BIT-libphp-2026-129474",
@@ -5305,7 +5258,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.21169,
-       "epss_percentile": 0.97703
+       "epss_percentile": 0.97705
       },
       {
        "id": "BIT-libphp-2026-129438",
@@ -5332,7 +5285,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00562,
-       "epss_percentile": 0.48231
+       "epss_percentile": 0.4823
       },
       {
        "id": "BIT-libphp-2026-129292",
@@ -5362,7 +5315,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0107,
-       "epss_percentile": 0.66636
+       "epss_percentile": 0.6665
       },
       {
        "id": "BIT-libphp-2026-129291",
@@ -5392,7 +5345,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01879,
-       "epss_percentile": 0.80593
+       "epss_percentile": 0.80605
       },
       {
        "id": "BIT-libphp-2026-129289",
@@ -5422,7 +5375,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.51133,
-       "epss_percentile": 0.98984
+       "epss_percentile": 0.98985
       },
       {
        "id": "BIT-libphp-2026-129182",
@@ -5449,7 +5402,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.2398,
-       "epss_percentile": 0.97941
+       "epss_percentile": 0.97942
       },
       {
        "id": "BIT-libphp-2026-128090",
@@ -5479,7 +5432,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00318,
-       "epss_percentile": 0.26378
+       "epss_percentile": 0.26386
       },
       {
        "id": "BIT-libphp-2026-128064",
@@ -5509,7 +5462,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.003,
-       "epss_percentile": 0.24018
+       "epss_percentile": 0.24025
       },
       {
        "id": "BIT-libphp-2026-127960",
@@ -5539,7 +5492,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00429,
-       "epss_percentile": 0.38866
+       "epss_percentile": 0.38858
       },
       {
        "id": "BIT-libphp-2026-126714",
@@ -5569,7 +5522,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.316,
-       "epss_percentile": 0.9837
+       "epss_percentile": 0.98371
       },
       {
        "id": "BIT-libphp-2026-115560",
@@ -5610,9 +5563,464 @@
      "popularity": 1.0,
      "popularity_source": "fixed weight",
      "survey": 46.4,
-     "worst_7d": "NONE",
+     "worst_7d": "HIGH",
      "worst_30d": "HIGH",
      "vulns": [
+      {
+       "id": "BIT-node-2026-144283",
+       "aliases": [
+        "BIT-node-min-2026-144283",
+        "CVE-2026-144283"
+       ],
+       "cves": [
+        "CVE-2026-144283"
+       ],
+       "published": "2026-12-20T23:58:16Z",
+       "summary": "Node.js is vulnerable to an authorization bypass via HTTPS and HTTP/2 requests dispatched after socket.destroy() in a 'secureConnection' listener",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 5.9,
+       "cvss_source": "NVD",
+       "fixed": [
+        "22.24.0",
+        "24.24.0",
+        "26.15.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-node-2026-144283",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.0045,
+       "epss_percentile": 0.40698
+      },
+      {
+       "id": "BIT-node-2026-144277",
+       "aliases": [
+        "BIT-node-min-2026-144277",
+        "CVE-2026-144277"
+       ],
+       "cves": [
+        "CVE-2026-144277"
+       ],
+       "published": "2026-12-20T23:58:15Z",
+       "summary": "Node.js is vulnerable to TLS hostname verification bypass via resuming a session from a connection that failed checkServerIdentity",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 6.3,
+       "cvss_source": "NVD",
+       "fixed": [
+        "22.24.0",
+        "24.24.0",
+        "26.15.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-node-2026-144277",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00387,
+       "epss_percentile": 0.3465
+      },
+      {
+       "id": "BIT-node-2026-144276",
+       "aliases": [
+        "BIT-node-min-2026-144276",
+        "CVE-2026-144276"
+       ],
+       "cves": [
+        "CVE-2026-144276"
+       ],
+       "published": "2026-12-20T23:58:14Z",
+       "summary": "Node.js is vulnerable to a certificate pinning bypass via http.request() with an https.Agent reusing connections or TLS sessions",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 6.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "22.24.0",
+        "24.24.0",
+        "26.15.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-node-2026-144276",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00451,
+       "epss_percentile": 0.40758
+      },
+      {
+       "id": "BIT-node-2026-144275",
+       "aliases": [
+        "BIT-node-min-2026-144275",
+        "CVE-2026-144275"
+       ],
+       "cves": [
+        "CVE-2026-144275"
+       ],
+       "published": "2026-12-20T23:58:12Z",
+       "summary": "Node.js is vulnerable to proxy credential disclosure via unparsable proxy URLs in ERR_PROXY_INVALID_CONFIG messages",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 6.2,
+       "cvss_source": "NVD",
+       "fixed": [
+        "22.24.0",
+        "24.24.0",
+        "26.15.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-node-2026-144275",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.0039,
+       "epss_percentile": 0.3498
+      },
+      {
+       "id": "BIT-node-2026-143949",
+       "aliases": [
+        "BIT-node-min-2026-143949",
+        "CVE-2026-143949"
+       ],
+       "cves": [
+        "CVE-2026-143949"
+       ],
+       "published": "2026-12-20T23:58:11Z",
+       "summary": "Node.js is vulnerable to a net.Server blockList bypass via transferring the server to a Worker",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 4.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "24.24.0",
+        "26.15.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-node-2026-143949",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00512,
+       "epss_percentile": 0.45193
+      },
+      {
+       "id": "BIT-node-2026-143948",
+       "aliases": [
+        "BIT-node-min-2026-143948",
+        "CVE-2026-143948"
+       ],
+       "cves": [
+        "CVE-2026-143948"
+       ],
+       "published": "2026-12-20T23:58:09Z",
+       "summary": "Node.js is vulnerable to a denial of service via a PEM public key with encryption headers that makes crypto prompt for a pass phrase",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 7.5,
+       "cvss_source": "NVD",
+       "fixed": [
+        "22.24.0",
+        "24.24.0",
+        "26.15.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-node-2026-143948",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00721,
+       "epss_percentile": 0.55713
+      },
+      {
+       "id": "BIT-node-2026-143947",
+       "aliases": [
+        "BIT-node-min-2026-143947",
+        "CVE-2026-143947"
+       ],
+       "cves": [
+        "CVE-2026-143947"
+       ],
+       "published": "2026-12-20T23:58:08Z",
+       "summary": "Node.js is vulnerable to an mTLS authorization bypass via external TLS session cache resumption across SNI contexts",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 6.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "22.24.0",
+        "24.24.0",
+        "26.15.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-node-2026-143947",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00422,
+       "epss_percentile": 0.38229
+      },
+      {
+       "id": "BIT-node-2026-143946",
+       "aliases": [
+        "BIT-node-min-2026-143946",
+        "CVE-2026-143946"
+       ],
+       "cves": [
+        "CVE-2026-143946"
+       ],
+       "published": "2026-12-20T23:58:06Z",
+       "summary": "Node.js is vulnerable to a Permission Model bypass in fs.readFile() and fs.writeFile() via a Buffer path changed between check and use",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 6.3,
+       "cvss_source": "NVD",
+       "fixed": [
+        "26.15.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-node-2026-143946",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.0023,
+       "epss_percentile": 0.14335
+      },
+      {
+       "id": "BIT-node-2026-143943",
+       "aliases": [
+        "BIT-node-min-2026-143943",
+        "CVE-2026-143943"
+       ],
+       "cves": [
+        "CVE-2026-143943"
+       ],
+       "published": "2026-12-20T23:58:05Z",
+       "summary": "Node.js is vulnerable to TLS server identity spoofing via a bracketed IPv6 hostname matched against DNS SANs",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 7.4,
+       "cvss_source": "NVD",
+       "fixed": [
+        "22.24.0",
+        "24.24.0",
+        "26.15.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-node-2026-143943",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00463,
+       "epss_percentile": 0.41713
+      },
+      {
+       "id": "BIT-node-2026-143942",
+       "aliases": [
+        "BIT-node-min-2026-143942",
+        "CVE-2026-143942"
+       ],
+       "cves": [
+        "CVE-2026-143942"
+       ],
+       "published": "2026-12-20T23:58:03Z",
+       "summary": "Node.js is vulnerable to mTLS client identity impersonation via TLS 1.2 renegotiation leaving socket.authorized set",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 7.5,
+       "cvss_source": "NVD",
+       "fixed": [
+        "22.24.0",
+        "24.24.0",
+        "26.15.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-node-2026-143942",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.0053,
+       "epss_percentile": 0.46318
+      },
+      {
+       "id": "BIT-node-2026-143941",
+       "aliases": [
+        "BIT-node-min-2026-143941",
+        "CVE-2026-143941"
+       ],
+       "cves": [
+        "CVE-2026-143941"
+       ],
+       "published": "2026-12-20T23:58:02Z",
+       "summary": "Node.js is vulnerable to a use-after-free in HTTP/2 respondWithFD() via a stream reset during an in-flight file read",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 7.5,
+       "cvss_source": "NVD",
+       "fixed": [
+        "22.24.0",
+        "24.24.0",
+        "26.15.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-node-2026-143941",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00917,
+       "epss_percentile": 0.6202
+      },
+      {
+       "id": "BIT-node-2026-143940",
+       "aliases": [
+        "BIT-node-min-2026-143940",
+        "CVE-2026-143940"
+       ],
+       "cves": [
+        "CVE-2026-143940"
+       ],
+       "published": "2026-12-20T23:58:00Z",
+       "summary": "Node.js is vulnerable to a client certificate revocation bypass via a certificate-less SNI context that sets only crl",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 6.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "22.24.0",
+        "24.24.0",
+        "26.15.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-node-2026-143940",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00422,
+       "epss_percentile": 0.38229
+      },
+      {
+       "id": "BIT-node-2026-143938",
+       "aliases": [
+        "BIT-node-min-2026-143938",
+        "CVE-2026-143938"
+       ],
+       "cves": [
+        "CVE-2026-143938"
+       ],
+       "published": "2026-12-20T23:57:59Z",
+       "summary": "Node.js is vulnerable to a per-host mTLS authorization bypass via an SNI context with an empty ca list falling back to the default CA",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 6.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "22.24.0",
+        "24.24.0",
+        "26.15.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-node-2026-143938",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00397,
+       "epss_percentile": 0.35793
+      },
+      {
+       "id": "BIT-node-2026-143937",
+       "aliases": [
+        "BIT-node-min-2026-143937",
+        "CVE-2026-143937"
+       ],
+       "cves": [
+        "CVE-2026-143937"
+       ],
+       "published": "2026-12-20T23:57:57Z",
+       "summary": "Node.js is vulnerable to a TLS-PSK authentication bypass via session resumption across sockets sharing a SecureContext",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 6.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "22.24.0",
+        "24.24.0",
+        "26.15.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-node-2026-143937",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00397,
+       "epss_percentile": 0.35793
+      },
+      {
+       "id": "BIT-node-2026-143936",
+       "aliases": [
+        "BIT-node-min-2026-143936",
+        "CVE-2026-143936"
+       ],
+       "cves": [
+        "CVE-2026-143936"
+       ],
+       "published": "2026-12-20T23:57:56Z",
+       "summary": "Node.js is vulnerable to HTTP/2 memory exhaustion via inbound DATA that bypasses maxSessionMemory",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 5.9,
+       "cvss_source": "NVD",
+       "fixed": [
+        "24.24.0",
+        "26.15.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-node-2026-143936",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00803,
+       "epss_percentile": 0.58533
+      },
+      {
+       "id": "BIT-node-2026-143884",
+       "aliases": [
+        "BIT-node-min-2026-143884",
+        "CVE-2026-143884"
+       ],
+       "cves": [
+        "CVE-2026-143884"
+       ],
+       "published": "2026-12-20T23:57:54Z",
+       "summary": "Node.js is vulnerable to HTTP/2 session and socket exhaustion via a peer protocol error after GOAWAY",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 5.9,
+       "cvss_source": "NVD",
+       "fixed": [
+        "22.24.0",
+        "24.24.0",
+        "26.15.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-node-2026-143884",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00996,
+       "epss_percentile": 0.64472
+      },
+      {
+       "id": "BIT-node-2026-123873",
+       "aliases": [
+        "BIT-node-min-2026-123873",
+        "CVE-2026-123873"
+       ],
+       "cves": [
+        "CVE-2026-123873"
+       ],
+       "published": "2026-12-20T23:57:47Z",
+       "summary": "Node.js is vulnerable to a Permission Model bypass via v8.setHeapSnapshotNearHeapLimit() writing heap snapshots outside --allow-fs-write",
+       "severity": "LOW",
+       "severity_source": "Bitnami",
+       "cvss": 3.3,
+       "cvss_source": "NVD",
+       "fixed": [
+        "22.24.0",
+        "24.24.0",
+        "26.15.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-node-2026-123873",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00315,
+       "epss_percentile": 0.25995
+      },
       {
        "id": "BIT-node-2026-126051",
        "aliases": [
@@ -5637,7 +6045,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01076,
-       "epss_percentile": 0.66782
+       "epss_percentile": 0.66797
       },
       {
        "id": "BIT-node-2026-123877",
@@ -5664,7 +6072,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00285,
-       "epss_percentile": 0.22065
+       "epss_percentile": 0.22063
       },
       {
        "id": "BIT-node-2026-123875",
@@ -5691,7 +6099,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00575,
-       "epss_percentile": 0.48968
+       "epss_percentile": 0.4897
       },
       {
        "id": "BIT-node-2026-123874",
@@ -5717,7 +6125,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00684,
-       "epss_percentile": 0.54274
+       "epss_percentile": 0.54286
       },
       {
        "id": "BIT-node-2026-123872",
@@ -5744,7 +6152,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00845,
-       "epss_percentile": 0.59821
+       "epss_percentile": 0.59831
       },
       {
        "id": "BIT-node-2026-123871",
@@ -5771,7 +6179,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00384,
-       "epss_percentile": 0.34361
+       "epss_percentile": 0.34355
       },
       {
        "id": "BIT-node-2026-123868",
@@ -5797,7 +6205,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00922,
-       "epss_percentile": 0.62121
+       "epss_percentile": 0.62133
       },
       {
        "id": "BIT-node-2026-123867",
@@ -5824,7 +6232,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00307,
-       "epss_percentile": 0.2489
+       "epss_percentile": 0.24898
       },
       {
        "id": "BIT-node-2026-123866",
@@ -5851,7 +6259,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00593,
-       "epss_percentile": 0.49927
+       "epss_percentile": 0.49932
       },
       {
        "id": "BIT-node-2026-123865",
@@ -5878,7 +6286,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01319,
-       "epss_percentile": 0.72395
+       "epss_percentile": 0.72408
       },
       {
        "id": "BIT-node-2026-123864",
@@ -5905,7 +6313,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00402,
-       "epss_percentile": 0.36342
+       "epss_percentile": 0.36333
       },
       {
        "id": "BIT-node-2026-123863",
@@ -5931,7 +6339,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00567,
-       "epss_percentile": 0.48528
+       "epss_percentile": 0.4853
       },
       {
        "id": "BIT-node-2026-123862",
@@ -5958,7 +6366,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00185,
-       "epss_percentile": 0.08145
+       "epss_percentile": 0.08135
       },
       {
        "id": "BIT-node-2026-123829",
@@ -5985,7 +6393,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00165,
-       "epss_percentile": 0.05675
+       "epss_percentile": 0.05671
       },
       {
        "id": "BIT-node-2026-123828",
@@ -6011,7 +6419,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00757,
-       "epss_percentile": 0.56976
+       "epss_percentile": 0.56988
       }
      ]
     },
@@ -6022,9 +6430,62 @@
      "popularity": 1.0,
      "popularity_source": "fixed weight",
      "survey": null,
-     "worst_7d": "NONE",
+     "worst_7d": "MEDIUM",
      "worst_30d": "MEDIUM",
      "vulns": [
+      {
+       "id": "BIT-libpython-2026-147483",
+       "aliases": [
+        "BIT-python-2026-147483",
+        "BIT-python-min-2026-147483",
+        "CVE-2026-147483"
+       ],
+       "cves": [
+        "CVE-2026-147483"
+       ],
+       "published": "2026-12-20T23:51:17Z",
+       "summary": "http.client accepts responses with conflicting Content-Lengths, enabling response splitting",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 6.9,
+       "cvss_source": "NVD",
+       "fixed": [
+        "3.16.0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-libpython-2026-147483",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00772,
+       "epss_percentile": 0.57527
+      },
+      {
+       "id": "BIT-libpython-2026-124249",
+       "aliases": [
+        "BIT-python-2026-124249",
+        "BIT-python-min-2026-124249",
+        "CVE-2026-124249"
+       ],
+       "cves": [
+        "CVE-2026-124249"
+       ],
+       "published": "2026-12-20T23:51:14Z",
+       "summary": "`http.cookiejar` applies expired `Set-Cookie` to cookie store before policy validation",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 6.3,
+       "cvss_source": "NVD",
+       "fixed": [
+        "3.14.11",
+        "3.15.3"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-libpython-2026-124249",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00306,
+       "epss_percentile": 0.24778
+      },
       {
        "id": "BIT-libpython-2026-107784",
        "aliases": [
@@ -6049,7 +6510,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01198,
-       "epss_percentile": 0.69766
+       "epss_percentile": 0.69781
       },
       {
        "id": "BIT-libpython-2026-19552",
@@ -6073,7 +6534,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00341,
-       "epss_percentile": 0.29232
+       "epss_percentile": 0.29242
       },
       {
        "id": "BIT-libpython-2026-16052",
@@ -6099,7 +6560,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00376,
-       "epss_percentile": 0.33409
+       "epss_percentile": 0.3341
       },
       {
        "id": "BIT-libpython-2026-115791",
@@ -6125,7 +6586,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00161,
-       "epss_percentile": 0.05212
+       "epss_percentile": 0.0521
       },
       {
        "id": "BIT-libpython-2026-115559",
@@ -6151,7 +6612,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00201,
-       "epss_percentile": 0.10175
+       "epss_percentile": 0.10159
       }
      ]
     },
@@ -6162,9 +6623,76 @@
      "popularity": 1.0,
      "popularity_source": "fixed weight",
      "survey": null,
-     "worst_7d": "NONE",
-     "worst_30d": "HIGH",
+     "worst_7d": "CRITICAL",
+     "worst_30d": "CRITICAL",
      "vulns": [
+      {
+       "id": "BIT-java-2026-91403",
+       "aliases": [
+        "BIT-java-min-2026-91403",
+        "BIT-jre-2026-91403",
+        "CVE-2026-91403"
+       ],
+       "cves": [
+        "CVE-2026-91403"
+       ],
+       "published": "2026-12-20T23:53:28Z",
+       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: JSSE).  Supported versions that are affected are Oracle Java SE: 8u511, 8u511-perf, 11.0.33, 17.0.21, 21.0.13, 25.0.5, 27.0.1; Oracle GraalVM for JDK: 17.0.21 and  21.",
+       "severity": "CRITICAL",
+       "severity_source": "Bitnami",
+       "cvss": 9.1,
+       "cvss_source": "NVD",
+       "fixed": [
+        "1.8.513-5-0",
+        "11.0.33-1115-0",
+        "17.0.21-1115-0",
+        "21.0.13-1115-0",
+        "25.0.5-1115-0",
+        "27.0.1-1115-0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-java-2026-91403",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00422,
+       "epss_percentile": 0.38219
+      },
+      {
+       "id": "BIT-java-2026-114820",
+       "aliases": [
+        "BIT-java-min-2026-114820",
+        "BIT-jre-2026-114820",
+        "CVE-2026-114820"
+       ],
+       "cves": [
+        "CVE-2026-114820"
+       ],
+       "published": "2026-12-20T23:51:17Z",
+       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: JSSE).  Supported versions that are affected are Oracle Java SE: 8u511-b32, 8u511-perf-b32, 11.0.33.0.2, 17.0.21.0.2, 21.0.13.0.2, 25.0.5.0.2, 27.0.1.0.2; Oracle Graal",
+       "severity": "CRITICAL",
+       "severity_source": "Bitnami",
+       "cvss": 9.1,
+       "cvss_source": "NVD",
+       "fixed": [
+        "1.8.513-9-0",
+        "11.0.33-1115-0",
+        "11.0.33-37-0",
+        "17.0.21-1115-0",
+        "17.0.21-35-0",
+        "21.0.13-1115-0",
+        "21.0.13-35-0",
+        "25.0.5-1115-0",
+        "25.0.5-35-0",
+        "27.0.1-1115-0",
+        "27.0.1-35-0"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-java-2026-114820",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.0043,
+       "epss_percentile": 0.38962
+      },
       {
        "id": "BIT-java-2026-91487",
        "aliases": [
@@ -6195,7 +6723,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00175,
-       "epss_percentile": 0.06962
+       "epss_percentile": 0.06954
       },
       {
        "id": "BIT-java-2026-91484",
@@ -6222,7 +6750,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00123,
-       "epss_percentile": 0.0213
+       "epss_percentile": 0.02133
       },
       {
        "id": "BIT-java-2026-91464",
@@ -6254,7 +6782,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00337,
-       "epss_percentile": 0.28621
+       "epss_percentile": 0.28629
       },
       {
        "id": "BIT-java-2026-91463",
@@ -6286,7 +6814,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00269,
-       "epss_percentile": 0.19914
+       "epss_percentile": 0.19901
       },
       {
        "id": "BIT-java-2026-91462",
@@ -6318,39 +6846,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0028,
-       "epss_percentile": 0.21463
-      },
-      {
-       "id": "BIT-java-2026-91461",
-       "aliases": [
-        "BIT-java-min-2026-91461",
-        "BIT-jre-2026-91461",
-        "CVE-2026-91461"
-       ],
-       "cves": [
-        "CVE-2026-91461"
-       ],
-       "published": "2026-11-27T05:47:38Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: JSSE).  Supported versions that are affected are Oracle Java SE: 8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27; Oracle GraalVM for JDK: 17.0.20.1 an",
-       "severity": "LOW",
-       "severity_source": "Bitnami",
-       "cvss": 3.7,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511",
-        "11.0.33",
-        "17.0.21",
-        "21.0.13",
-        "25.0.5",
-        "27.0.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-91461",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00195,
-       "epss_percentile": 0.09307
+       "epss_percentile": 0.21458
       },
       {
        "id": "BIT-java-2026-91453",
@@ -6382,7 +6878,39 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00296,
-       "epss_percentile": 0.23487
+       "epss_percentile": 0.23492
+      },
+      {
+       "id": "BIT-java-2026-91461",
+       "aliases": [
+        "BIT-java-min-2026-91461",
+        "BIT-jre-2026-91461",
+        "CVE-2026-91461"
+       ],
+       "cves": [
+        "CVE-2026-91461"
+       ],
+       "published": "2026-11-27T05:47:38Z",
+       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: JSSE).  Supported versions that are affected are Oracle Java SE: 8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27; Oracle GraalVM for JDK: 17.0.20.1 an",
+       "severity": "LOW",
+       "severity_source": "Bitnami",
+       "cvss": 3.7,
+       "cvss_source": "NVD",
+       "fixed": [
+        "1.8.0",
+        "8.0.511",
+        "11.0.33",
+        "17.0.21",
+        "21.0.13",
+        "25.0.5",
+        "27.0.1"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-java-2026-91461",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00195,
+       "epss_percentile": 0.09297
       },
       {
        "id": "BIT-java-2026-91452",
@@ -6414,7 +6942,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00296,
-       "epss_percentile": 0.23486
+       "epss_percentile": 0.23492
       },
       {
        "id": "BIT-java-2026-91451",
@@ -6445,7 +6973,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00296,
-       "epss_percentile": 0.23487
+       "epss_percentile": 0.23491
       },
       {
        "id": "BIT-java-2026-91418",
@@ -6477,7 +7005,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00411,
-       "epss_percentile": 0.37261
+       "epss_percentile": 0.3725
       },
       {
        "id": "BIT-java-2026-91417",
@@ -6504,7 +7032,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00306,
-       "epss_percentile": 0.24825
+       "epss_percentile": 0.24834
       },
       {
        "id": "BIT-java-2026-91415",
@@ -6536,7 +7064,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00249,
-       "epss_percentile": 0.16926
+       "epss_percentile": 0.16918
       },
       {
        "id": "BIT-java-2026-91411",
@@ -6564,7 +7092,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00267,
-       "epss_percentile": 0.19547
+       "epss_percentile": 0.19543
       },
       {
        "id": "BIT-java-2026-91410",
@@ -6595,7 +7123,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00306,
-       "epss_percentile": 0.24825
+       "epss_percentile": 0.24834
       },
       {
        "id": "BIT-java-2026-91409",
@@ -6621,7 +7149,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00379,
-       "epss_percentile": 0.33754
+       "epss_percentile": 0.33752
       },
       {
        "id": "BIT-java-2026-91402",
@@ -6648,7 +7176,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00243,
-       "epss_percentile": 0.16085
+       "epss_percentile": 0.16078
       },
       {
        "id": "BIT-java-2026-91400",
@@ -6680,7 +7208,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00323,
-       "epss_percentile": 0.26975
+       "epss_percentile": 0.26984
       },
       {
        "id": "BIT-java-2026-91398",
@@ -6712,7 +7240,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0024,
-       "epss_percentile": 0.15775
+       "epss_percentile": 0.15769
       },
       {
        "id": "BIT-java-2026-91397",
@@ -6744,7 +7272,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00106,
-       "epss_percentile": 0.01111
+       "epss_percentile": 0.01108
       },
       {
        "id": "BIT-java-2026-91396",
@@ -6772,7 +7300,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00333,
-       "epss_percentile": 0.2815
+       "epss_percentile": 0.28159
       },
       {
        "id": "BIT-java-2026-91395",
@@ -6800,7 +7328,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00253,
-       "epss_percentile": 0.17487
+       "epss_percentile": 0.1748
       },
       {
        "id": "BIT-java-2026-91394",
@@ -6830,7 +7358,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00433,
-       "epss_percentile": 0.39222
+       "epss_percentile": 0.39214
       },
       {
        "id": "BIT-java-2026-91385",
@@ -6857,7 +7385,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00181,
-       "epss_percentile": 0.07679
+       "epss_percentile": 0.0767
       },
       {
        "id": "BIT-java-2026-91382",
@@ -6913,7 +7441,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00239,
-       "epss_percentile": 0.15564
+       "epss_percentile": 0.15557
       },
       {
        "id": "BIT-java-2026-91380",
@@ -6977,7 +7505,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00122,
-       "epss_percentile": 0.02037
+       "epss_percentile": 0.02041
       },
       {
        "id": "BIT-java-2026-91375",
@@ -7009,7 +7537,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00104,
-       "epss_percentile": 0.00989
+       "epss_percentile": 0.00986
       },
       {
        "id": "BIT-java-2026-91374",
@@ -7041,7 +7569,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00175,
-       "epss_percentile": 0.06962
+       "epss_percentile": 0.06954
       },
       {
        "id": "BIT-java-2026-91373",
@@ -7072,7 +7600,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00441,
-       "epss_percentile": 0.39888
+       "epss_percentile": 0.3988
       },
       {
        "id": "BIT-java-2026-91335",
@@ -7104,7 +7632,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00238,
-       "epss_percentile": 0.15504
+       "epss_percentile": 0.15497
       },
       {
        "id": "BIT-java-2026-91334",
@@ -7136,7 +7664,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00208,
-       "epss_percentile": 0.11191
+       "epss_percentile": 0.11185
       },
       {
        "id": "BIT-java-2026-91333",
@@ -7164,7 +7692,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00272,
-       "epss_percentile": 0.20399
+       "epss_percentile": 0.20385
       },
       {
        "id": "BIT-java-2026-91332",
@@ -7196,7 +7724,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00296,
-       "epss_percentile": 0.23486
+       "epss_percentile": 0.23491
       },
       {
        "id": "BIT-java-2026-87367",
@@ -7228,7 +7756,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00257,
-       "epss_percentile": 0.18091
+       "epss_percentile": 0.18078
       },
       {
        "id": "BIT-java-2026-87294",
@@ -7260,7 +7788,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00287,
-       "epss_percentile": 0.2236
+       "epss_percentile": 0.22358
       },
       {
        "id": "BIT-java-2026-87293",
@@ -7287,7 +7815,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00214,
-       "epss_percentile": 0.12087
+       "epss_percentile": 0.12081
       },
       {
        "id": "BIT-java-2026-87292",
@@ -7319,7 +7847,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00244,
-       "epss_percentile": 0.16229
+       "epss_percentile": 0.16223
       },
       {
        "id": "BIT-java-2026-87290",
@@ -7351,7 +7879,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00344,
-       "epss_percentile": 0.2959
+       "epss_percentile": 0.29601
       },
       {
        "id": "BIT-java-2026-87291",
@@ -7379,7 +7907,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00308,
-       "epss_percentile": 0.25042
+       "epss_percentile": 0.25047
       },
       {
        "id": "BIT-java-2026-87255",
@@ -7406,7 +7934,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00308,
-       "epss_percentile": 0.25078
+       "epss_percentile": 0.25085
       },
       {
        "id": "BIT-java-2026-83400",
@@ -7438,7 +7966,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00405,
-       "epss_percentile": 0.36606
+       "epss_percentile": 0.36596
       },
       {
        "id": "BIT-java-2026-83395",
@@ -7470,7 +7998,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00334,
-       "epss_percentile": 0.28368
+       "epss_percentile": 0.28378
       },
       {
        "id": "BIT-java-2026-83387",
@@ -7502,7 +8030,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00344,
-       "epss_percentile": 0.2959
+       "epss_percentile": 0.29601
       },
       {
        "id": "BIT-java-2026-83381",
@@ -7534,7 +8062,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00231,
-       "epss_percentile": 0.14461
+       "epss_percentile": 0.14455
       },
       {
        "id": "BIT-java-2026-83380",
@@ -7566,7 +8094,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00356,
-       "epss_percentile": 0.30996
+       "epss_percentile": 0.31
       },
       {
        "id": "BIT-java-2026-83378",
@@ -7594,7 +8122,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00214,
-       "epss_percentile": 0.12087
+       "epss_percentile": 0.12081
       },
       {
        "id": "BIT-java-2026-83376",
@@ -7626,7 +8154,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00257,
-       "epss_percentile": 0.18091
+       "epss_percentile": 0.18078
       },
       {
        "id": "BIT-java-2026-83374",
@@ -7658,7 +8186,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00295,
-       "epss_percentile": 0.23378
+       "epss_percentile": 0.23383
       },
       {
        "id": "BIT-java-2026-114947",
@@ -7685,7 +8213,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0013,
-       "epss_percentile": 0.02681
+       "epss_percentile": 0.02685
       },
       {
        "id": "BIT-java-2026-114946",
@@ -7717,7 +8245,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00214,
-       "epss_percentile": 0.12087
+       "epss_percentile": 0.1208
       },
       {
        "id": "BIT-java-2026-114945",
@@ -7745,7 +8273,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00214,
-       "epss_percentile": 0.1214
+       "epss_percentile": 0.12134
       },
       {
        "id": "BIT-java-2026-114944",
@@ -7777,7 +8305,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00215,
-       "epss_percentile": 0.12234
+       "epss_percentile": 0.12228
       },
       {
        "id": "BIT-java-2026-114943",
@@ -7809,7 +8337,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00239,
-       "epss_percentile": 0.1565
+       "epss_percentile": 0.15643
       },
       {
        "id": "BIT-java-2026-114942",
@@ -7837,7 +8365,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00215,
-       "epss_percentile": 0.12181
+       "epss_percentile": 0.12175
       },
       {
        "id": "BIT-java-2026-114941",
@@ -7865,7 +8393,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00215,
-       "epss_percentile": 0.12182
+       "epss_percentile": 0.12176
       },
       {
        "id": "BIT-java-2026-114940",
@@ -7897,7 +8425,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0031,
-       "epss_percentile": 0.25289
+       "epss_percentile": 0.25295
       },
       {
        "id": "BIT-java-2026-114939",
@@ -7929,7 +8457,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0031,
-       "epss_percentile": 0.25288
+       "epss_percentile": 0.25295
       },
       {
        "id": "BIT-java-2026-114938",
@@ -7987,7 +8515,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00456,
-       "epss_percentile": 0.41142
+       "epss_percentile": 0.41134
       },
       {
        "id": "BIT-java-2026-101516",
@@ -8019,7 +8547,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00325,
-       "epss_percentile": 0.2717
+       "epss_percentile": 0.27177
       }
      ]
     },
@@ -8059,7 +8587,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01973,
-       "epss_percentile": 0.81582
+       "epss_percentile": 0.81592
       }
      ]
     },
@@ -8081,9 +8609,165 @@
      "popularity": 1.0,
      "popularity_source": "fixed weight",
      "survey": null,
-     "worst_7d": "NONE",
+     "worst_7d": "MEDIUM",
      "worst_30d": "CRITICAL",
      "vulns": [
+      {
+       "id": "BIT-nginx-2026-141138",
+       "aliases": [
+        "BIT-nginx-gateway-2026-141138",
+        "CVE-2026-141138"
+       ],
+       "cves": [
+        "CVE-2026-141138"
+       ],
+       "published": "2026-12-20T23:55:01Z",
+       "summary": "NGINX ngx_http_mp4_module vulnerability",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 4.4,
+       "cvss_source": "NVD",
+       "fixed": [
+        "1.30.9",
+        "1.31.11"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-nginx-2026-141138",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00446,
+       "epss_percentile": 0.40296
+      },
+      {
+       "id": "BIT-nginx-2026-141135",
+       "aliases": [
+        "BIT-nginx-gateway-2026-141135",
+        "CVE-2026-141135"
+       ],
+       "cves": [
+        "CVE-2026-141135"
+       ],
+       "published": "2026-12-20T23:54:59Z",
+       "summary": "NGINX ngx_http_core_module vulnerability",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 5.3,
+       "cvss_source": "NVD",
+       "fixed": [
+        "1.30.9",
+        "1.31.11"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-nginx-2026-141135",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00821,
+       "epss_percentile": 0.59124
+      },
+      {
+       "id": "BIT-nginx-2026-141133",
+       "aliases": [
+        "BIT-nginx-gateway-2026-141133",
+        "CVE-2026-141133"
+       ],
+       "cves": [
+        "CVE-2026-141133"
+       ],
+       "published": "2026-12-20T23:54:58Z",
+       "summary": "NGINX ngx_http_core_module vulnerability",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 5.3,
+       "cvss_source": "NVD",
+       "fixed": [
+        "1.30.9",
+        "1.31.11"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-nginx-2026-141133",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.0159,
+       "epss_percentile": 0.77011
+      },
+      {
+       "id": "BIT-nginx-2026-141132",
+       "aliases": [
+        "BIT-nginx-gateway-2026-141132",
+        "CVE-2026-141132"
+       ],
+       "cves": [
+        "CVE-2026-141132"
+       ],
+       "published": "2026-12-20T23:54:57Z",
+       "summary": "NGINX ngx_http_core_module vulnerability",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 5.3,
+       "cvss_source": "NVD",
+       "fixed": [
+        "1.30.9",
+        "1.31.11"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-nginx-2026-141132",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.0129,
+       "epss_percentile": 0.71827
+      },
+      {
+       "id": "BIT-nginx-2026-141128",
+       "aliases": [
+        "BIT-nginx-gateway-2026-141128",
+        "CVE-2026-141128"
+       ],
+       "cves": [
+        "CVE-2026-141128"
+       ],
+       "published": "2026-12-20T23:54:55Z",
+       "summary": "NGINX ngx_http_core_module vulnerability",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 6.5,
+       "cvss_source": "NVD",
+       "fixed": [
+        "1.30.9",
+        "1.31.11"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-nginx-2026-141128",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.01147,
+       "epss_percentile": 0.68496
+      },
+      {
+       "id": "BIT-nginx-2026-137663",
+       "aliases": [
+        "BIT-nginx-gateway-2026-137663",
+        "CVE-2026-137663"
+       ],
+       "cves": [
+        "CVE-2026-137663"
+       ],
+       "published": "2026-12-20T23:54:54Z",
+       "summary": "NGINX ngx_http_core_module vulnerability",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 5.3,
+       "cvss_source": "NVD",
+       "fixed": [
+        "1.30.9",
+        "1.31.11"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-nginx-2026-137663",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.01297,
+       "epss_percentile": 0.71968
+      },
       {
        "id": "BIT-nginx-2026-132779",
        "aliases": [
@@ -8109,7 +8793,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0061,
-       "epss_percentile": 0.50824
+       "epss_percentile": 0.50827
       },
       {
        "id": "BIT-nginx-2026-123634",
@@ -8135,7 +8819,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.18333,
-       "epss_percentile": 0.97369
+       "epss_percentile": 0.97371
       },
       {
        "id": "BIT-nginx-2026-123633",
@@ -8162,7 +8846,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.24259,
-       "epss_percentile": 0.97961
+       "epss_percentile": 0.97962
       },
       {
        "id": "BIT-nginx-2026-123007",
@@ -8188,8 +8872,8 @@
        "malicious": false,
        "kev": false,
        "kev_date_added": null,
-       "epss": 0.4884,
-       "epss_percentile": 0.98934
+       "epss": 0.9065,
+       "epss_percentile": 0.99807
       },
       {
        "id": "BIT-nginx-2026-121810",
@@ -8215,7 +8899,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.17334,
-       "epss_percentile": 0.97259
+       "epss_percentile": 0.97261
       },
       {
        "id": "BIT-nginx-2026-120993",
@@ -8240,7 +8924,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.01988,
-       "epss_percentile": 0.81731
+       "epss_percentile": 0.81742
       },
       {
        "id": "BIT-nginx-2026-120967",
@@ -8266,7 +8950,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00466,
-       "epss_percentile": 0.41925
+       "epss_percentile": 0.41921
       },
       {
        "id": "BIT-nginx-2026-113425",
@@ -8292,7 +8976,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.14872,
-       "epss_percentile": 0.9687
+       "epss_percentile": 0.96872
       }
      ]
     },
@@ -8306,6 +8990,342 @@
      "worst_7d": "CRITICAL",
      "worst_30d": "CRITICAL",
      "vulns": [
+      {
+       "id": "BIT-apache-2026-58577",
+       "aliases": [
+        "CVE-2026-58577"
+       ],
+       "cves": [
+        "CVE-2026-58577"
+       ],
+       "published": "2026-12-20T23:41:57Z",
+       "summary": "Apache HTTP Server: mod_http2 Use-After-Free in nghttp2 user_data",
+       "severity": "LOW",
+       "severity_source": "Bitnami",
+       "cvss": 3.7,
+       "cvss_source": "NVD",
+       "fixed": [
+        "2.4.72"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-apache-2026-58577",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00572,
+       "epss_percentile": 0.48791
+      },
+      {
+       "id": "BIT-apache-2026-141404",
+       "aliases": [
+        "CVE-2026-141404"
+       ],
+       "cves": [
+        "CVE-2026-141404"
+       ],
+       "published": "2026-12-20T23:41:07Z",
+       "summary": "Apache HTTP Server: mod_http2 assertion in stream setup",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 7.5,
+       "cvss_source": "NVD",
+       "fixed": [
+        "2.4.72"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-apache-2026-141404",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.0109,
+       "epss_percentile": 0.67149
+      },
+      {
+       "id": "BIT-apache-2026-140065",
+       "aliases": [
+        "CVE-2026-140065"
+       ],
+       "cves": [
+        "CVE-2026-140065"
+       ],
+       "published": "2026-12-20T23:41:06Z",
+       "summary": "Apache HTTP Server: mod_ssl per-directory SSLVerifyDepth bypass",
+       "severity": "LOW",
+       "severity_source": "Bitnami",
+       "cvss": 3.1,
+       "cvss_source": "NVD",
+       "fixed": [
+        "2.4.72"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-apache-2026-140065",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00293,
+       "epss_percentile": 0.23102
+      },
+      {
+       "id": "BIT-apache-2026-138785",
+       "aliases": [
+        "CVE-2026-138785"
+       ],
+       "cves": [
+        "CVE-2026-138785"
+       ],
+       "published": "2026-12-20T23:41:04Z",
+       "summary": "Apache HTTP Server: mod_http2 race condition in allocator",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 5.9,
+       "cvss_source": "NVD",
+       "fixed": [
+        "2.4.72"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-apache-2026-138785",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00596,
+       "epss_percentile": 0.50065
+      },
+      {
+       "id": "BIT-apache-2026-138782",
+       "aliases": [
+        "CVE-2026-138782"
+       ],
+       "cves": [
+        "CVE-2026-138782"
+       ],
+       "published": "2026-12-20T23:41:03Z",
+       "summary": "Apache HTTP Server: mod_http2 method pseudo-header NULL pointer dereference",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 7.5,
+       "cvss_source": "NVD",
+       "fixed": [
+        "2.4.72"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-apache-2026-138782",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00846,
+       "epss_percentile": 0.59893
+      },
+      {
+       "id": "BIT-apache-2026-137884",
+       "aliases": [
+        "CVE-2026-137884"
+       ],
+       "cves": [
+        "CVE-2026-137884"
+       ],
+       "published": "2026-12-20T23:41:01Z",
+       "summary": "Apache HTTP Server: mod_http2 mmap() use-after-free",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 5.9,
+       "cvss_source": "NVD",
+       "fixed": [
+        "2.4.72"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-apache-2026-137884",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.009,
+       "epss_percentile": 0.61504
+      },
+      {
+       "id": "BIT-apache-2026-137827",
+       "aliases": [
+        "CVE-2026-137827"
+       ],
+       "cves": [
+        "CVE-2026-137827"
+       ],
+       "published": "2026-12-20T23:41:00Z",
+       "summary": "Apache HTTP Server: mod_http2 RCE via host name lookups",
+       "severity": "CRITICAL",
+       "severity_source": "Bitnami",
+       "cvss": 9.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "2.4.72"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-apache-2026-137827",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.0294,
+       "epss_percentile": 0.87854
+      },
+      {
+       "id": "BIT-apache-2026-136280",
+       "aliases": [
+        "CVE-2026-136280"
+       ],
+       "cves": [
+        "CVE-2026-136280"
+       ],
+       "published": "2026-12-20T23:40:58Z",
+       "summary": "Apache HTTP Server: event MPM defer_linger_chain UAF",
+       "severity": "LOW",
+       "severity_source": "Bitnami",
+       "cvss": 3.7,
+       "cvss_source": "NVD",
+       "fixed": [
+        "2.4.72"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-apache-2026-136280",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00632,
+       "epss_percentile": 0.51913
+      },
+      {
+       "id": "BIT-apache-2026-135118",
+       "aliases": [
+        "CVE-2026-135118"
+       ],
+       "cves": [
+        "CVE-2026-135118"
+       ],
+       "published": "2026-12-20T23:40:57Z",
+       "summary": "Apache HTTP Server: mod_authnz_ldap incorrect authorization with \"AuthLDAPCompareDNOnServer  ON\" and \"Require ldap-dn\"",
+       "severity": "LOW",
+       "severity_source": "Bitnami",
+       "cvss": 3.7,
+       "cvss_source": "NVD",
+       "fixed": [
+        "2.4.72"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-apache-2026-135118",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.01254,
+       "epss_percentile": 0.71077
+      },
+      {
+       "id": "BIT-apache-2026-130902",
+       "aliases": [
+        "CVE-2026-130902"
+       ],
+       "cves": [
+        "CVE-2026-130902"
+       ],
+       "published": "2026-12-20T23:40:55Z",
+       "summary": "Apache HTTP Server: htcacheclean escalation of privileges",
+       "severity": "LOW",
+       "severity_source": "Bitnami",
+       "cvss": 2.5,
+       "cvss_source": "NVD",
+       "fixed": [
+        "2.4.72"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-apache-2026-130902",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00573,
+       "epss_percentile": 0.48868
+      },
+      {
+       "id": "BIT-apache-2026-130807",
+       "aliases": [
+        "CVE-2026-130807"
+       ],
+       "cves": [
+        "CVE-2026-130807"
+       ],
+       "published": "2026-12-20T23:40:54Z",
+       "summary": "Apache HTTP Server: mod_ssl UAF in connection shutdown with HTTP/2",
+       "severity": "CRITICAL",
+       "severity_source": "Bitnami",
+       "cvss": 9.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "2.4.72"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-apache-2026-130807",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.01548,
+       "epss_percentile": 0.76424
+      },
+      {
+       "id": "BIT-apache-2026-128881",
+       "aliases": [
+        "CVE-2026-128881"
+       ],
+       "cves": [
+        "CVE-2026-128881"
+       ],
+       "published": "2026-12-20T23:40:52Z",
+       "summary": "Apache HTTP Server: mod_authn_socache race conditions",
+       "severity": "LOW",
+       "severity_source": "Bitnami",
+       "cvss": 3.7,
+       "cvss_source": "NVD",
+       "fixed": [
+        "2.4.72"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-apache-2026-128881",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.01447,
+       "epss_percentile": 0.74771
+      },
+      {
+       "id": "BIT-apache-2026-121991",
+       "aliases": [
+        "CVE-2026-121991"
+       ],
+       "cves": [
+        "CVE-2026-121991"
+       ],
+       "published": "2026-12-20T23:40:51Z",
+       "summary": "Apache HTTP Server: mod_ssl: use after free affecting ssl_callback_SSLVerify with per-directory SSLVerifyClient",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 5.3,
+       "cvss_source": "NVD",
+       "fixed": [
+        "2.4.72"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-apache-2026-121991",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00931,
+       "epss_percentile": 0.6246
+      },
+      {
+       "id": "BIT-apache-2026-106165",
+       "aliases": [
+        "CVE-2026-106165"
+       ],
+       "cves": [
+        "CVE-2026-106165"
+       ],
+       "published": "2026-12-20T23:40:47Z",
+       "summary": "Apache HTTP Server: mod_ssl HTTP/2 per-location authentication bypass",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 5.9,
+       "cvss_source": "NVD",
+       "fixed": [
+        "2.4.72"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-apache-2026-106165",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00618,
+       "epss_percentile": 0.51211
+      },
       {
        "id": "BIT-apache-2026-109163",
        "aliases": [
@@ -8328,7 +9348,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00468,
-       "epss_percentile": 0.42057
+       "epss_percentile": 0.42053
       },
       {
        "id": "BIT-apache-2026-106023",
@@ -8352,7 +9372,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.16834,
-       "epss_percentile": 0.97199
+       "epss_percentile": 0.97202
       },
       {
        "id": "BIT-apache-2024-38474",
@@ -8376,7 +9396,7 @@
        "kev": true,
        "kev_date_added": "2026-12-16",
        "epss": 0.04449,
-       "epss_percentile": 0.91877
+       "epss_percentile": 0.91883
       }
      ]
     },
@@ -8414,7 +9434,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00132,
-       "epss_percentile": 0.02811
+       "epss_percentile": 0.02814
       },
       {
        "id": "BIT-tomcat-2026-25854",
@@ -8441,7 +9461,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00648,
-       "epss_percentile": 0.5271
+       "epss_percentile": 0.52716
       },
       {
        "id": "BIT-tomcat-2026-24880",
@@ -8468,7 +9488,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00777,
-       "epss_percentile": 0.57664
+       "epss_percentile": 0.57677
       },
       {
        "id": "BIT-tomcat-2026-121649",
@@ -8494,7 +9514,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00311,
-       "epss_percentile": 0.25397
+       "epss_percentile": 0.25405
       },
       {
        "id": "BIT-tomcat-2026-118436",
@@ -8520,7 +9540,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00376,
-       "epss_percentile": 0.33346
+       "epss_percentile": 0.33345
       },
       {
        "id": "BIT-tomcat-2026-118233",
@@ -8546,7 +9566,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0039,
-       "epss_percentile": 0.35014
+       "epss_percentile": 0.35011
       },
       {
        "id": "BIT-tomcat-2026-118028",
@@ -8599,7 +9619,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0039,
-       "epss_percentile": 0.35014
+       "epss_percentile": 0.35011
       },
       {
        "id": "BIT-tomcat-2026-116600",
@@ -8625,7 +9645,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00412,
-       "epss_percentile": 0.37353
+       "epss_percentile": 0.37343
       },
       {
        "id": "BIT-tomcat-2026-116561",
@@ -8651,7 +9671,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00625,
-       "epss_percentile": 0.51589
+       "epss_percentile": 0.51594
       },
       {
        "id": "BIT-tomcat-2026-106012",
@@ -8677,7 +9697,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00232,
-       "epss_percentile": 0.14566
+       "epss_percentile": 0.1456
       },
       {
        "id": "BIT-tomcat-2024-21733",
@@ -8703,7 +9723,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.14286,
-       "epss_percentile": 0.9678
+       "epss_percentile": 0.96783
       },
       {
        "id": "BIT-tomcat-2026-87022",
@@ -8730,7 +9750,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0052,
-       "epss_percentile": 0.45685
+       "epss_percentile": 0.45684
       },
       {
        "id": "BIT-tomcat-2026-75973",
@@ -8757,7 +9777,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00518,
-       "epss_percentile": 0.45531
+       "epss_percentile": 0.4553
       },
       {
        "id": "BIT-tomcat-2026-133325",
@@ -8783,7 +9803,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0064,
-       "epss_percentile": 0.52306
+       "epss_percentile": 0.52311
       },
       {
        "id": "BIT-tomcat-2026-117517",
@@ -8809,7 +9829,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00307,
-       "epss_percentile": 0.24863
+       "epss_percentile": 0.24871
       },
       {
        "id": "BIT-tomcat-2023-45648",
@@ -8836,7 +9856,7 @@
        "kev": true,
        "kev_date_added": "2026-12-16",
        "epss": 0.27812,
-       "epss_percentile": 0.98182
+       "epss_percentile": 0.98183
       }
      ]
     },
@@ -8904,7 +9924,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00635,
-       "epss_percentile": 0.52066
+       "epss_percentile": 0.52073
       },
       {
        "id": "BIT-postgresql-2026-18447",
@@ -8932,7 +9952,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00572,
-       "epss_percentile": 0.48779
+       "epss_percentile": 0.48781
       },
       {
        "id": "BIT-postgresql-2026-16240",
@@ -8960,7 +9980,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00256,
-       "epss_percentile": 0.17963
+       "epss_percentile": 0.17953
       },
       {
        "id": "BIT-postgresql-2026-16237",
@@ -8988,7 +10008,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00251,
-       "epss_percentile": 0.17164
+       "epss_percentile": 0.17156
       },
       {
        "id": "BIT-postgresql-2026-14661",
@@ -9016,7 +10036,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00412,
-       "epss_percentile": 0.37317
+       "epss_percentile": 0.37307
       },
       {
        "id": "BIT-postgresql-2026-120154",
@@ -9044,7 +10064,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00285,
-       "epss_percentile": 0.22094
+       "epss_percentile": 0.22092
       },
       {
        "id": "BIT-postgresql-2026-120153",
@@ -9072,7 +10092,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00436,
-       "epss_percentile": 0.39485
+       "epss_percentile": 0.39477
       },
       {
        "id": "BIT-postgresql-2026-120152",
@@ -9098,7 +10118,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00264,
-       "epss_percentile": 0.191
+       "epss_percentile": 0.19095
       },
       {
        "id": "BIT-postgresql-2026-120151",
@@ -9126,7 +10146,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00572,
-       "epss_percentile": 0.48779
+       "epss_percentile": 0.48781
       },
       {
        "id": "BIT-postgresql-2026-120150",
@@ -9182,7 +10202,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00556,
-       "epss_percentile": 0.47871
+       "epss_percentile": 0.47872
       },
       {
        "id": "BIT-postgresql-2026-120148",
@@ -9210,7 +10230,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0044,
-       "epss_percentile": 0.39809
+       "epss_percentile": 0.39801
       },
       {
        "id": "BIT-postgresql-2026-120147",
@@ -9238,7 +10258,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00555,
-       "epss_percentile": 0.47823
+       "epss_percentile": 0.47824
       },
       {
        "id": "BIT-postgresql-2026-120146",
@@ -9266,7 +10286,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00211,
-       "epss_percentile": 0.11655
+       "epss_percentile": 0.11648
       },
       {
        "id": "BIT-postgresql-2026-120145",
@@ -9294,7 +10314,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.005,
-       "epss_percentile": 0.44366
+       "epss_percentile": 0.44359
       },
       {
        "id": "BIT-postgresql-2026-120144",
@@ -9318,7 +10338,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00572,
-       "epss_percentile": 0.48779
+       "epss_percentile": 0.48782
       },
       {
        "id": "BIT-postgresql-2026-120143",
@@ -9346,7 +10366,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0052,
-       "epss_percentile": 0.45716
+       "epss_percentile": 0.45715
       },
       {
        "id": "BIT-postgresql-2026-120142",
@@ -9399,7 +10419,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00572,
-       "epss_percentile": 0.48779
+       "epss_percentile": 0.48781
       },
       {
        "id": "BIT-postgresql-2026-120139",
@@ -9427,7 +10447,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00572,
-       "epss_percentile": 0.48779
+       "epss_percentile": 0.48782
       },
       {
        "id": "BIT-postgresql-2026-116336",
@@ -9508,7 +10528,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00347,
-       "epss_percentile": 0.29988
+       "epss_percentile": 0.29997
       },
       {
        "id": "BIT-postgresql-2026-116332",
@@ -9564,7 +10584,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00736,
-       "epss_percentile": 0.56267
+       "epss_percentile": 0.5628
       },
       {
        "id": "BIT-postgresql-2026-116330",
@@ -9592,7 +10612,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00456,
-       "epss_percentile": 0.41161
+       "epss_percentile": 0.41152
       },
       {
        "id": "BIT-postgresql-2026-116328",
@@ -9642,7 +10662,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00572,
-       "epss_percentile": 0.48778
+       "epss_percentile": 0.4878
       },
       {
        "id": "BIT-postgresql-2026-116327",
@@ -9670,7 +10690,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00274,
-       "epss_percentile": 0.2065
+       "epss_percentile": 0.20642
       },
       {
        "id": "BIT-postgresql-2026-116326",
@@ -9698,7 +10718,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00504,
-       "epss_percentile": 0.44668
+       "epss_percentile": 0.44662
       },
       {
        "id": "BIT-postgresql-2026-116325",
@@ -9723,7 +10743,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00291,
-       "epss_percentile": 0.22872
+       "epss_percentile": 0.22873
       },
       {
        "id": "BIT-postgresql-2026-116323",
@@ -9751,7 +10771,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00467,
-       "epss_percentile": 0.41959
+       "epss_percentile": 0.41955
       },
       {
        "id": "BIT-postgresql-2026-116322",
@@ -9775,7 +10795,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00358,
-       "epss_percentile": 0.31213
+       "epss_percentile": 0.31218
       },
       {
        "id": "BIT-postgresql-2026-116321",
@@ -9803,7 +10823,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00305,
-       "epss_percentile": 0.24693
+       "epss_percentile": 0.24704
       },
       {
        "id": "BIT-postgresql-2026-116320",
@@ -9831,7 +10851,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00467,
-       "epss_percentile": 0.4196
+       "epss_percentile": 0.41955
       },
       {
        "id": "BIT-postgresql-2026-116319",
@@ -9911,7 +10931,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00416,
-       "epss_percentile": 0.3769
+       "epss_percentile": 0.3768
       },
       {
        "id": "BIT-postgresql-2026-116316",
@@ -9939,7 +10959,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00422,
-       "epss_percentile": 0.38283
+       "epss_percentile": 0.38272
       },
       {
        "id": "BIT-postgresql-2026-116315",
@@ -9995,7 +11015,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00487,
-       "epss_percentile": 0.4347
+       "epss_percentile": 0.43463
       },
       {
        "id": "BIT-postgresql-2026-116313",
@@ -10019,7 +11039,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0044,
-       "epss_percentile": 0.39807
+       "epss_percentile": 0.39799
       },
       {
        "id": "BIT-postgresql-2026-116312",
@@ -10046,7 +11066,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00254,
-       "epss_percentile": 0.17649
+       "epss_percentile": 0.17642
       },
       {
        "id": "BIT-postgresql-2026-116311",
@@ -10074,7 +11094,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00233,
-       "epss_percentile": 0.14769
+       "epss_percentile": 0.14765
       },
       {
        "id": "BIT-postgresql-2026-116310",
@@ -10099,7 +11119,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00298,
-       "epss_percentile": 0.23787
+       "epss_percentile": 0.23794
       },
       {
        "id": "BIT-postgresql-2026-116309",
@@ -10127,7 +11147,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00532,
-       "epss_percentile": 0.46462
+       "epss_percentile": 0.46464
       },
       {
        "id": "BIT-postgresql-2026-116308",
@@ -10155,7 +11175,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00298,
-       "epss_percentile": 0.23788
+       "epss_percentile": 0.23794
       },
       {
        "id": "BIT-postgresql-2026-116307",
@@ -10183,7 +11203,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0052,
-       "epss_percentile": 0.45716
+       "epss_percentile": 0.45715
       },
       {
        "id": "BIT-postgresql-2026-116306",
@@ -10211,7 +11231,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00532,
-       "epss_percentile": 0.46464
+       "epss_percentile": 0.46463
       },
       {
        "id": "BIT-postgresql-2026-116304",
@@ -10267,7 +11287,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.00237,
-       "epss_percentile": 0.15348
+       "epss_percentile": 0.15343
       }
      ]
     },
@@ -10300,9 +11320,34 @@
      "popularity": 1.0,
      "popularity_source": "fixed weight",
      "survey": null,
-     "worst_7d": "NONE",
+     "worst_7d": "HIGH",
      "worst_30d": "HIGH",
      "vulns": [
+      {
+       "id": "BIT-mongodb-2026-120803",
+       "aliases": [
+        "CVE-2026-120803"
+       ],
+       "cves": [
+        "CVE-2026-120803"
+       ],
+       "published": "2026-12-20T23:54:09Z",
+       "summary": "MongoDB SBE $locf Window Accumulator Use-After-Free Enables Heap OOB Read and Server Crash",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 7.1,
+       "cvss_source": "NVD",
+       "fixed": [
+        "8.3.16",
+        "9.0.7"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-mongodb-2026-120803",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00508,
+       "epss_percentile": 0.44938
+      },
       {
        "id": "BIT-mongodb-2026-104004",
        "aliases": [
@@ -10327,7 +11372,7 @@
        "kev": false,
        "kev_date_added": null,
        "epss": 0.0024,
-       "epss_percentile": 0.15785
+       "epss_percentile": 0.15779
       }
      ]
     }

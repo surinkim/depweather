@@ -1,13 +1,13 @@
-# depweather forecast, 2026-12-20
+# depweather forecast, 2026-12-21
 
-Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-20T21:37:16Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
+Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-21T15:10:02Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
 
 ## Numbers
 
-- Popular packages with a new advisory this week: 7 of 149
+- Popular packages with a new advisory this week: 12 of 149
 - Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 37
-- New CVEs in NVD today (UTC): 493
-- CVEs published in 2026-12 so far: 15,217 (same month last year: 5,491)
+- New CVEs in NVD today (UTC): 141
+- CVEs published in 2026-12 so far: 15,379 (same month last year: 5,491)
 
 ## By ecosystem
 
@@ -18,8 +18,13 @@ Vulnerabilities published in the last 7 days for 149 popular open-source package
 
 ### Runtimes & servers
 
-- **Apache httpd (apache)**: 1 advisory, worst actively exploited (CISA KEV); fixed in 2.4.60. Example: [BIT-apache-2024-38474](https://osv.dev/vulnerability/BIT-apache-2024-38474) Apache HTTP Server weakness with encoded question marks in backreferences
+- **Apache httpd (apache)**: 15 advisories, worst actively exploited (CISA KEV); fixed in 2.4.72, 2.4.60. Example: [BIT-apache-2024-38474](https://osv.dev/vulnerability/BIT-apache-2024-38474) Apache HTTP Server weakness with encoded question marks in backreferences
 - **Tomcat**: 1 advisory, worst actively exploited (CISA KEV); fixed in 8.5.94, 9.0.81, 10.1.14. Example: [BIT-tomcat-2023-45648](https://osv.dev/vulnerability/BIT-tomcat-2023-45648) Apache Tomcat: Trailer header parsing too lenient
+- **Java (OpenJDK) (java)**: 2 advisories, worst critical; fixed in 1.8.513-5-0, 11.0.33-1115-0, 17.0.21-1115-0, 21.0.13-1115-0 and more. Example: [BIT-java-2026-91403](https://osv.dev/vulnerability/BIT-java-2026-91403) Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: JSSE).  Supported versions that are affected are Oracle Java SE: 8u511, 8u511-perf, 11.0.33, 17.0.21, 21.0.13, 25.0.5, 27.0.1; Oracle GraalVM for JDK: 17.0.21 and  21.
+- **Node.js (node)**: 17 advisories, worst high; fixed in 22.24.0, 24.24.0, 26.15.0. Example: [BIT-node-2026-143948](https://osv.dev/vulnerability/BIT-node-2026-143948) Node.js is vulnerable to a denial of service via a PEM public key with encryption headers that makes crypto prompt for a pass phrase
+- **MongoDB**: 1 advisory, worst high; fixed in 8.3.16, 9.0.7. Example: [BIT-mongodb-2026-120803](https://osv.dev/vulnerability/BIT-mongodb-2026-120803) MongoDB SBE $locf Window Accumulator Use-After-Free Enables Heap OOB Read and Server Crash
+- **nginx**: 6 advisories, worst medium; fixed in 1.30.9, 1.31.11. Example: [BIT-nginx-2026-141138](https://osv.dev/vulnerability/BIT-nginx-2026-141138) NGINX ngx_http_mp4_module vulnerability
+- **Python**: 2 advisories, worst medium; fixed in 3.16.0, 3.14.11, 3.15.3. Example: [BIT-libpython-2026-147483](https://osv.dev/vulnerability/BIT-libpython-2026-147483) http.client accepts responses with conflicting Content-Lengths, enabling response splitting
 
 ### Maven
 
