@@ -1,13 +1,13 @@
 # depweather forecast, 2026-12-22
 
-Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-22T00:36:34Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
+Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-22T13:56:38Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
 
 ## Numbers
 
-- Popular packages with a new advisory this week: 13 of 149
+- Popular packages with a new advisory this week: 16 of 149
 - Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 37
-- New CVEs in NVD today (UTC): 5
-- CVEs published in 2026-12 so far: 15,909 (same month last year: 5,491)
+- New CVEs in NVD today (UTC): 240
+- CVEs published in 2026-12 so far: 16,144 (same month last year: 5,491)
 
 ## By ecosystem
 
@@ -40,11 +40,13 @@ Vulnerabilities published in the last 7 days for 149 popular open-source package
 
 ### Hex
 
-- **LiveView (phoenix_live_view)**: 3 advisories, worst high; fixed in 1.0.22, 1.1.36, 1.2.17. Example: [EEF-CVE-2026-134907](https://osv.dev/vulnerability/EEF-CVE-2026-134907) phoenix_live_view: quadratic upload entry registration in Phoenix.LiveView.UploadConfig allows CPU and memory exhaustion
+- **hackney**: 3 advisories, worst high; fixed in 4.14.0. Example: [EEF-CVE-2026-147783](https://osv.dev/vulnerability/EEF-CVE-2026-147783) WebSocket message size limit bypass via empty fragments in hackney
+- **LiveView (phoenix_live_view)**: 1 advisory, worst high; fixed in 1.0.22, 1.1.36, 1.2.17. Example: [EEF-CVE-2026-134907](https://osv.dev/vulnerability/EEF-CVE-2026-134907) phoenix_live_view: quadratic upload entry registration in Phoenix.LiveView.UploadConfig allows CPU and memory exhaustion
+- **plug**: 1 advisory, worst low or unrated; fixed in 1.21.0. Example: [EEF-CVE-2026-155471](https://osv.dev/vulnerability/EEF-CVE-2026-155471) Uploaded files can be read by every local user (Plug.Upload temporary directory)
 
 ### PyPI
 
-No new advisories for the tracked packages.
+- **pillow**: 1 advisory, worst medium. Example: [GHSA-rr9w-vmjp-9cg9](https://osv.dev/vulnerability/GHSA-rr9w-vmjp-9cg9) Pillow: ImageMath integer division and modulo can trigger a hardware exception
 
 ### NuGet
 

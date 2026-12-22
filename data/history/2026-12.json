@@ -121,11 +121,17 @@
    "packages": {
     "crates/serde_json": {
      "u": 3
+    },
+    "pypi/transformers": {
+     "h": 1
     }
    },
    "ecosystems": {
     "crates": {
      "u": 3
+    },
+    "pypi": {
+     "h": 1
     }
    }
   },
@@ -367,6 +373,28 @@
    "ecosystems": {
     "go": {
      "h": 1
+    }
+   }
+  },
+  "2026-12-22": {
+   "packages": {
+    "hex/hackney": {
+     "h": 3
+    },
+    "hex/plug": {
+     "l": 1
+    },
+    "pypi/pillow": {
+     "m": 1
+    }
+   },
+   "ecosystems": {
+    "hex": {
+     "h": 3,
+     "l": 1
+    },
+    "pypi": {
+     "m": 1
     }
    }
   }
