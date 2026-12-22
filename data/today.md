@@ -1,13 +1,13 @@
 # depweather forecast, 2026-12-22
 
-Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-22T13:56:38Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
+Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-22T23:07:39Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
 
 ## Numbers
 
-- Popular packages with a new advisory this week: 16 of 149
-- Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 37
-- New CVEs in NVD today (UTC): 240
-- CVEs published in 2026-12 so far: 16,144 (same month last year: 5,491)
+- Popular packages with a new advisory this week: 19 of 149
+- Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 39
+- New CVEs in NVD today (UTC): 1272
+- CVEs published in 2026-12 so far: 17,175 (same month last year: 5,491)
 
 ## By ecosystem
 
@@ -15,6 +15,8 @@ Vulnerabilities published in the last 7 days for 149 popular open-source package
 
 - **Next.js (next)**: 1 advisory, worst actively exploited (CISA KEV); fixed in 13.5.9, 14.2.25, 15.2.3, 12.3.5. Example: [GHSA-f82v-jwr5-mffw](https://osv.dev/vulnerability/GHSA-f82v-jwr5-mffw) Authorization Bypass in Next.js Middleware
 - **vite**: 1 advisory, worst actively exploited (CISA KEV); fixed in 8.3.7, 8.2.5, 8.1.7, 7.3.8 and more. Example: [GHSA-p4f5-76q4-ffq7](https://osv.dev/vulnerability/GHSA-p4f5-76q4-ffq7) Vite: Network-exposed development server permits remote code execution
+- **axios**: 1 advisory, worst high; fixed in 1.21.0. Example: [GHSA-6746-99mh-37fc](https://osv.dev/vulnerability/GHSA-6746-99mh-37fc) axios: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup
+- **Hono**: 1 advisory, worst low or unrated; fixed in 4.13.26. Example: [GHSA-fchq-xxfc-3c5m](https://osv.dev/vulnerability/GHSA-fchq-xxfc-3c5m) Hono: AWS Lambda adapters put the `Host` header into the request URL without a check, leading to path confusion behind an Application Load Balancer
 
 ### Runtimes & servers
 
@@ -33,6 +35,7 @@ Vulnerabilities published in the last 7 days for 149 popular open-source package
 ### Packagist
 
 - **Drupal core (drupal/core)**: 1 advisory, worst actively exploited (CISA KEV); fixed in 10.6.24, 11.4.15, 11.5.1, 12.0.1. Example: [DRUPAL-CORE-2026-020](https://osv.dev/vulnerability/DRUPAL-CORE-2026-020) The Drupal core JSON:API module generates an API server that implements the JSON:API specification, allowing Drupal data to be accessed over web services.
+- **Guzzle (guzzlehttp/guzzle)**: 1 advisory, worst medium; fixed in 8.5.5. Example: [GHSA-2g6w-c7gx-fxj8](https://osv.dev/vulnerability/GHSA-2g6w-c7gx-fxj8) Guzzle: Reparsed URI string can bypass host-based checks
 
 ### Go
 
@@ -40,9 +43,9 @@ Vulnerabilities published in the last 7 days for 149 popular open-source package
 
 ### Hex
 
+- **plug**: 3 advisories, worst high; fixed in 1.20.5, 1.21.0. Example: [EEF-CVE-2026-135639](https://osv.dev/vulnerability/EEF-CVE-2026-135639) Unlimited number of header lines per multipart part in Plug.Parsers.MULTIPART allows memory exhaustion
 - **hackney**: 3 advisories, worst high; fixed in 4.14.0. Example: [EEF-CVE-2026-147783](https://osv.dev/vulnerability/EEF-CVE-2026-147783) WebSocket message size limit bypass via empty fragments in hackney
 - **LiveView (phoenix_live_view)**: 1 advisory, worst high; fixed in 1.0.22, 1.1.36, 1.2.17. Example: [EEF-CVE-2026-134907](https://osv.dev/vulnerability/EEF-CVE-2026-134907) phoenix_live_view: quadratic upload entry registration in Phoenix.LiveView.UploadConfig allows CPU and memory exhaustion
-- **plug**: 1 advisory, worst low or unrated; fixed in 1.21.0. Example: [EEF-CVE-2026-155471](https://osv.dev/vulnerability/EEF-CVE-2026-155471) Uploaded files can be read by every local user (Plug.Upload temporary directory)
 
 ### PyPI
 
@@ -62,6 +65,8 @@ No new advisories for the tracked packages.
 
 ## Added to CISA KEV this week (all vendors)
 
+- 2026-12-22: CVE-2026-138442, ServiceNow ServiceNow AI Platform: ServiceNow AI Platform Unsafe Reflection Vulnerability
+- 2026-12-22: CVE-2026-145459, Apple iOS and iPadOS: Apple iOS and iPadOS SQL Injection Vulnerability
 - 2026-12-18: CVE-2026-152070, Acronis Acronis Backup: Acronis Backup Improper Authorization Vulnerability
 - 2026-12-18: CVE-2026-152079, Acronis Acronis Backup: Acronis Backup OS Command Injection Vulnerability
 - 2026-12-18: CVE-2026-146888, Mitel MiCollab: Mitel MiCollab OS Command Injection Vulnerability

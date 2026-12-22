@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T13:56:38Z",
+ "generated_at": "2026-12-22T23:07:39Z",
  "window_days": 30,
  "survey": {
   "name": "Stack Overflow Developer Survey 2026",
@@ -57,12 +57,12 @@
   }
  },
  "summary": {
-  "today_cves": 240,
+  "today_cves": 1272,
   "month": "2026-12",
-  "month_cves": 16144,
+  "month_cves": 17175,
   "month_cves_last_year": 5491,
-  "kev_new_7d": 37,
-  "affected_packages_7d": 16,
+  "kev_new_7d": 39,
+  "affected_packages_7d": 19,
   "tracked_packages": 149
  },
  "monthly": [
@@ -120,11 +120,25 @@
   },
   {
    "month": "2026-12",
-   "count": 16144
+   "count": 17175
   }
  ],
  "monthly_is_stale": false,
  "kev_recent": [
+  {
+   "cve": "CVE-2026-138442",
+   "vendor": "ServiceNow",
+   "product": "ServiceNow AI Platform",
+   "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+   "date_added": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-145459",
+   "vendor": "Apple",
+   "product": "iOS and iPadOS",
+   "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+   "date_added": "2026-12-22"
+  },
   {
    "cve": "CVE-2026-152070",
    "vendor": "Acronis",
@@ -583,9 +597,34 @@
      "popularity": 125368829.0,
      "popularity_source": "npm downloads, last week",
      "survey": 2.8,
-     "worst_7d": "NONE",
-     "worst_30d": "NONE",
-     "vulns": []
+     "worst_7d": "LOW",
+     "worst_30d": "LOW",
+     "vulns": [
+      {
+       "id": "GHSA-fchq-xxfc-3c5m",
+       "aliases": [
+        "CVE-2026-154431"
+       ],
+       "cves": [
+        "CVE-2026-154431"
+       ],
+       "published": "2026-12-22T18:47:27Z",
+       "summary": "Hono: AWS Lambda adapters put the `Host` header into the request URL without a check, leading to path confusion behind an Application Load Balancer",
+       "severity": "LOW",
+       "severity_source": "GitHub Advisory",
+       "cvss": 3.7,
+       "cvss_source": "advisory",
+       "fixed": [
+        "4.13.26"
+       ],
+       "url": "https://osv.dev/vulnerability/GHSA-fchq-xxfc-3c5m",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00729,
+       "epss_percentile": 0.55994
+      }
+     ]
     },
     {
      "key": "npm/axios",
@@ -594,9 +633,34 @@
      "popularity": 152631067.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
-     "worst_7d": "NONE",
-     "worst_30d": "NONE",
-     "vulns": []
+     "worst_7d": "HIGH",
+     "worst_30d": "HIGH",
+     "vulns": [
+      {
+       "id": "GHSA-6746-99mh-37fc",
+       "aliases": [
+        "CVE-2026-139876"
+       ],
+       "cves": [
+        "CVE-2026-139876"
+       ],
+       "published": "2026-12-22T18:38:17Z",
+       "summary": "axios: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup",
+       "severity": "HIGH",
+       "severity_source": "GitHub Advisory",
+       "cvss": 5.9,
+       "cvss_source": "NVD",
+       "fixed": [
+        "1.21.0"
+       ],
+       "url": "https://osv.dev/vulnerability/GHSA-6746-99mh-37fc",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00533,
+       "epss_percentile": 0.46489
+      }
+     ]
     },
     {
      "key": "npm/lodash",
@@ -2834,7 +2898,7 @@
      "key": "crates/axum",
      "name": "axum",
      "label": "axum",
-     "popularity": 215235923.0,
+     "popularity": 216131149.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": 3.6,
      "worst_7d": "NONE",
@@ -2845,7 +2909,7 @@
      "key": "crates/deno",
      "name": "deno",
      "label": "Deno",
-     "popularity": 2112.0,
+     "popularity": 2134.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": 4.0,
      "worst_7d": "NONE",
@@ -2856,7 +2920,7 @@
      "key": "crates/tokio",
      "name": "tokio",
      "label": "tokio",
-     "popularity": 395666448.0,
+     "popularity": 397364907.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2867,7 +2931,7 @@
      "key": "crates/hyper",
      "name": "hyper",
      "label": "hyper",
-     "popularity": 367230191.0,
+     "popularity": 368715308.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2878,7 +2942,7 @@
      "key": "crates/reqwest",
      "name": "reqwest",
      "label": "reqwest",
-     "popularity": 336026350.0,
+     "popularity": 337367227.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2889,7 +2953,7 @@
      "key": "crates/h2",
      "name": "h2",
      "label": "h2",
-     "popularity": 280954123.0,
+     "popularity": 281966689.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2900,7 +2964,7 @@
      "key": "crates/rustls",
      "name": "rustls",
      "label": "rustls",
-     "popularity": 362916306.0,
+     "popularity": 364440670.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2911,7 +2975,7 @@
      "key": "crates/openssl",
      "name": "openssl",
      "label": "openssl",
-     "popularity": 102604440.0,
+     "popularity": 102940902.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2922,7 +2986,7 @@
      "key": "crates/ring",
      "name": "ring",
      "label": "ring",
-     "popularity": 306946362.0,
+     "popularity": 308352338.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2933,7 +2997,7 @@
      "key": "crates/serde_json",
      "name": "serde_json",
      "label": "serde_json",
-     "popularity": 562154563.0,
+     "popularity": 564671860.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3005,7 +3069,7 @@
      "key": "crates/regex",
      "name": "regex",
      "label": "regex",
-     "popularity": 418637588.0,
+     "popularity": 420378174.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3016,7 +3080,7 @@
      "key": "crates/url",
      "name": "url",
      "label": "url",
-     "popularity": 350638049.0,
+     "popularity": 352182195.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3027,7 +3091,7 @@
      "key": "crates/sqlx",
      "name": "sqlx",
      "label": "sqlx",
-     "popularity": 74627548.0,
+     "popularity": 74935887.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3038,7 +3102,7 @@
      "key": "crates/zip",
      "name": "zip",
      "label": "zip",
-     "popularity": 134614474.0,
+     "popularity": 135191970.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3059,7 +3123,7 @@
      "key": "packagist/laravel/framework",
      "name": "laravel/framework",
      "label": "Laravel",
-     "popularity": 33653013.0,
+     "popularity": 34601109.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": 7.6,
      "worst_7d": "NONE",
@@ -3619,7 +3683,7 @@
      "key": "packagist/symfony/http-kernel",
      "name": "symfony/http-kernel",
      "label": "Symfony",
-     "popularity": 41439486.0,
+     "popularity": 42938041.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": 4.0,
      "worst_7d": "NONE",
@@ -3980,7 +4044,7 @@
      "key": "packagist/drupal/core",
      "name": "drupal/core",
      "label": "Drupal core",
-     "popularity": 2042805.0,
+     "popularity": 2086342.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": 2.0,
      "worst_7d": "MEDIUM",
@@ -4078,18 +4142,43 @@
      "key": "packagist/guzzlehttp/guzzle",
      "name": "guzzlehttp/guzzle",
      "label": "Guzzle",
-     "popularity": 45827304.0,
+     "popularity": 46935121.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
-     "worst_7d": "NONE",
-     "worst_30d": "NONE",
-     "vulns": []
+     "worst_7d": "MEDIUM",
+     "worst_30d": "MEDIUM",
+     "vulns": [
+      {
+       "id": "GHSA-2g6w-c7gx-fxj8",
+       "aliases": [
+        "CVE-2026-147643"
+       ],
+       "cves": [
+        "CVE-2026-147643"
+       ],
+       "published": "2026-12-22T18:45:01Z",
+       "summary": "Guzzle: Reparsed URI string can bypass host-based checks",
+       "severity": "MEDIUM",
+       "severity_source": "GitHub Advisory",
+       "cvss": 5.4,
+       "cvss_source": "advisory",
+       "fixed": [
+        "8.5.5"
+       ],
+       "url": "https://osv.dev/vulnerability/GHSA-2g6w-c7gx-fxj8",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00313,
+       "epss_percentile": 0.25672
+      }
+     ]
     },
     {
      "key": "packagist/guzzlehttp/psr7",
      "name": "guzzlehttp/psr7",
      "label": "guzzle/psr7",
-     "popularity": 47219840.0,
+     "popularity": 48076126.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4100,7 +4189,7 @@
      "key": "packagist/monolog/monolog",
      "name": "monolog/monolog",
      "label": "Monolog",
-     "popularity": 43297942.0,
+     "popularity": 43807512.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4111,7 +4200,7 @@
      "key": "packagist/twig/twig",
      "name": "twig/twig",
      "label": "Twig",
-     "popularity": 16742580.0,
+     "popularity": 17299439.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4122,7 +4211,7 @@
      "key": "packagist/phpunit/phpunit",
      "name": "phpunit/phpunit",
      "label": "PHPUnit",
-     "popularity": 39595654.0,
+     "popularity": 40967353.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4133,7 +4222,7 @@
      "key": "packagist/league/flysystem",
      "name": "league/flysystem",
      "label": "Flysystem",
-     "popularity": 36638360.0,
+     "popularity": 37867851.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4144,7 +4233,7 @@
      "key": "packagist/league/commonmark",
      "name": "league/commonmark",
      "label": "CommonMark",
-     "popularity": 34673422.0,
+     "popularity": 34943320.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4155,7 +4244,7 @@
      "key": "packagist/nesbot/carbon",
      "name": "nesbot/carbon",
      "label": "Carbon",
-     "popularity": 36747717.0,
+     "popularity": 37062428.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4226,7 +4315,7 @@
      "key": "packagist/firebase/php-jwt",
      "name": "firebase/php-jwt",
      "label": "php-jwt",
-     "popularity": 29709076.0,
+     "popularity": 30445434.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4237,7 +4326,7 @@
      "key": "packagist/phpseclib/phpseclib",
      "name": "phpseclib/phpseclib",
      "label": "phpseclib",
-     "popularity": 25856831.0,
+     "popularity": 26863304.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4678,7 +4767,7 @@
      "key": "rubygems/rails",
      "name": "rails",
      "label": "Ruby on Rails",
-     "popularity": 835857316.0,
+     "popularity": 836125581.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": 5.7,
      "worst_7d": "NONE",
@@ -4689,7 +4778,7 @@
      "key": "rubygems/rack",
      "name": "rack",
      "label": "rack",
-     "popularity": 1420713202.0,
+     "popularity": 1421114667.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4830,7 +4919,7 @@
      "key": "rubygems/nokogiri",
      "name": "nokogiri",
      "label": "nokogiri",
-     "popularity": 1327695898.0,
+     "popularity": 1328068219.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4841,7 +4930,7 @@
      "key": "rubygems/puma",
      "name": "puma",
      "label": "puma",
-     "popularity": 649497719.0,
+     "popularity": 649802286.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4852,7 +4941,7 @@
      "key": "rubygems/devise",
      "name": "devise",
      "label": "devise",
-     "popularity": 312202299.0,
+     "popularity": 312299684.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4863,7 +4952,7 @@
      "key": "rubygems/sidekiq",
      "name": "sidekiq",
      "label": "sidekiq",
-     "popularity": 357054998.0,
+     "popularity": 357168547.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4874,7 +4963,7 @@
      "key": "rubygems/faraday",
      "name": "faraday",
      "label": "faraday",
-     "popularity": 1327858028.0,
+     "popularity": 1328206623.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4885,7 +4974,7 @@
      "key": "rubygems/net-imap",
      "name": "net-imap",
      "label": "net-imap",
-     "popularity": 423979385.0,
+     "popularity": 424233025.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -5069,9 +5158,59 @@
      "popularity": 834242.0,
      "popularity_source": "Hex downloads, last week",
      "survey": null,
-     "worst_7d": "LOW",
-     "worst_30d": "LOW",
+     "worst_7d": "HIGH",
+     "worst_30d": "HIGH",
      "vulns": [
+      {
+       "id": "EEF-CVE-2026-135639",
+       "aliases": [
+        "CVE-2026-135639",
+        "GHSA-6r8m-cqfq-8qpg"
+       ],
+       "cves": [
+        "CVE-2026-135639"
+       ],
+       "published": "2026-12-22T13:49:31Z",
+       "summary": "Unlimited number of header lines per multipart part in Plug.Parsers.MULTIPART allows memory exhaustion",
+       "severity": "HIGH",
+       "severity_source": "NVD",
+       "cvss": 8.7,
+       "cvss_source": "NVD",
+       "fixed": [
+        "1.20.5"
+       ],
+       "url": "https://osv.dev/vulnerability/EEF-CVE-2026-135639",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": null,
+       "epss_percentile": null
+      },
+      {
+       "id": "EEF-CVE-2026-130409",
+       "aliases": [
+        "CVE-2026-130409",
+        "GHSA-5jv6-8w5h-28gw"
+       ],
+       "cves": [
+        "CVE-2026-130409"
+       ],
+       "published": "2026-12-22T13:48:21Z",
+       "summary": "Memory exhaustion from deeply nested parameter keys in Plug.Conn.Query",
+       "severity": "HIGH",
+       "severity_source": "NVD",
+       "cvss": 8.7,
+       "cvss_source": "NVD",
+       "fixed": [
+        "1.20.5"
+       ],
+       "url": "https://osv.dev/vulnerability/EEF-CVE-2026-130409",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": null,
+       "epss_percentile": null
+      },
       {
        "id": "EEF-CVE-2026-155471",
        "aliases": [
@@ -6607,7 +6746,8 @@
        "aliases": [
         "BIT-python-2026-147483",
         "BIT-python-min-2026-147483",
-        "CVE-2026-147483"
+        "CVE-2026-147483",
+        "PSF-2026-54"
        ],
        "cves": [
         "CVE-2026-147483"
@@ -6633,7 +6773,8 @@
        "aliases": [
         "BIT-python-2026-124249",
         "BIT-python-min-2026-124249",
-        "CVE-2026-124249"
+        "CVE-2026-124249",
+        "PSF-2026-53"
        ],
        "cves": [
         "CVE-2026-124249"
@@ -6660,7 +6801,8 @@
        "aliases": [
         "BIT-python-2026-107784",
         "BIT-python-min-2026-107784",
-        "CVE-2026-107784"
+        "CVE-2026-107784",
+        "PSF-2026-49"
        ],
        "cves": [
         "CVE-2026-107784"
@@ -6686,7 +6828,8 @@
        "aliases": [
         "BIT-python-2026-19552",
         "BIT-python-min-2026-19552",
-        "CVE-2026-19552"
+        "CVE-2026-19552",
+        "PSF-2026-56"
        ],
        "cves": [
         "CVE-2026-19552"
@@ -6710,7 +6853,8 @@
        "aliases": [
         "BIT-python-2026-16052",
         "BIT-python-min-2026-16052",
-        "CVE-2026-16052"
+        "CVE-2026-16052",
+        "PSF-2026-55"
        ],
        "cves": [
         "CVE-2026-16052"
@@ -6736,7 +6880,8 @@
        "aliases": [
         "BIT-python-2026-115791",
         "BIT-python-min-2026-115791",
-        "CVE-2026-115791"
+        "CVE-2026-115791",
+        "PSF-2026-51"
        ],
        "cves": [
         "CVE-2026-115791"
@@ -6762,7 +6907,8 @@
        "aliases": [
         "BIT-python-2026-115559",
         "BIT-python-min-2026-115559",
-        "CVE-2026-115559"
+        "CVE-2026-115559",
+        "PSF-2026-50"
        ],
        "cves": [
         "CVE-2026-115559"

@@ -382,7 +382,17 @@
      "h": 3
     },
     "hex/plug": {
+     "h": 2,
      "l": 1
+    },
+    "npm/axios": {
+     "h": 1
+    },
+    "npm/hono": {
+     "l": 1
+    },
+    "packagist/guzzlehttp/guzzle": {
+     "m": 1
     },
     "pypi/pillow": {
      "m": 1
@@ -390,8 +400,15 @@
    },
    "ecosystems": {
     "hex": {
-     "h": 3,
+     "h": 5,
      "l": 1
+    },
+    "npm": {
+     "h": 1,
+     "l": 1
+    },
+    "packagist": {
+     "m": 1
     },
     "pypi": {
      "m": 1
