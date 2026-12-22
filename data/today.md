@@ -1,13 +1,13 @@
-# depweather forecast, 2026-12-21
+# depweather forecast, 2026-12-22
 
-Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-21T15:10:02Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
+Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-22T00:36:34Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
 
 ## Numbers
 
-- Popular packages with a new advisory this week: 12 of 149
+- Popular packages with a new advisory this week: 13 of 149
 - Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 37
-- New CVEs in NVD today (UTC): 141
-- CVEs published in 2026-12 so far: 15,379 (same month last year: 5,491)
+- New CVEs in NVD today (UTC): 5
+- CVEs published in 2026-12 so far: 15,909 (same month last year: 5,491)
 
 ## By ecosystem
 
@@ -34,6 +34,10 @@ Vulnerabilities published in the last 7 days for 149 popular open-source package
 
 - **Drupal core (drupal/core)**: 1 advisory, worst actively exploited (CISA KEV); fixed in 10.6.24, 11.4.15, 11.5.1, 12.0.1. Example: [DRUPAL-CORE-2026-020](https://osv.dev/vulnerability/DRUPAL-CORE-2026-020) The Drupal core JSON:API module generates an API server that implements the JSON:API specification, allowing Drupal data to be accessed over web services.
 
+### Go
+
+- **Docker (moby) (github.com/docker/docker)**: 1 advisory, worst high. Example: [GHSA-7cfq-22r6-qp73](https://osv.dev/vulnerability/GHSA-7cfq-22r6-qp73) Docker Engine insecure-registry fallback via malicious DNS responses
+
 ### Hex
 
 - **LiveView (phoenix_live_view)**: 3 advisories, worst high; fixed in 1.0.22, 1.1.36, 1.2.17. Example: [EEF-CVE-2026-134907](https://osv.dev/vulnerability/EEF-CVE-2026-134907) phoenix_live_view: quadratic upload entry registration in Phoenix.LiveView.UploadConfig allows CPU and memory exhaustion
@@ -47,10 +51,6 @@ No new advisories for the tracked packages.
 No new advisories for the tracked packages.
 
 ### crates.io
-
-No new advisories for the tracked packages.
-
-### Go
 
 No new advisories for the tracked packages.
 

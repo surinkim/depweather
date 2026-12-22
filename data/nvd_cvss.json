@@ -1314,6 +1314,11 @@
   "severity": "MEDIUM",
   "checked": "2026-12-03"
  },
+ "CVE-2026-92543": {
+  "cvss": 7.6,
+  "severity": "HIGH",
+  "checked": "2026-12-22"
+ },
  "CVE-2026-95517": {
   "cvss": 9.1,
   "severity": "CRITICAL",

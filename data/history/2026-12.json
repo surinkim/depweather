@@ -357,6 +357,18 @@
      "l": 7
     }
    }
+  },
+  "2026-12-21": {
+   "packages": {
+    "go/github.com/docker/docker": {
+     "h": 1
+    }
+   },
+   "ecosystems": {
+    "go": {
+     "h": 1
+    }
+   }
   }
  }
 }
