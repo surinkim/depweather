@@ -33,6 +33,9 @@
   },
   "2026-12-02": {
    "packages": {
+    "maven/org.springframework.boot:spring-boot": {
+     "c": 1
+    },
     "npm/tar": {
      "h": 18,
      "m": 1
@@ -47,6 +50,9 @@
     }
    },
    "ecosystems": {
+    "maven": {
+     "c": 1
+    },
     "npm": {
      "h": 18,
      "m": 1
