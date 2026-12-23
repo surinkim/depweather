@@ -1,21 +1,15 @@
 # depweather forecast, 2026-12-23
 
-Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-23T13:43:31Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
+Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-23T22:56:56Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
 
 ## Numbers
 
 - Popular packages with a new advisory this week: 15 of 149
-- Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 37
-- New CVEs in NVD today (UTC): 280
-- CVEs published in 2026-12 so far: 17,543 (same month last year: 5,491)
+- Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 41
+- New CVEs in NVD today (UTC): 669
+- CVEs published in 2026-12 so far: 17,932 (same month last year: 5,491)
 
 ## By ecosystem
-
-### npm
-
-- **vite**: 1 advisory, worst actively exploited (CISA KEV); fixed in 8.3.7, 8.2.5, 8.1.7, 7.3.8 and more. Example: [GHSA-p4f5-76q4-ffq7](https://osv.dev/vulnerability/GHSA-p4f5-76q4-ffq7) Vite: Network-exposed development server permits remote code execution
-- **axios**: 1 advisory, worst high; fixed in 1.21.0. Example: [GHSA-6746-99mh-37fc](https://osv.dev/vulnerability/GHSA-6746-99mh-37fc) axios: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup
-- **Hono**: 1 advisory, worst low or unrated; fixed in 4.13.26. Example: [GHSA-fchq-xxfc-3c5m](https://osv.dev/vulnerability/GHSA-fchq-xxfc-3c5m) Hono: AWS Lambda adapters put the `Host` header into the request URL without a check, leading to path confusion behind an Application Load Balancer
 
 ### Packagist
 
@@ -24,12 +18,18 @@ Vulnerabilities published in the last 7 days for 149 popular open-source package
 
 ### Runtimes & servers
 
+- **Node.js (node)**: 18 advisories, worst critical; fixed in 26.15.1, 22.24.0, 24.24.0, 26.15.0. Example: [BIT-node-2026-143945](https://osv.dev/vulnerability/BIT-node-2026-143945) Node.js is vulnerable to remote code execution via memory corruption in JSON.parse() of malformed nested input
+- **Tomcat**: 17 advisories, worst critical; fixed in 9.0.125, 10.1.63, 11.0.30, 9.0.45. Example: [BIT-tomcat-2026-94232](https://osv.dev/vulnerability/BIT-tomcat-2026-94232) Apache Tomcat: Absolute domain name bypass of strict SNI validation
 - **Apache httpd (apache)**: 14 advisories, worst critical; fixed in 2.4.72. Example: [BIT-apache-2026-137827](https://osv.dev/vulnerability/BIT-apache-2026-137827) Apache HTTP Server: mod_http2 RCE via host name lookups
+- **MongoDB**: 8 advisories, worst critical; fixed in 7.0.48, 8.0.37, 8.3.16, 9.0.7. Example: [BIT-mongodb-2026-120808](https://osv.dev/vulnerability/BIT-mongodb-2026-120808) Certificate Validation Bypass via IPv6 trust-result skip in macOS TLS client
 - **Java (OpenJDK) (java)**: 2 advisories, worst critical; fixed in 1.8.513-5-0, 11.0.33-1115-0, 17.0.21-1115-0, 21.0.13-1115-0 and more. Example: [BIT-java-2026-91403](https://osv.dev/vulnerability/BIT-java-2026-91403) Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: JSSE).  Supported versions that are affected are Oracle Java SE: 8u511, 8u511-perf, 11.0.33, 17.0.21, 21.0.13, 25.0.5, 27.0.1; Oracle GraalVM for JDK: 17.0.21 and  21.
-- **Node.js (node)**: 17 advisories, worst high; fixed in 22.24.0, 24.24.0, 26.15.0. Example: [BIT-node-2026-143948](https://osv.dev/vulnerability/BIT-node-2026-143948) Node.js is vulnerable to a denial of service via a PEM public key with encryption headers that makes crypto prompt for a pass phrase
-- **MongoDB**: 1 advisory, worst high; fixed in 8.3.16, 9.0.7. Example: [BIT-mongodb-2026-120803](https://osv.dev/vulnerability/BIT-mongodb-2026-120803) MongoDB SBE $locf Window Accumulator Use-After-Free Enables Heap OOB Read and Server Crash
 - **nginx**: 6 advisories, worst medium; fixed in 1.30.9, 1.31.11. Example: [BIT-nginx-2026-141138](https://osv.dev/vulnerability/BIT-nginx-2026-141138) NGINX ngx_http_mp4_module vulnerability
 - **Python**: 2 advisories, worst medium; fixed in 3.16.0, 3.14.11, 3.15.3. Example: [BIT-libpython-2026-147483](https://osv.dev/vulnerability/BIT-libpython-2026-147483) http.client accepts responses with conflicting Content-Lengths, enabling response splitting
+
+### npm
+
+- **axios**: 1 advisory, worst high; fixed in 1.21.0. Example: [GHSA-6746-99mh-37fc](https://osv.dev/vulnerability/GHSA-6746-99mh-37fc) axios: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup
+- **Hono**: 1 advisory, worst low or unrated; fixed in 4.13.26. Example: [GHSA-fchq-xxfc-3c5m](https://osv.dev/vulnerability/GHSA-fchq-xxfc-3c5m) Hono: AWS Lambda adapters put the `Host` header into the request URL without a check, leading to path confusion behind an Application Load Balancer
 
 ### Go
 
@@ -62,6 +62,10 @@ No new advisories for the tracked packages.
 
 ## Added to CISA KEV this week (all vendors)
 
+- 2026-12-23: CVE-2026-156442, Quantum CatDV: Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability
+- 2026-12-23: CVE-2026-156441, Quantum CatDV: Quantum CatDV Server Missing Authentication for Critical Function Vulnerability
+- 2026-12-23: CVE-2026-125615, Six Apart Movable Type: Six Apart Movable Type OS Command Injection Vulnerability
+- 2026-12-23: CVE-2026-144980, Six Apart Movable Type: Six Apart Movable Type Observable Discrepancy Vulnerability
 - 2026-12-22: CVE-2026-138442, ServiceNow ServiceNow AI Platform: ServiceNow AI Platform Unsafe Reflection Vulnerability
 - 2026-12-22: CVE-2026-145459, Apple iOS and iPadOS: Apple iOS and iPadOS SQL Injection Vulnerability
 - 2026-12-18: CVE-2026-152070, Acronis Acronis Backup: Acronis Backup Improper Authorization Vulnerability

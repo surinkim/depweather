@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T13:43:31Z",
+ "generated_at": "2026-12-23T22:56:56Z",
  "window_days": 30,
  "survey": {
   "name": "Stack Overflow Developer Survey 2026",
@@ -57,11 +57,11 @@
   }
  },
  "summary": {
-  "today_cves": 280,
+  "today_cves": 669,
   "month": "2026-12",
-  "month_cves": 17543,
+  "month_cves": 17932,
   "month_cves_last_year": 5491,
-  "kev_new_7d": 37,
+  "kev_new_7d": 41,
   "affected_packages_7d": 15,
   "tracked_packages": 149
  },
@@ -120,11 +120,39 @@
   },
   {
    "month": "2026-12",
-   "count": 17543
+   "count": 17932
   }
  ],
  "monthly_is_stale": false,
  "kev_recent": [
+  {
+   "cve": "CVE-2026-156442",
+   "vendor": "Quantum",
+   "product": "CatDV",
+   "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+   "date_added": "2026-12-23"
+  },
+  {
+   "cve": "CVE-2026-156441",
+   "vendor": "Quantum",
+   "product": "CatDV",
+   "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+   "date_added": "2026-12-23"
+  },
+  {
+   "cve": "CVE-2026-125615",
+   "vendor": "Six Apart",
+   "product": "Movable Type",
+   "name": "Six Apart Movable Type OS Command Injection Vulnerability",
+   "date_added": "2026-12-23"
+  },
+  {
+   "cve": "CVE-2026-144980",
+   "vendor": "Six Apart",
+   "product": "Movable Type",
+   "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+   "date_added": "2026-12-23"
+  },
   {
    "cve": "CVE-2026-138442",
    "vendor": "ServiceNow",
@@ -645,6 +673,31 @@
        "kev_date_added": null,
        "epss": 0.00533,
        "epss_percentile": 0.46575
+      },
+      {
+       "id": "GHSA-26pv-57r2-4g6r",
+       "aliases": [
+        "CVE-2026-144616"
+       ],
+       "cves": [
+        "CVE-2026-144616"
+       ],
+       "published": "2026-12-04T03:30:59Z",
+       "summary": "Axios: allowAbsoluteUrls bypass can redirect requests from a slash-only baseURL",
+       "severity": "MEDIUM",
+       "severity_source": "GitHub Advisory",
+       "cvss": 5.9,
+       "cvss_source": "advisory",
+       "fixed": [
+        "0.36.0",
+        "1.22.0"
+       ],
+       "url": "https://osv.dev/vulnerability/GHSA-26pv-57r2-4g6r",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00858,
+       "epss_percentile": 0.60384
       }
      ]
     },
@@ -666,7 +719,7 @@
      "popularity": 322923788.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
-     "worst_7d": "CRITICAL",
+     "worst_7d": "NONE",
      "worst_30d": "CRITICAL",
      "vulns": [
       {
@@ -2910,7 +2963,7 @@
      "key": "crates/axum",
      "name": "axum",
      "label": "axum",
-     "popularity": 216718735.0,
+     "popularity": 217583763.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": 3.6,
      "worst_7d": "NONE",
@@ -2921,7 +2974,7 @@
      "key": "crates/deno",
      "name": "deno",
      "label": "Deno",
-     "popularity": 2145.0,
+     "popularity": 2177.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": 4.0,
      "worst_7d": "NONE",
@@ -2932,7 +2985,7 @@
      "key": "crates/tokio",
      "name": "tokio",
      "label": "tokio",
-     "popularity": 398529937.0,
+     "popularity": 400195881.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2943,7 +2996,7 @@
      "key": "crates/hyper",
      "name": "hyper",
      "label": "hyper",
-     "popularity": 369626187.0,
+     "popularity": 371059825.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2954,7 +3007,7 @@
      "key": "crates/reqwest",
      "name": "reqwest",
      "label": "reqwest",
-     "popularity": 338018851.0,
+     "popularity": 339305380.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2965,7 +3018,7 @@
      "key": "crates/h2",
      "name": "h2",
      "label": "h2",
-     "popularity": 282154548.0,
+     "popularity": 283110131.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2976,7 +3029,7 @@
      "key": "crates/rustls",
      "name": "rustls",
      "label": "rustls",
-     "popularity": 365519269.0,
+     "popularity": 367011853.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2987,7 +3040,7 @@
      "key": "crates/openssl",
      "name": "openssl",
      "label": "openssl",
-     "popularity": 102857229.0,
+     "popularity": 103174772.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2998,7 +3051,7 @@
      "key": "crates/ring",
      "name": "ring",
      "label": "ring",
-     "popularity": 309779376.0,
+     "popularity": 311150027.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3009,7 +3062,7 @@
      "key": "crates/serde_json",
      "name": "serde_json",
      "label": "serde_json",
-     "popularity": 566590991.0,
+     "popularity": 569034977.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3081,7 +3134,7 @@
      "key": "crates/regex",
      "name": "regex",
      "label": "regex",
-     "popularity": 421234100.0,
+     "popularity": 422916960.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3092,7 +3145,7 @@
      "key": "crates/url",
      "name": "url",
      "label": "url",
-     "popularity": 353493131.0,
+     "popularity": 354995907.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3103,7 +3156,7 @@
      "key": "crates/sqlx",
      "name": "sqlx",
      "label": "sqlx",
-     "popularity": 75176932.0,
+     "popularity": 75493523.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3114,7 +3167,7 @@
      "key": "crates/zip",
      "name": "zip",
      "label": "zip",
-     "popularity": 135631018.0,
+     "popularity": 136194963.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3135,7 +3188,7 @@
      "key": "packagist/laravel/framework",
      "name": "laravel/framework",
      "label": "Laravel",
-     "popularity": 33586050.0,
+     "popularity": 34619015.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": 7.6,
      "worst_7d": "NONE",
@@ -3695,7 +3748,7 @@
      "key": "packagist/symfony/http-kernel",
      "name": "symfony/http-kernel",
      "label": "Symfony",
-     "popularity": 41529842.0,
+     "popularity": 41671349.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": 4.0,
      "worst_7d": "NONE",
@@ -4056,7 +4109,7 @@
      "key": "packagist/drupal/core",
      "name": "drupal/core",
      "label": "Drupal core",
-     "popularity": 2046575.0,
+     "popularity": 2098783.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": 2.0,
      "worst_7d": "MEDIUM",
@@ -4154,7 +4207,7 @@
      "key": "packagist/guzzlehttp/guzzle",
      "name": "guzzlehttp/guzzle",
      "label": "Guzzle",
-     "popularity": 45321562.0,
+     "popularity": 46975121.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "MEDIUM",
@@ -4190,7 +4243,7 @@
      "key": "packagist/guzzlehttp/psr7",
      "name": "guzzlehttp/psr7",
      "label": "guzzle/psr7",
-     "popularity": 46817371.0,
+     "popularity": 47781013.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4201,7 +4254,7 @@
      "key": "packagist/monolog/monolog",
      "name": "monolog/monolog",
      "label": "Monolog",
-     "popularity": 43110071.0,
+     "popularity": 43952448.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4212,7 +4265,7 @@
      "key": "packagist/twig/twig",
      "name": "twig/twig",
      "label": "Twig",
-     "popularity": 16828728.0,
+     "popularity": 17286637.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4223,7 +4276,7 @@
      "key": "packagist/phpunit/phpunit",
      "name": "phpunit/phpunit",
      "label": "PHPUnit",
-     "popularity": 39523516.0,
+     "popularity": 41048083.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4234,7 +4287,7 @@
      "key": "packagist/league/flysystem",
      "name": "league/flysystem",
      "label": "Flysystem",
-     "popularity": 37000030.0,
+     "popularity": 37936129.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4245,7 +4298,7 @@
      "key": "packagist/league/commonmark",
      "name": "league/commonmark",
      "label": "CommonMark",
-     "popularity": 34977990.0,
+     "popularity": 36128061.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4256,7 +4309,7 @@
      "key": "packagist/nesbot/carbon",
      "name": "nesbot/carbon",
      "label": "Carbon",
-     "popularity": 36945222.0,
+     "popularity": 37217802.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4316,7 +4369,7 @@
      "key": "packagist/phpmailer/phpmailer",
      "name": "phpmailer/phpmailer",
      "label": "PHPMailer",
-     "popularity": 5375444.0,
+     "popularity": 5516950.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4327,7 +4380,7 @@
      "key": "packagist/firebase/php-jwt",
      "name": "firebase/php-jwt",
      "label": "php-jwt",
-     "popularity": 29575187.0,
+     "popularity": 29670387.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4338,7 +4391,7 @@
      "key": "packagist/phpseclib/phpseclib",
      "name": "phpseclib/phpseclib",
      "label": "phpseclib",
-     "popularity": 25958526.0,
+     "popularity": 26865950.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4779,7 +4832,7 @@
      "key": "rubygems/rails",
      "name": "rails",
      "label": "Ruby on Rails",
-     "popularity": 836438393.0,
+     "popularity": 836667946.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": 5.7,
      "worst_7d": "NONE",
@@ -4790,7 +4843,7 @@
      "key": "rubygems/rack",
      "name": "rack",
      "label": "rack",
-     "popularity": 1421627868.0,
+     "popularity": 1421993151.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4931,7 +4984,7 @@
      "key": "rubygems/nokogiri",
      "name": "nokogiri",
      "label": "nokogiri",
-     "popularity": 1328509854.0,
+     "popularity": 1328846840.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4942,7 +4995,7 @@
      "key": "rubygems/puma",
      "name": "puma",
      "label": "puma",
-     "popularity": 650112632.0,
+     "popularity": 650377584.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4953,7 +5006,7 @@
      "key": "rubygems/devise",
      "name": "devise",
      "label": "devise",
-     "popularity": 312416055.0,
+     "popularity": 312499956.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4964,7 +5017,7 @@
      "key": "rubygems/sidekiq",
      "name": "sidekiq",
      "label": "sidekiq",
-     "popularity": 357311643.0,
+     "popularity": 357416220.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4975,7 +5028,7 @@
      "key": "rubygems/faraday",
      "name": "faraday",
      "label": "faraday",
-     "popularity": 1328662749.0,
+     "popularity": 1328956635.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4986,7 +5039,7 @@
      "key": "rubygems/net-imap",
      "name": "net-imap",
      "label": "net-imap",
-     "popularity": 424566138.0,
+     "popularity": 424796748.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -5883,9 +5936,35 @@
      "popularity": 1.0,
      "popularity_source": "fixed weight",
      "survey": 46.4,
-     "worst_7d": "HIGH",
-     "worst_30d": "HIGH",
+     "worst_7d": "CRITICAL",
+     "worst_30d": "CRITICAL",
      "vulns": [
+      {
+       "id": "BIT-node-2026-143945",
+       "aliases": [
+        "BIT-node-min-2026-143945",
+        "CVE-2026-143945",
+        "GHSA-x786-6gw9-p85p"
+       ],
+       "cves": [
+        "CVE-2026-143945"
+       ],
+       "published": "2026-12-23T13:26:54Z",
+       "summary": "Node.js is vulnerable to remote code execution via memory corruption in JSON.parse() of malformed nested input",
+       "severity": "CRITICAL",
+       "severity_source": "Bitnami",
+       "cvss": 9.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "26.15.1"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-node-2026-143945",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.17675,
+       "epss_percentile": 0.97316
+      },
       {
        "id": "BIT-node-2026-144283",
        "aliases": [
@@ -9734,9 +9813,458 @@
      "popularity": 1.0,
      "popularity_source": "fixed weight",
      "survey": null,
-     "worst_7d": "NONE",
+     "worst_7d": "CRITICAL",
      "worst_30d": "CRITICAL",
      "vulns": [
+      {
+       "id": "BIT-tomcat-2026-94232",
+       "aliases": [
+        "CVE-2026-94232"
+       ],
+       "cves": [
+        "CVE-2026-94232"
+       ],
+       "published": "2026-12-23T13:31:20Z",
+       "summary": "Apache Tomcat: Absolute domain name bypass of strict SNI validation",
+       "severity": "CRITICAL",
+       "severity_source": "Bitnami",
+       "cvss": 9.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "9.0.125",
+        "10.1.63",
+        "11.0.30"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-tomcat-2026-94232",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.0078,
+       "epss_percentile": 0.57862
+      },
+      {
+       "id": "BIT-tomcat-2026-140028",
+       "aliases": [
+        "CVE-2026-140028"
+       ],
+       "cves": [
+        "CVE-2026-140028"
+       ],
+       "published": "2026-12-23T13:30:20Z",
+       "summary": "Apache Tomcat: TLS-mode cluster accepts unauthenticated channel messages over UDP",
+       "severity": "CRITICAL",
+       "severity_source": "Bitnami",
+       "cvss": 9.1,
+       "cvss_source": "NVD",
+       "fixed": [
+        "9.0.125",
+        "10.1.63",
+        "11.0.30"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-tomcat-2026-140028",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.003,
+       "epss_percentile": 0.24035
+      },
+      {
+       "id": "BIT-tomcat-2026-138046",
+       "aliases": [
+        "CVE-2026-138046"
+       ],
+       "cves": [
+        "CVE-2026-138046"
+       ],
+       "published": "2026-12-23T13:30:19Z",
+       "summary": "Apache Tomcat: Trailing slash on WebDAV PUT/DELETE/PROPPATCH bypasses exact-path and extension constraints",
+       "severity": "CRITICAL",
+       "severity_source": "Bitnami",
+       "cvss": 9.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "9.0.125",
+        "10.1.63",
+        "11.0.30"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-tomcat-2026-138046",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.01001,
+       "epss_percentile": 0.64739
+      },
+      {
+       "id": "BIT-tomcat-2026-137918",
+       "aliases": [
+        "CVE-2026-137918"
+       ],
+       "cves": [
+        "CVE-2026-137918"
+       ],
+       "published": "2026-12-23T13:30:18Z",
+       "summary": "Apache Tomcat: HTTP/2 streams reset while queued for execution are never dequeued",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 7.5,
+       "cvss_source": "NVD",
+       "fixed": [
+        "9.0.125",
+        "10.1.63",
+        "11.0.30"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-tomcat-2026-137918",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00943,
+       "epss_percentile": 0.62965
+      },
+      {
+       "id": "BIT-tomcat-2026-137599",
+       "aliases": [
+        "CVE-2026-137599"
+       ],
+       "cves": [
+        "CVE-2026-137599"
+       ],
+       "published": "2026-12-23T13:30:17Z",
+       "summary": "Apache Tomcat: Context path normalization cubic CPU consumption",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 7.5,
+       "cvss_source": "NVD",
+       "fixed": [
+        "9.0.45",
+        "9.0.125",
+        "10.1.63",
+        "11.0.30"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-tomcat-2026-137599",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00916,
+       "epss_percentile": 0.62124
+      },
+      {
+       "id": "BIT-tomcat-2026-137115",
+       "aliases": [
+        "CVE-2026-137115"
+       ],
+       "cves": [
+        "CVE-2026-137115"
+       ],
+       "published": "2026-12-23T13:30:16Z",
+       "summary": "Apache Tomcat: AsyncContext.dispatch() connection leak",
+       "severity": "CRITICAL",
+       "severity_source": "Bitnami",
+       "cvss": 9.1,
+       "cvss_source": "NVD",
+       "fixed": [
+        "9.0.45",
+        "9.0.125",
+        "10.1.63",
+        "11.0.30"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-tomcat-2026-137115",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00854,
+       "epss_percentile": 0.60266
+      },
+      {
+       "id": "BIT-tomcat-2026-136989",
+       "aliases": [
+        "CVE-2026-136989"
+       ],
+       "cves": [
+        "CVE-2026-136989"
+       ],
+       "published": "2026-12-23T13:30:15Z",
+       "summary": "Apache Tomcat: HTTP/2 stream close during async processing can lead to request/response mix-up",
+       "severity": "CRITICAL",
+       "severity_source": "Bitnami",
+       "cvss": 9.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "9.0.125",
+        "10.1.63",
+        "11.0.30"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-tomcat-2026-136989",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00913,
+       "epss_percentile": 0.62031
+      },
+      {
+       "id": "BIT-tomcat-2026-136824",
+       "aliases": [
+        "CVE-2026-136824"
+       ],
+       "cves": [
+        "CVE-2026-136824"
+       ],
+       "published": "2026-12-23T13:30:13Z",
+       "summary": "Apache Tomcat: WebSocket permessage-deflate LZ77 window de-sync",
+       "severity": "CRITICAL",
+       "severity_source": "Bitnami",
+       "cvss": 9.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "9.0.45",
+        "9.0.125",
+        "10.1.63",
+        "11.0.30"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-tomcat-2026-136824",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00963,
+       "epss_percentile": 0.6358
+      },
+      {
+       "id": "BIT-tomcat-2026-136767",
+       "aliases": [
+        "CVE-2026-136767"
+       ],
+       "cves": [
+        "CVE-2026-136767"
+       ],
+       "published": "2026-12-23T13:30:12Z",
+       "summary": "Apache Tomcat: HTTP request smuggling due to processing of bare LF",
+       "severity": "CRITICAL",
+       "severity_source": "Bitnami",
+       "cvss": 9.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "9.0.125",
+        "10.1.63",
+        "11.0.30"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-tomcat-2026-136767",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00861,
+       "epss_percentile": 0.60487
+      },
+      {
+       "id": "BIT-tomcat-2026-136450",
+       "aliases": [
+        "CVE-2026-136450"
+       ],
+       "cves": [
+        "CVE-2026-136450"
+       ],
+       "published": "2026-12-23T13:30:11Z",
+       "summary": "Apache Tomcat: WebDAV special paths not fully protected for COPY or MOVE",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 7.5,
+       "cvss_source": "NVD",
+       "fixed": [
+        "9.0.45",
+        "9.0.125",
+        "10.1.63",
+        "11.0.30"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-tomcat-2026-136450",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00659,
+       "epss_percentile": 0.53274
+      },
+      {
+       "id": "BIT-tomcat-2026-135902",
+       "aliases": [
+        "CVE-2026-135902"
+       ],
+       "cves": [
+        "CVE-2026-135902"
+       ],
+       "published": "2026-12-23T13:30:10Z",
+       "summary": "Apache Tomcat: Remote*Valve invalidAuthenticationWhenDeny no longer triggers authentication",
+       "severity": "CRITICAL",
+       "severity_source": "Bitnami",
+       "cvss": 9.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "9.0.45",
+        "9.0.125",
+        "10.1.63",
+        "11.0.30"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-tomcat-2026-135902",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00929,
+       "epss_percentile": 0.62505
+      },
+      {
+       "id": "BIT-tomcat-2026-135329",
+       "aliases": [
+        "CVE-2026-135329"
+       ],
+       "cves": [
+        "CVE-2026-135329"
+       ],
+       "published": "2026-12-23T13:30:09Z",
+       "summary": "Apache Tomcat: AJP request smuggling",
+       "severity": "CRITICAL",
+       "severity_source": "Bitnami",
+       "cvss": 9.1,
+       "cvss_source": "NVD",
+       "fixed": [
+        "9.0.125",
+        "10.1.63",
+        "11.0.30"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-tomcat-2026-135329",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00726,
+       "epss_percentile": 0.56001
+      },
+      {
+       "id": "BIT-tomcat-2026-135281",
+       "aliases": [
+        "CVE-2026-135281"
+       ],
+       "cves": [
+        "CVE-2026-135281"
+       ],
+       "published": "2026-12-23T13:30:08Z",
+       "summary": "Apache Tomcat: AJP response mix-up",
+       "severity": "CRITICAL",
+       "severity_source": "Bitnami",
+       "cvss": 9.1,
+       "cvss_source": "NVD",
+       "fixed": [
+        "9.0.45",
+        "9.0.125",
+        "10.1.63",
+        "11.0.30"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-tomcat-2026-135281",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00897,
+       "epss_percentile": 0.61527
+      },
+      {
+       "id": "BIT-tomcat-2026-135103",
+       "aliases": [
+        "CVE-2026-135103"
+       ],
+       "cves": [
+        "CVE-2026-135103"
+       ],
+       "published": "2026-12-23T13:30:07Z",
+       "summary": "Apache Tomcat: No timeout while waiting for h2c connection preface leads to DoS",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 7.5,
+       "cvss_source": "NVD",
+       "fixed": [
+        "9.0.125",
+        "10.1.63",
+        "11.0.30"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-tomcat-2026-135103",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00775,
+       "epss_percentile": 0.57706
+      },
+      {
+       "id": "BIT-tomcat-2026-133868",
+       "aliases": [
+        "CVE-2026-133868"
+       ],
+       "cves": [
+        "CVE-2026-133868"
+       ],
+       "published": "2026-12-23T13:30:06Z",
+       "summary": "Apache Tomcat: HTTP/2 stream error during async processing leaks the StreamProcessor leading to DoS",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 7.5,
+       "cvss_source": "NVD",
+       "fixed": [
+        "9.0.125",
+        "10.1.63",
+        "11.0.30"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-tomcat-2026-133868",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00864,
+       "epss_percentile": 0.60568
+      },
+      {
+       "id": "BIT-tomcat-2026-132614",
+       "aliases": [
+        "CVE-2026-132614"
+       ],
+       "cves": [
+        "CVE-2026-132614"
+       ],
+       "published": "2026-12-23T13:30:04Z",
+       "summary": "Apache Tomcat: HTTP/2 sendfile write timeout leaves the connection open",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 7.5,
+       "cvss_source": "NVD",
+       "fixed": [
+        "9.0.125",
+        "10.1.63",
+        "11.0.30"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-tomcat-2026-132614",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00924,
+       "epss_percentile": 0.62333
+      },
+      {
+       "id": "BIT-tomcat-2026-118580",
+       "aliases": [
+        "CVE-2026-118580"
+       ],
+       "cves": [
+        "CVE-2026-118580"
+       ],
+       "published": "2026-12-23T13:30:02Z",
+       "summary": "Apache Tomcat: LockOutRealm bypass via leading and/or trailing space",
+       "severity": "CRITICAL",
+       "severity_source": "Bitnami",
+       "cvss": 9.1,
+       "cvss_source": "NVD",
+       "fixed": [
+        "9.0.45",
+        "9.0.125",
+        "10.1.63",
+        "11.0.30"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-tomcat-2026-118580",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00722,
+       "epss_percentile": 0.55852
+      },
       {
        "id": "BIT-tomcat-2026-95517",
        "aliases": [
@@ -11648,9 +12176,197 @@
      "popularity": 1.0,
      "popularity_source": "fixed weight",
      "survey": null,
-     "worst_7d": "HIGH",
-     "worst_30d": "HIGH",
+     "worst_7d": "CRITICAL",
+     "worst_30d": "CRITICAL",
      "vulns": [
+      {
+       "id": "BIT-mongodb-2026-120810",
+       "aliases": [
+        "CVE-2026-120810"
+       ],
+       "cves": [
+        "CVE-2026-120810"
+       ],
+       "published": "2026-12-23T13:24:37Z",
+       "summary": "Uncontrolled Resource Consumption in MongoDB Server Aggregation Framework via Internal Expression Leads to Denial of Service",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 6.5,
+       "cvss_source": "NVD",
+       "fixed": [
+        "7.0.48",
+        "8.0.37",
+        "8.3.16",
+        "9.0.7"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-mongodb-2026-120810",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00401,
+       "epss_percentile": 0.36197
+      },
+      {
+       "id": "BIT-mongodb-2026-120809",
+       "aliases": [
+        "CVE-2026-120809"
+       ],
+       "cves": [
+        "CVE-2026-120809"
+       ],
+       "published": "2026-12-23T13:24:36Z",
+       "summary": "Heap use-after-free read via yield-time state save in time-series block unpacking",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 6.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "8.0.37",
+        "8.3.16",
+        "9.0.7"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-mongodb-2026-120809",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00479,
+       "epss_percentile": 0.42897
+      },
+      {
+       "id": "BIT-mongodb-2026-120808",
+       "aliases": [
+        "CVE-2026-120808"
+       ],
+       "cves": [
+        "CVE-2026-120808"
+       ],
+       "published": "2026-12-23T13:24:34Z",
+       "summary": "Certificate Validation Bypass via IPv6 trust-result skip in macOS TLS client",
+       "severity": "CRITICAL",
+       "severity_source": "Bitnami",
+       "cvss": 7.4,
+       "cvss_source": "NVD",
+       "fixed": [
+        "7.0.48",
+        "8.0.37",
+        "8.3.16",
+        "9.0.7"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-mongodb-2026-120808",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00203,
+       "epss_percentile": 0.10337
+      },
+      {
+       "id": "BIT-mongodb-2026-120807",
+       "aliases": [
+        "CVE-2026-120807"
+       ],
+       "cves": [
+        "CVE-2026-120807"
+       ],
+       "published": "2026-12-23T13:24:33Z",
+       "summary": "Privilege escalation via fail-open user lookup in X.509 cluster-membership guard",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 6.6,
+       "cvss_source": "NVD",
+       "fixed": [
+        "7.0.48",
+        "8.0.37",
+        "8.3.16",
+        "9.0.7"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-mongodb-2026-120807",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00284,
+       "epss_percentile": 0.22014
+      },
+      {
+       "id": "BIT-mongodb-2026-120806",
+       "aliases": [
+        "CVE-2026-120806"
+       ],
+       "cves": [
+        "CVE-2026-120806"
+       ],
+       "published": "2026-12-23T13:24:32Z",
+       "summary": "Authorization role-graph corruption via no-op cleanup filters in dropAllRolesFromDatabase",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 5.5,
+       "cvss_source": "NVD",
+       "fixed": [
+        "7.0.48",
+        "8.0.37",
+        "8.3.16",
+        "9.0.7"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-mongodb-2026-120806",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00333,
+       "epss_percentile": 0.28289
+      },
+      {
+       "id": "BIT-mongodb-2026-120805",
+       "aliases": [
+        "CVE-2026-120805"
+       ],
+       "cves": [
+        "CVE-2026-120805"
+       ],
+       "published": "2026-12-23T13:24:31Z",
+       "summary": "Authorization bypass via redirected FLE2 state-collection writes in encrypted CRUD path",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 4.3,
+       "cvss_source": "NVD",
+       "fixed": [
+        "7.0.48",
+        "8.0.37",
+        "8.3.16",
+        "9.0.7"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-mongodb-2026-120805",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00178,
+       "epss_percentile": 0.07277
+      },
+      {
+       "id": "BIT-mongodb-2026-120804",
+       "aliases": [
+        "CVE-2026-120804"
+       ],
+       "cves": [
+        "CVE-2026-120804"
+       ],
+       "published": "2026-12-23T13:24:30Z",
+       "summary": "Credential-handle retention via missing flag set in Windows Kerberos auth handler",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 7.5,
+       "cvss_source": "NVD",
+       "fixed": [
+        "7.0.48",
+        "8.0.37",
+        "8.3.16",
+        "9.0.7"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-mongodb-2026-120804",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00596,
+       "epss_percentile": 0.50131
+      },
       {
        "id": "BIT-mongodb-2026-120803",
        "aliases": [

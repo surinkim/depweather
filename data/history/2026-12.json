@@ -101,11 +101,17 @@
   },
   "2026-12-04": {
    "packages": {
+    "npm/axios": {
+     "m": 1
+    },
     "packagist/laravel/framework": {
      "h": 1
     }
    },
    "ecosystems": {
+    "npm": {
+     "m": 1
+    },
     "packagist": {
      "h": 1
     }
@@ -418,6 +424,29 @@
     },
     "pypi": {
      "m": 1
+    }
+   }
+  },
+  "2026-12-23": {
+   "packages": {
+    "runtimes/mongodb": {
+     "c": 1,
+     "h": 4,
+     "m": 2
+    },
+    "runtimes/node": {
+     "c": 1
+    },
+    "runtimes/tomcat": {
+     "c": 11,
+     "h": 6
+    }
+   },
+   "ecosystems": {
+    "runtimes": {
+     "c": 13,
+     "h": 10,
+     "m": 2
     }
    }
   }
