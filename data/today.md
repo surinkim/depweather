@@ -1,20 +1,15 @@
-# depweather forecast, 2026-12-23
+# depweather forecast, 2026-12-24
 
-Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-23T22:56:56Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
+Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-24T13:48:23Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
 
 ## Numbers
 
-- Popular packages with a new advisory this week: 15 of 149
-- Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 41
-- New CVEs in NVD today (UTC): 669
-- CVEs published in 2026-12 so far: 17,932 (same month last year: 5,491)
+- Popular packages with a new advisory this week: 14 of 149
+- Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 19
+- New CVEs in NVD today (UTC): 179
+- CVEs published in 2026-12 so far: 18,112 (same month last year: 5,491)
 
 ## By ecosystem
-
-### Packagist
-
-- **Drupal core (drupal/core)**: 1 advisory, worst actively exploited (CISA KEV); fixed in 10.6.24, 11.4.15, 11.5.1, 12.0.1. Example: [DRUPAL-CORE-2026-020](https://osv.dev/vulnerability/DRUPAL-CORE-2026-020) The Drupal core JSON:API module generates an API server that implements the JSON:API specification, allowing Drupal data to be accessed over web services.
-- **Guzzle (guzzlehttp/guzzle)**: 1 advisory, worst medium; fixed in 8.5.5. Example: [GHSA-2g6w-c7gx-fxj8](https://osv.dev/vulnerability/GHSA-2g6w-c7gx-fxj8) Guzzle: Reparsed URI string can bypass host-based checks
 
 ### Runtimes & servers
 
@@ -43,6 +38,10 @@ Vulnerabilities published in the last 7 days for 149 popular open-source package
 ### PyPI
 
 - **pillow**: 1 advisory, worst medium. Example: [GHSA-rr9w-vmjp-9cg9](https://osv.dev/vulnerability/GHSA-rr9w-vmjp-9cg9) Pillow: ImageMath integer division and modulo can trigger a hardware exception
+
+### Packagist
+
+- **Guzzle (guzzlehttp/guzzle)**: 1 advisory, worst medium; fixed in 8.5.5. Example: [GHSA-2g6w-c7gx-fxj8](https://osv.dev/vulnerability/GHSA-2g6w-c7gx-fxj8) Guzzle: Reparsed URI string can bypass host-based checks
 
 ### Maven
 
@@ -81,27 +80,5 @@ No new advisories for the tracked packages.
 - 2026-12-17: CVE-2026-151754, Barracuda Networks Email Security Gateway (ESG): Barracuda Email Security Gateway OS Command Injection Vulnerability
 - 2026-12-17: CVE-2026-154269, Drupal Core: Drupal Core Missing Authorization Vulnerability
 - 2026-12-17: CVE-2026-133146, Ping Identity PingAM: Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability
-- 2026-12-16: CVE-2022-32793, Apple Multiple Products: Apple Multiple Products Out-of-Bounds Write Vulnerability
-- 2026-12-16: CVE-2022-26771, Apple Multiple Products: Apple Multiple Products Out-of-Bounds Write Vulnerability
-- 2026-12-16: CVE-2024-3157, Google Chromium: Google Chromium Out-of-Bounds Write Vulnerability
-- 2026-12-16: CVE-2026-120017, SAP NetWeaver AS ABAP and ABAP Platform: SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability
-- 2026-12-16: CVE-2025-29927, Vercel Next.js: Vercel Next.js Improper Authorization Vulnerability
-- 2026-12-16: CVE-2026-86934, Claris FileMaker Server: Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability
-- 2026-12-16: CVE-2026-58072, Veeam Service Provider Console: Veeam Service Provider Console Path Traversal Vulnerability
-- 2026-12-16: CVE-2026-58073, Veeam Service Provider Console: Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability
-- 2026-12-16: CVE-2026-41225, F5 BIG-IP: F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability
-- 2026-12-16: CVE-2025-54249, Adobe Experience Manager: Adobe Experience Manager Server-Side Request Forgery Vulnerability
-- 2026-12-16: CVE-2025-4576, Liferay Portal and DXP: Liferay Portal and DXP Cross-Site Scripting Vulnerability
-- 2026-12-16: CVE-2025-4123, Grafana Grafana: Grafana Cross-Site Scripting and Open Redirect Vulnerability
-- 2026-12-16: CVE-2025-4388, Liferay Portal and DXP: Liferay Portal and DXP Cross-Site Scripting Vulnerability
-- 2026-12-16: CVE-2025-46337, ADOdb ADOdb: ADOdb SQL Injection Vulnerability
-- 2026-12-16: CVE-2024-38474, Apache HTTP Server: Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability
-- 2026-12-16: CVE-2024-25608, Liferay Portal and DXP: Liferay Portal and DXP Open Redirect Vulnerability
-- 2026-12-16: CVE-2024-37152, Argo Project Argo CD: Argo Project Argo CD Improper Authentication Vulnerability
-- 2026-12-16: CVE-2023-45648, Apache Tomcat: Apache Tomcat Improper Input Validation Vulnerability
-- 2026-12-16: CVE-2022-0342, Zyxel Multiple Firewalls: Zyxel Multiple Firewalls Improper Authentication Vulnerability
-- 2026-12-16: CVE-2026-142383, Fortinet FortiWeb: Fortinet FortiWeb Path Traversal Vulnerability
-- 2026-12-16: CVE-2026-131524, Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability
-- 2026-12-16: CVE-2026-145705, Microsoft Windows: Microsoft Windows Out-of-bounds Read Vulnerability
 
 Full data: https://depweather.com/data/latest.json
