@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T13:41:38Z",
+ "generated_at": "2026-12-25T22:55:52Z",
  "window_days": 30,
  "survey": {
   "name": "Stack Overflow Developer Survey 2026",
@@ -14,7 +14,7 @@
   "kev_backfill": {
    "ok": true,
    "url": "https://api.osv.dev/v1/query",
-   "added": 4,
+   "added": 5,
    "errors": []
   },
   "osv_also": {
@@ -57,12 +57,12 @@
   }
  },
  "summary": {
-  "today_cves": 157,
+  "today_cves": 214,
   "month": "2026-12",
-  "month_cves": 18439,
+  "month_cves": 18496,
   "month_cves_last_year": 5491,
   "kev_new_7d": 16,
-  "affected_packages_7d": 14,
+  "affected_packages_7d": 15,
   "tracked_packages": 149
  },
  "monthly": [
@@ -120,7 +120,7 @@
   },
   {
    "month": "2026-12",
-   "count": 18439
+   "count": 18496
   }
  ],
  "monthly_is_stale": false,
@@ -2788,7 +2788,7 @@
      "key": "crates/axum",
      "name": "axum",
      "label": "axum",
-     "popularity": 219586214.0,
+     "popularity": 220157360.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": 3.6,
      "worst_7d": "NONE",
@@ -2799,7 +2799,7 @@
      "key": "crates/deno",
      "name": "deno",
      "label": "Deno",
-     "popularity": 2196.0,
+     "popularity": 2199.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": 4.0,
      "worst_7d": "NONE",
@@ -2810,7 +2810,7 @@
      "key": "crates/tokio",
      "name": "tokio",
      "label": "tokio",
-     "popularity": 404681244.0,
+     "popularity": 405927266.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2821,7 +2821,7 @@
      "key": "crates/hyper",
      "name": "hyper",
      "label": "hyper",
-     "popularity": 374490200.0,
+     "popularity": 375500475.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2832,7 +2832,7 @@
      "key": "crates/reqwest",
      "name": "reqwest",
      "label": "reqwest",
-     "popularity": 342013942.0,
+     "popularity": 342874786.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2843,7 +2843,7 @@
      "key": "crates/h2",
      "name": "h2",
      "label": "h2",
-     "popularity": 284714778.0,
+     "popularity": 285350353.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2854,7 +2854,7 @@
      "key": "crates/rustls",
      "name": "rustls",
      "label": "rustls",
-     "popularity": 371003368.0,
+     "popularity": 372103406.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2865,7 +2865,7 @@
      "key": "crates/openssl",
      "name": "openssl",
      "label": "openssl",
-     "popularity": 103385352.0,
+     "popularity": 103594319.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2876,7 +2876,7 @@
      "key": "crates/ring",
      "name": "ring",
      "label": "ring",
-     "popularity": 315537053.0,
+     "popularity": 316563539.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2887,7 +2887,7 @@
      "key": "crates/serde_json",
      "name": "serde_json",
      "label": "serde_json",
-     "popularity": 575879167.0,
+     "popularity": 577725509.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2959,7 +2959,7 @@
      "key": "crates/regex",
      "name": "regex",
      "label": "regex",
-     "popularity": 426840928.0,
+     "popularity": 428070724.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2970,7 +2970,7 @@
      "key": "crates/url",
      "name": "url",
      "label": "url",
-     "popularity": 359327813.0,
+     "popularity": 360431863.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2981,7 +2981,7 @@
      "key": "crates/sqlx",
      "name": "sqlx",
      "label": "sqlx",
-     "popularity": 76234362.0,
+     "popularity": 76452887.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2992,7 +2992,7 @@
      "key": "crates/zip",
      "name": "zip",
      "label": "zip",
-     "popularity": 137571834.0,
+     "popularity": 137983951.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3013,7 +3013,7 @@
      "key": "packagist/laravel/framework",
      "name": "laravel/framework",
      "label": "Laravel",
-     "popularity": 33901554.0,
+     "popularity": 34224132.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": 7.6,
      "worst_7d": "NONE",
@@ -3573,7 +3573,7 @@
      "key": "packagist/symfony/http-kernel",
      "name": "symfony/http-kernel",
      "label": "Symfony",
-     "popularity": 41457921.0,
+     "popularity": 41657160.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": 4.0,
      "worst_7d": "NONE",
@@ -3934,7 +3934,7 @@
      "key": "packagist/drupal/core",
      "name": "drupal/core",
      "label": "Drupal core",
-     "popularity": 1987838.0,
+     "popularity": 2008839.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": 2.0,
      "worst_7d": "NONE",
@@ -4032,7 +4032,7 @@
      "key": "packagist/guzzlehttp/guzzle",
      "name": "guzzlehttp/guzzle",
      "label": "Guzzle",
-     "popularity": 45129357.0,
+     "popularity": 45720133.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "MEDIUM",
@@ -4068,7 +4068,7 @@
      "key": "packagist/guzzlehttp/psr7",
      "name": "guzzlehttp/psr7",
      "label": "guzzle/psr7",
-     "popularity": 46343450.0,
+     "popularity": 46562725.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4090,7 +4090,7 @@
      "key": "packagist/twig/twig",
      "name": "twig/twig",
      "label": "Twig",
-     "popularity": 16528605.0,
+     "popularity": 16758142.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4101,7 +4101,7 @@
      "key": "packagist/phpunit/phpunit",
      "name": "phpunit/phpunit",
      "label": "PHPUnit",
-     "popularity": 39637970.0,
+     "popularity": 40289412.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4112,7 +4112,7 @@
      "key": "packagist/league/flysystem",
      "name": "league/flysystem",
      "label": "Flysystem",
-     "popularity": 36807308.0,
+     "popularity": 37297702.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4123,7 +4123,7 @@
      "key": "packagist/league/commonmark",
      "name": "league/commonmark",
      "label": "CommonMark",
-     "popularity": 35092361.0,
+     "popularity": 35699167.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4134,7 +4134,7 @@
      "key": "packagist/nesbot/carbon",
      "name": "nesbot/carbon",
      "label": "Carbon",
-     "popularity": 37060429.0,
+     "popularity": 37684890.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4194,7 +4194,7 @@
      "key": "packagist/phpmailer/phpmailer",
      "name": "phpmailer/phpmailer",
      "label": "PHPMailer",
-     "popularity": 5290777.0,
+     "popularity": 5315062.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4205,7 +4205,7 @@
      "key": "packagist/firebase/php-jwt",
      "name": "firebase/php-jwt",
      "label": "php-jwt",
-     "popularity": 29508696.0,
+     "popularity": 29596168.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4216,7 +4216,7 @@
      "key": "packagist/phpseclib/phpseclib",
      "name": "phpseclib/phpseclib",
      "label": "phpseclib",
-     "popularity": 25920320.0,
+     "popularity": 26142492.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4657,7 +4657,7 @@
      "key": "rubygems/rails",
      "name": "rails",
      "label": "Ruby on Rails",
-     "popularity": 837308354.0,
+     "popularity": 837415621.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": 5.7,
      "worst_7d": "NONE",
@@ -4668,7 +4668,7 @@
      "key": "rubygems/rack",
      "name": "rack",
      "label": "rack",
-     "popularity": 1423013227.0,
+     "popularity": 1423181149.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4809,7 +4809,7 @@
      "key": "rubygems/nokogiri",
      "name": "nokogiri",
      "label": "nokogiri",
-     "popularity": 1329770802.0,
+     "popularity": 1329939766.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4820,7 +4820,7 @@
      "key": "rubygems/puma",
      "name": "puma",
      "label": "puma",
-     "popularity": 651071207.0,
+     "popularity": 651191608.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4831,7 +4831,7 @@
      "key": "rubygems/devise",
      "name": "devise",
      "label": "devise",
-     "popularity": 312745265.0,
+     "popularity": 312788804.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4842,7 +4842,7 @@
      "key": "rubygems/sidekiq",
      "name": "sidekiq",
      "label": "sidekiq",
-     "popularity": 357675641.0,
+     "popularity": 357717613.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4853,7 +4853,7 @@
      "key": "rubygems/faraday",
      "name": "faraday",
      "label": "faraday",
-     "popularity": 1329757403.0,
+     "popularity": 1329882317.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4864,7 +4864,7 @@
      "key": "rubygems/net-imap",
      "name": "net-imap",
      "label": "net-imap",
-     "popularity": 425444099.0,
+     "popularity": 425559457.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -5251,9 +5251,474 @@
      "popularity": 1.0,
      "popularity_source": "fixed weight",
      "survey": null,
-     "worst_7d": "NONE",
+     "worst_7d": "CRITICAL",
      "worst_30d": "CRITICAL",
      "vulns": [
+      {
+       "id": "BIT-libphp-2026-151113",
+       "aliases": [
+        "BIT-php-2026-151113",
+        "BIT-php-min-2026-151113",
+        "CVE-2026-151113",
+        "GHSA-6mvj-rw88-vq2q"
+       ],
+       "cves": [
+        "CVE-2026-151113"
+       ],
+       "published": "2026-12-25T14:54:24Z",
+       "summary": "PHP Apache module use-after-free during internal redirects",
+       "severity": "CRITICAL",
+       "severity_source": "Bitnami",
+       "cvss": 9.2,
+       "cvss_source": "NVD",
+       "fixed": [
+        "8.2.37",
+        "8.3.38",
+        "8.4.29",
+        "8.5.14",
+        "8.6.1"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-libphp-2026-151113",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.07437,
+       "epss_percentile": 0.94761
+      },
+      {
+       "id": "BIT-libphp-2026-151112",
+       "aliases": [
+        "BIT-php-2026-151112",
+        "BIT-php-min-2026-151112",
+        "CVE-2026-151112",
+        "GHSA-jh9v-8282-q3w8"
+       ],
+       "cves": [
+        "CVE-2026-151112"
+       ],
+       "published": "2026-12-25T14:54:22Z",
+       "summary": "PDO Firebird BLOB fetch can return uninitialized memory",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 6.9,
+       "cvss_source": "NVD",
+       "fixed": [
+        "8.2.37",
+        "8.3.38",
+        "8.4.29",
+        "8.5.14",
+        "8.6.1"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-libphp-2026-151112",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00741,
+       "epss_percentile": 0.56514
+      },
+      {
+       "id": "BIT-libphp-2026-151083",
+       "aliases": [
+        "BIT-php-2026-151083",
+        "BIT-php-min-2026-151083",
+        "CVE-2026-151083",
+        "GHSA-588p-2r25-9crr"
+       ],
+       "cves": [
+        "CVE-2026-151083"
+       ],
+       "published": "2026-12-25T14:54:21Z",
+       "summary": "Mysqlnd over-reads in greeting and column definition packets",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 6.9,
+       "cvss_source": "NVD",
+       "fixed": [
+        "8.2.37",
+        "8.3.38",
+        "8.4.29",
+        "8.5.14",
+        "8.6.1"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-libphp-2026-151083",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00863,
+       "epss_percentile": 0.60526
+      },
+      {
+       "id": "BIT-libphp-2026-151070",
+       "aliases": [
+        "BIT-php-2026-151070",
+        "BIT-php-min-2026-151070",
+        "CVE-2026-151070",
+        "GHSA-2pc2-jj6q-5rph"
+       ],
+       "cves": [
+        "CVE-2026-151070"
+       ],
+       "published": "2026-12-25T14:54:20Z",
+       "summary": "MySQL string escaping bypass with the gb18030 charset can lead to SQL injection",
+       "severity": "CRITICAL",
+       "severity_source": "Bitnami",
+       "cvss": 9.3,
+       "cvss_source": "NVD",
+       "fixed": [
+        "8.2.37",
+        "8.3.38",
+        "8.4.29",
+        "8.5.14",
+        "8.6.1"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-libphp-2026-151070",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.01843,
+       "epss_percentile": 0.80312
+      },
+      {
+       "id": "BIT-libphp-2026-151056",
+       "aliases": [
+        "BIT-php-2026-151056",
+        "BIT-php-min-2026-151056",
+        "CVE-2026-151056",
+        "GHSA-2j6r-mvv5-p6pf"
+       ],
+       "cves": [
+        "CVE-2026-151056"
+       ],
+       "published": "2026-12-25T14:54:18Z",
+       "summary": "SOAP WSDL schema group references resolved without a depth limit can crash PHP",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 6.9,
+       "cvss_source": "NVD",
+       "fixed": [
+        "8.2.37",
+        "8.3.38",
+        "8.4.29",
+        "8.5.14",
+        "8.6.1"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-libphp-2026-151056",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00828,
+       "epss_percentile": 0.59452
+      },
+      {
+       "id": "BIT-libphp-2026-151055",
+       "aliases": [
+        "BIT-php-2026-151055",
+        "BIT-php-min-2026-151055",
+        "CVE-2026-151055",
+        "GHSA-m3cq-rxj5-32q9"
+       ],
+       "cves": [
+        "CVE-2026-151055"
+       ],
+       "published": "2026-12-25T14:54:17Z",
+       "summary": "SOAP WSDL schema attribute that refers to itself can crash PHP",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 6.9,
+       "cvss_source": "NVD",
+       "fixed": [
+        "8.2.37",
+        "8.3.38",
+        "8.4.29",
+        "8.5.14",
+        "8.6.1"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-libphp-2026-151055",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00741,
+       "epss_percentile": 0.56514
+      },
+      {
+       "id": "BIT-libphp-2026-150739",
+       "aliases": [
+        "BIT-php-2026-150739",
+        "BIT-php-min-2026-150739",
+        "CVE-2026-150739",
+        "GHSA-2cjx-4p9f-p5vq"
+       ],
+       "cves": [
+        "CVE-2026-150739"
+       ],
+       "published": "2026-12-25T14:54:16Z",
+       "summary": "Unbounded loop in DateTimeZone::getTransitions() can lead to denial of service",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 8.2,
+       "cvss_source": "NVD",
+       "fixed": [
+        "8.2.37",
+        "8.3.38",
+        "8.4.29",
+        "8.5.14",
+        "8.6.1"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-libphp-2026-150739",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00573,
+       "epss_percentile": 0.48847
+      },
+      {
+       "id": "BIT-libphp-2026-150728",
+       "aliases": [
+        "BIT-php-2026-150728",
+        "BIT-php-min-2026-150728",
+        "CVE-2026-150728",
+        "GHSA-8mvj-9vcm-2r68"
+       ],
+       "cves": [
+        "CVE-2026-150728"
+       ],
+       "published": "2026-12-25T14:54:14Z",
+       "summary": "Session files handler leaks path existence in strict mode",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 6.3,
+       "cvss_source": "NVD",
+       "fixed": [
+        "8.2.37",
+        "8.3.38",
+        "8.4.29",
+        "8.5.14",
+        "8.6.1"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-libphp-2026-150728",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.02521,
+       "epss_percentile": 0.85789
+      },
+      {
+       "id": "BIT-libphp-2026-150691",
+       "aliases": [
+        "BIT-php-2026-150691",
+        "BIT-php-min-2026-150691",
+        "CVE-2026-150691",
+        "GHSA-72xx-jh52-448m"
+       ],
+       "cves": [
+        "CVE-2026-150691"
+       ],
+       "published": "2026-12-25T14:54:13Z",
+       "summary": "JIT memory corruption after a process is terminated during a compilation",
+       "severity": "CRITICAL",
+       "severity_source": "Bitnami",
+       "cvss": 9.2,
+       "cvss_source": "NVD",
+       "fixed": [
+        "8.2.37",
+        "8.3.38",
+        "8.4.29",
+        "8.5.14",
+        "8.6.1"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-libphp-2026-150691",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.02383,
+       "epss_percentile": 0.84902
+      },
+      {
+       "id": "BIT-libphp-2026-150690",
+       "aliases": [
+        "BIT-php-2026-150690",
+        "BIT-php-min-2026-150690",
+        "CVE-2026-150690",
+        "GHSA-846w-7xwm-8x7c"
+       ],
+       "cves": [
+        "CVE-2026-150690"
+       ],
+       "published": "2026-12-25T14:54:12Z",
+       "summary": "OPcache shared cache type confusion can crash PHP workers",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 6.3,
+       "cvss_source": "NVD",
+       "fixed": [
+        "8.2.37",
+        "8.3.38",
+        "8.4.29",
+        "8.5.14",
+        "8.6.1"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-libphp-2026-150690",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00977,
+       "epss_percentile": 0.64059
+      },
+      {
+       "id": "BIT-libphp-2026-150630",
+       "aliases": [
+        "BIT-php-2026-150630",
+        "BIT-php-min-2026-150630",
+        "CVE-2026-150630",
+        "GHSA-q3c8-9r63-7m6r"
+       ],
+       "cves": [
+        "CVE-2026-150630"
+       ],
+       "published": "2026-12-25T14:54:10Z",
+       "summary": "PHP Apache module memory corruption after an included script is aborted",
+       "severity": "CRITICAL",
+       "severity_source": "Bitnami",
+       "cvss": 9.2,
+       "cvss_source": "NVD",
+       "fixed": [
+        "8.2.37",
+        "8.3.38",
+        "8.4.29",
+        "8.5.14",
+        "8.6.1"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-libphp-2026-150630",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.03416,
+       "epss_percentile": 0.89588
+      },
+      {
+       "id": "BIT-libphp-2026-150387",
+       "aliases": [
+        "BIT-php-2026-150387",
+        "BIT-php-min-2026-150387",
+        "CVE-2026-150387",
+        "GHSA-q8fm-p8fx-h6r6"
+       ],
+       "cves": [
+        "CVE-2026-150387"
+       ],
+       "published": "2026-12-25T14:54:09Z",
+       "summary": "PHP-FPM sample status page XSS via status values inserted as HTML",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 5.3,
+       "cvss_source": "NVD",
+       "fixed": [
+        "8.2.37",
+        "8.3.38",
+        "8.4.29",
+        "8.5.14",
+        "8.6.1"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-libphp-2026-150387",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.01386,
+       "epss_percentile": 0.73877
+      },
+      {
+       "id": "BIT-libphp-2026-150185",
+       "aliases": [
+        "BIT-php-2026-150185",
+        "BIT-php-min-2026-150185",
+        "CVE-2026-150185",
+        "GHSA-m3cg-vcm6-v2vc"
+       ],
+       "cves": [
+        "CVE-2026-150185"
+       ],
+       "published": "2026-12-25T14:54:08Z",
+       "summary": "Stale multibyte state in shell escaping can hang requests on ZTS builds",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 8.7,
+       "cvss_source": "NVD",
+       "fixed": [
+        "8.2.37",
+        "8.3.38",
+        "8.4.29",
+        "8.5.14",
+        "8.6.1"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-libphp-2026-150185",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00767,
+       "epss_percentile": 0.57436
+      },
+      {
+       "id": "BIT-libphp-2026-128988",
+       "aliases": [
+        "BIT-php-2026-128988",
+        "BIT-php-min-2026-128988",
+        "CVE-2026-128988",
+        "GHSA-8w5p-3fr7-83xp"
+       ],
+       "cves": [
+        "CVE-2026-128988"
+       ],
+       "published": "2026-12-25T14:53:51Z",
+       "summary": "Shell escaping bypass with legacy charsets can lead to command injection",
+       "severity": "CRITICAL",
+       "severity_source": "Bitnami",
+       "cvss": 9.2,
+       "cvss_source": "NVD",
+       "fixed": [
+        "8.2.37",
+        "8.3.38",
+        "8.4.29",
+        "8.5.14",
+        "8.6.1"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-libphp-2026-128988",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.03726,
+       "epss_percentile": 0.90456
+      },
+      {
+       "id": "BIT-libphp-2024-8928",
+       "aliases": [
+        "BIT-php-2024-8928",
+        "BIT-php-min-2024-8928",
+        "CVE-2024-8928",
+        "GHSA-626f-5vcj-8h2p"
+       ],
+       "cves": [
+        "CVE-2024-8928"
+       ],
+       "published": "2026-12-25T14:53:18Z",
+       "summary": "Temporary files left behind by aborted requests can fill the disk",
+       "severity": "HIGH",
+       "severity_source": "Bitnami",
+       "cvss": 8.7,
+       "cvss_source": "NVD",
+       "fixed": [
+        "8.2.37",
+        "8.3.38",
+        "8.4.29",
+        "8.5.14",
+        "8.6.1"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-libphp-2024-8928",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.01944,
+       "epss_percentile": 0.81408
+      },
       {
        "id": "BIT-libphp-2026-15353",
        "aliases": [
@@ -12004,6 +12469,60 @@
      "worst_7d": "CRITICAL",
      "worst_30d": "CRITICAL",
      "vulns": [
+      {
+       "id": "BIT-mongodb-2026-96297",
+       "aliases": [
+        "CVE-2026-96297"
+       ],
+       "cves": [
+        "CVE-2026-96297"
+       ],
+       "published": "2026-12-25T14:58:30Z",
+       "summary": "MongoDB Server may disclose process memory via a crafted `$_internalApplyOplogUpdate` aggregation pipeline",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 6.5,
+       "cvss_source": "NVD",
+       "fixed": [
+        "7.0.45",
+        "8.0.34",
+        "8.3.13",
+        "9.0.2"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-mongodb-2026-96297",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00247,
+       "epss_percentile": 0.16579
+      },
+      {
+       "id": "BIT-mongodb-2026-103965",
+       "aliases": [
+        "CVE-2026-103965"
+       ],
+       "cves": [
+        "CVE-2026-103965"
+       ],
+       "published": "2026-12-25T14:55:48Z",
+       "summary": "Fixed values in MongoDB Server $bucket stage may be misread as field references",
+       "severity": "MEDIUM",
+       "severity_source": "Bitnami",
+       "cvss": 5.4,
+       "cvss_source": "NVD",
+       "fixed": [
+        "7.0.45",
+        "8.0.34",
+        "8.3.13",
+        "9.0.4"
+       ],
+       "url": "https://osv.dev/vulnerability/BIT-mongodb-2026-103965",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": 0.00154,
+       "epss_percentile": 0.04418
+      },
       {
        "id": "BIT-mongodb-2026-120810",
        "aliases": [

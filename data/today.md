@@ -1,13 +1,13 @@
 # depweather forecast, 2026-12-25
 
-Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-25T13:41:38Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
+Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-25T22:55:52Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
 
 ## Numbers
 
-- Popular packages with a new advisory this week: 14 of 149
+- Popular packages with a new advisory this week: 15 of 149
 - Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 16
-- New CVEs in NVD today (UTC): 157
-- CVEs published in 2026-12 so far: 18,439 (same month last year: 5,491)
+- New CVEs in NVD today (UTC): 214
+- CVEs published in 2026-12 so far: 18,496 (same month last year: 5,491)
 
 ## By ecosystem
 
@@ -15,8 +15,9 @@ Vulnerabilities published in the last 7 days for 149 popular open-source package
 
 - **Node.js (node)**: 18 advisories, worst critical; fixed in 26.15.1, 22.24.0, 24.24.0, 26.15.0. Example: [BIT-node-2026-143945](https://osv.dev/vulnerability/BIT-node-2026-143945) Node.js is vulnerable to remote code execution via memory corruption in JSON.parse() of malformed nested input
 - **Tomcat**: 17 advisories, worst critical; fixed in 9.0.125, 10.1.63, 11.0.30, 9.0.45. Example: [BIT-tomcat-2026-94232](https://osv.dev/vulnerability/BIT-tomcat-2026-94232) Apache Tomcat: Absolute domain name bypass of strict SNI validation
+- **PHP**: 15 advisories, worst critical; fixed in 8.2.37, 8.3.38, 8.4.29, 8.5.14 and more. Example: [BIT-libphp-2026-151113](https://osv.dev/vulnerability/BIT-libphp-2026-151113) PHP Apache module use-after-free during internal redirects
 - **Apache httpd (apache)**: 14 advisories, worst critical; fixed in 2.4.72. Example: [BIT-apache-2026-137827](https://osv.dev/vulnerability/BIT-apache-2026-137827) Apache HTTP Server: mod_http2 RCE via host name lookups
-- **MongoDB**: 8 advisories, worst critical; fixed in 7.0.48, 8.0.37, 8.3.16, 9.0.7. Example: [BIT-mongodb-2026-120808](https://osv.dev/vulnerability/BIT-mongodb-2026-120808) Certificate Validation Bypass via IPv6 trust-result skip in macOS TLS client
+- **MongoDB**: 10 advisories, worst critical; fixed in 7.0.45, 8.0.34, 8.3.13, 9.0.2 and more. Example: [BIT-mongodb-2026-120808](https://osv.dev/vulnerability/BIT-mongodb-2026-120808) Certificate Validation Bypass via IPv6 trust-result skip in macOS TLS client
 - **Java (OpenJDK) (java)**: 2 advisories, worst critical; fixed in 1.8.513-5-0, 11.0.33-1115-0, 17.0.21-1115-0, 21.0.13-1115-0 and more. Example: [BIT-java-2026-91403](https://osv.dev/vulnerability/BIT-java-2026-91403) Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: JSSE).  Supported versions that are affected are Oracle Java SE: 8u511, 8u511-perf, 11.0.33, 17.0.21, 21.0.13, 25.0.5, 27.0.1; Oracle GraalVM for JDK: 17.0.21 and  21.
 - **nginx**: 6 advisories, worst medium; fixed in 1.30.9, 1.31.11. Example: [BIT-nginx-2026-141138](https://osv.dev/vulnerability/BIT-nginx-2026-141138) NGINX ngx_http_mp4_module vulnerability
 - **Python**: 2 advisories, worst medium; fixed in 3.16.0, 3.14.11, 3.15.3. Example: [BIT-libpython-2026-147483](https://osv.dev/vulnerability/BIT-libpython-2026-147483) http.client accepts responses with conflicting Content-Lengths, enabling response splitting

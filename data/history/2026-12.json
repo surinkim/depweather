@@ -449,6 +449,25 @@
      "m": 2
     }
    }
+  },
+  "2026-12-25": {
+   "packages": {
+    "runtimes/mongodb": {
+     "m": 2
+    },
+    "runtimes/php": {
+     "c": 5,
+     "h": 3,
+     "m": 7
+    }
+   },
+   "ecosystems": {
+    "runtimes": {
+     "c": 5,
+     "h": 3,
+     "m": 9
+    }
+   }
   }
  }
 }
