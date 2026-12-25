@@ -361,6 +361,20 @@
     }
    }
   },
+  "2026-11-26": {
+   "packages": {
+    "packagist/drupal/core": {
+     "c": 1,
+     "k": 1
+    }
+   },
+   "ecosystems": {
+    "packagist": {
+     "c": 1,
+     "k": 1
+    }
+   }
+  },
   "2026-11-27": {
    "packages": {
     "packagist/drupal/core": {
