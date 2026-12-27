@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T23:47:44Z",
+ "generated_at": "2026-12-27T06:04:49Z",
  "summary": {
   "new_patches_7d": 0,
   "images_pending": 0,
@@ -98,7 +98,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-17T23:52:31.509947Z",
+         "built_at": "2026-12-27T02:52:18.78561Z",
          "match": "pushed-after"
         },
         {
@@ -108,7 +108,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-17T23:52:33.58763Z",
+         "built_at": "2026-12-27T02:52:20.822409Z",
          "match": "pushed-after"
         },
         {
@@ -118,7 +118,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-17T23:53:24.853058Z",
+         "built_at": "2026-12-27T02:53:11.506128Z",
          "match": "pushed-after"
         }
        ],
@@ -127,7 +127,7 @@
         "hours": null,
         "approx": false,
         "rebuilt": true,
-        "built_at": "2026-12-17T23:52:31.509947Z"
+        "built_at": "2026-12-27T02:52:18.78561Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
@@ -389,7 +389,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-17T23:51:00.664165Z",
+         "built_at": "2026-12-27T02:50:50.536903Z",
          "match": "pushed-after"
         },
         {
@@ -399,7 +399,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-17T23:51:17.2986Z",
+         "built_at": "2026-12-27T02:51:06.636186Z",
          "match": "pushed-after"
         },
         {
@@ -409,7 +409,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-17T23:52:13.25767Z",
+         "built_at": "2026-12-27T02:52:00.718291Z",
          "match": "pushed-after"
         }
        ],
@@ -418,7 +418,7 @@
         "hours": null,
         "approx": false,
         "rebuilt": true,
-        "built_at": "2026-12-17T23:51:00.664165Z"
+        "built_at": "2026-12-27T02:50:50.536903Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
@@ -675,7 +675,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-17T23:49:03.787415Z",
+         "built_at": "2026-12-27T02:48:57.992666Z",
          "match": "pushed-after"
         },
         {
@@ -685,7 +685,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-17T23:49:39.7904Z",
+         "built_at": "2026-12-27T02:49:32.640949Z",
          "match": "pushed-after"
         },
         {
@@ -695,7 +695,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-17T23:50:41.698546Z",
+         "built_at": "2026-12-27T02:50:32.729878Z",
          "match": "pushed-after"
         }
        ],
@@ -704,7 +704,7 @@
         "hours": null,
         "approx": false,
         "rebuilt": true,
-        "built_at": "2026-12-17T23:49:03.787415Z"
+        "built_at": "2026-12-27T02:48:57.992666Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
@@ -902,7 +902,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-17T23:47:13.707644Z",
+         "built_at": "2026-12-27T02:47:12.719476Z",
          "match": "pushed-after"
         },
         {
@@ -912,7 +912,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-17T23:47:43.73611Z",
+         "built_at": "2026-12-27T02:47:41.547005Z",
          "match": "pushed-after"
         },
         {
@@ -922,7 +922,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-17T23:48:45.511591Z",
+         "built_at": "2026-12-27T02:48:40.07532Z",
          "match": "pushed-after"
         }
        ],
@@ -931,7 +931,7 @@
         "hours": null,
         "approx": false,
         "rebuilt": true,
-        "built_at": "2026-12-17T23:47:13.707644Z"
+        "built_at": "2026-12-27T02:47:12.719476Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
@@ -1092,7 +1092,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-17T23:54:54.502488Z",
+         "built_at": "2026-12-27T02:54:40.228509Z",
          "match": "pushed-after"
         },
         {
@@ -1102,7 +1102,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-17T23:55:23.354408Z",
+         "built_at": "2026-12-27T02:55:08.60809Z",
          "match": "pushed-after"
         },
         {
@@ -1112,7 +1112,7 @@
          "exact": false,
          "exists": true,
          "contains_latest": true,
-         "built_at": "2026-12-17T23:56:09.414693Z",
+         "built_at": "2026-12-27T02:55:53.669286Z",
          "match": "pushed-after"
         }
        ],
@@ -1121,7 +1121,7 @@
         "hours": null,
         "approx": false,
         "rebuilt": true,
-        "built_at": "2026-12-17T23:54:54.502488Z"
+        "built_at": "2026-12-27T02:54:40.228509Z"
        },
        "image_note": null,
        "workaround_dockerfile": null
