@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T21:50:25Z",
+ "generated_at": "2026-12-27T13:10:49Z",
  "window_days": 30,
  "survey": {
   "name": "Stack Overflow Developer Survey 2026",
@@ -57,9 +57,9 @@
   }
  },
  "summary": {
-  "today_cves": 207,
+  "today_cves": 124,
   "month": "2026-12",
-  "month_cves": 18708,
+  "month_cves": 18886,
   "month_cves_last_year": 5491,
   "kev_new_7d": 6,
   "affected_packages_7d": 15,
@@ -120,7 +120,7 @@
   },
   {
    "month": "2026-12",
-   "count": 18708
+   "count": 18886
   }
  ],
  "monthly_is_stale": false,
@@ -181,7 +181,7 @@
      "key": "npm/react",
      "name": "react",
      "label": "React",
-     "popularity": 287473146.0,
+     "popularity": 291280280.0,
      "popularity_source": "npm downloads, last week",
      "survey": 41.5,
      "worst_7d": "NONE",
@@ -192,7 +192,7 @@
      "key": "npm/next",
      "name": "next",
      "label": "Next.js",
-     "popularity": 95409330.0,
+     "popularity": 96874116.0,
      "popularity_source": "npm downloads, last week",
      "survey": 20.6,
      "worst_7d": "NONE",
@@ -231,7 +231,7 @@
      "key": "npm/jquery",
      "name": "jquery",
      "label": "jQuery",
-     "popularity": 13386767.0,
+     "popularity": 13293199.0,
      "popularity_source": "npm downloads, last week",
      "survey": 19.7,
      "worst_7d": "NONE",
@@ -242,7 +242,7 @@
      "key": "npm/vue",
      "name": "vue",
      "label": "Vue.js",
-     "popularity": 26868075.0,
+     "popularity": 26956590.0,
      "popularity_source": "npm downloads, last week",
      "survey": 17.2,
      "worst_7d": "NONE",
@@ -253,7 +253,7 @@
      "key": "npm/@angular/core",
      "name": "@angular/core",
      "label": "Angular",
-     "popularity": 7669065.0,
+     "popularity": 7696609.0,
      "popularity_source": "npm downloads, last week",
      "survey": 16.0,
      "worst_7d": "NONE",
@@ -264,7 +264,7 @@
      "key": "npm/express",
      "name": "express",
      "label": "Express",
-     "popularity": 204669197.0,
+     "popularity": 206373136.0,
      "popularity_source": "npm downloads, last week",
      "survey": 15.6,
      "worst_7d": "NONE",
@@ -275,7 +275,7 @@
      "key": "npm/svelte",
      "name": "svelte",
      "label": "Svelte",
-     "popularity": 11133062.0,
+     "popularity": 11292212.0,
      "popularity_source": "npm downloads, last week",
      "survey": 7.8,
      "worst_7d": "NONE",
@@ -286,7 +286,7 @@
      "key": "npm/astro",
      "name": "astro",
      "label": "Astro",
-     "popularity": 14705652.0,
+     "popularity": 14997733.0,
      "popularity_source": "npm downloads, last week",
      "survey": 6.2,
      "worst_7d": "NONE",
@@ -297,7 +297,7 @@
      "key": "npm/angular",
      "name": "angular",
      "label": "AngularJS",
-     "popularity": 524725.0,
+     "popularity": 527111.0,
      "popularity_source": "npm downloads, last week",
      "survey": 6.0,
      "worst_7d": "NONE",
@@ -308,7 +308,7 @@
      "key": "npm/@nestjs/core",
      "name": "@nestjs/core",
      "label": "NestJS",
-     "popularity": 23880494.0,
+     "popularity": 24175729.0,
      "popularity_source": "npm downloads, last week",
      "survey": 5.8,
      "worst_7d": "NONE",
@@ -319,7 +319,7 @@
      "key": "npm/@sveltejs/kit",
      "name": "@sveltejs/kit",
      "label": "SvelteKit",
-     "popularity": 5303743.0,
+     "popularity": 5397361.0,
      "popularity_source": "npm downloads, last week",
      "survey": 5.6,
      "worst_7d": "NONE",
@@ -330,7 +330,7 @@
      "key": "npm/htmx.org",
      "name": "htmx.org",
      "label": "htmx",
-     "popularity": 521758.0,
+     "popularity": 506313.0,
      "popularity_source": "npm downloads, last week",
      "survey": 5.4,
      "worst_7d": "NONE",
@@ -341,7 +341,7 @@
      "key": "npm/nuxt",
      "name": "nuxt",
      "label": "Nuxt",
-     "popularity": 3682756.0,
+     "popularity": 3738831.0,
      "popularity_source": "npm downloads, last week",
      "survey": 4.4,
      "worst_7d": "NONE",
@@ -352,7 +352,7 @@
      "key": "npm/fastify",
      "name": "fastify",
      "label": "Fastify",
-     "popularity": 24712813.0,
+     "popularity": 25146841.0,
      "popularity_source": "npm downloads, last week",
      "survey": 3.5,
      "worst_7d": "NONE",
@@ -363,7 +363,7 @@
      "key": "npm/hono",
      "name": "hono",
      "label": "Hono",
-     "popularity": 124358273.0,
+     "popularity": 126479692.0,
      "popularity_source": "npm downloads, last week",
      "survey": 2.8,
      "worst_7d": "LOW",
@@ -399,7 +399,7 @@
      "key": "npm/axios",
      "name": "axios",
      "label": "axios",
-     "popularity": 133507637.0,
+     "popularity": 134605199.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "HIGH",
@@ -460,7 +460,7 @@
      "key": "npm/lodash",
      "name": "lodash",
      "label": "lodash",
-     "popularity": 191889373.0,
+     "popularity": 192984397.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -471,7 +471,7 @@
      "key": "npm/vite",
      "name": "vite",
      "label": "vite",
-     "popularity": 308861517.0,
+     "popularity": 312484658.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -535,7 +535,7 @@
      "key": "npm/webpack",
      "name": "webpack",
      "label": "webpack",
-     "popularity": 67588015.0,
+     "popularity": 67926445.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -546,7 +546,7 @@
      "key": "npm/undici",
      "name": "undici",
      "label": "undici",
-     "popularity": 374951173.0,
+     "popularity": 380015419.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -557,7 +557,7 @@
      "key": "npm/ws",
      "name": "ws",
      "label": "ws",
-     "popularity": 421323056.0,
+     "popularity": 426691290.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -596,7 +596,7 @@
      "key": "npm/jsonwebtoken",
      "name": "jsonwebtoken",
      "label": "jsonwebtoken",
-     "popularity": 80178258.0,
+     "popularity": 80677424.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -607,7 +607,7 @@
      "key": "npm/form-data",
      "name": "form-data",
      "label": "form-data",
-     "popularity": 230720683.0,
+     "popularity": 230480365.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -618,7 +618,7 @@
      "key": "npm/tar",
      "name": "tar",
      "label": "tar",
-     "popularity": 116180565.0,
+     "popularity": 117068679.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -1192,7 +1192,7 @@
      "key": "pypi/fastapi",
      "name": "fastapi",
      "label": "FastAPI",
-     "popularity": 133425280.0,
+     "popularity": 134155128.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": 18.5,
      "worst_7d": "NONE",
@@ -1203,7 +1203,7 @@
      "key": "pypi/flask",
      "name": "flask",
      "label": "Flask",
-     "popularity": 32480945.0,
+     "popularity": 32430599.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": 12.5,
      "worst_7d": "NONE",
@@ -1214,7 +1214,7 @@
      "key": "pypi/django",
      "name": "django",
      "label": "Django",
-     "popularity": 12176204.0,
+     "popularity": 12199826.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": 11.3,
      "worst_7d": "NONE",
@@ -1408,7 +1408,7 @@
      "key": "pypi/requests",
      "name": "requests",
      "label": "requests",
-     "popularity": 330191323.0,
+     "popularity": 331601904.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1419,7 +1419,7 @@
      "key": "pypi/urllib3",
      "name": "urllib3",
      "label": "urllib3",
-     "popularity": 382157206.0,
+     "popularity": 383220098.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1430,7 +1430,7 @@
      "key": "pypi/certifi",
      "name": "certifi",
      "label": "certifi",
-     "popularity": 402529919.0,
+     "popularity": 406211185.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1441,7 +1441,7 @@
      "key": "pypi/cryptography",
      "name": "cryptography",
      "label": "cryptography",
-     "popularity": 345611636.0,
+     "popularity": 346099019.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1452,7 +1452,7 @@
      "key": "pypi/setuptools",
      "name": "setuptools",
      "label": "setuptools",
-     "popularity": 236848858.0,
+     "popularity": 236734270.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1463,7 +1463,7 @@
      "key": "pypi/pyyaml",
      "name": "pyyaml",
      "label": "pyyaml",
-     "popularity": 345803050.0,
+     "popularity": 346183441.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1474,7 +1474,7 @@
      "key": "pypi/pydantic",
      "name": "pydantic",
      "label": "pydantic",
-     "popularity": 306291304.0,
+     "popularity": 309884531.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1485,7 +1485,7 @@
      "key": "pypi/numpy",
      "name": "numpy",
      "label": "numpy",
-     "popularity": 262553897.0,
+     "popularity": 263292889.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1496,7 +1496,7 @@
      "key": "pypi/pandas",
      "name": "pandas",
      "label": "pandas",
-     "popularity": 165103737.0,
+     "popularity": 165353143.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1507,7 +1507,7 @@
      "key": "pypi/jinja2",
      "name": "jinja2",
      "label": "jinja2",
-     "popularity": 153605849.0,
+     "popularity": 153715119.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1518,7 +1518,7 @@
      "key": "pypi/starlette",
      "name": "starlette",
      "label": "starlette",
-     "popularity": 198426031.0,
+     "popularity": 199091500.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1529,7 +1529,7 @@
      "key": "pypi/uvicorn",
      "name": "uvicorn",
      "label": "uvicorn",
-     "popularity": 187924684.0,
+     "popularity": 189978281.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1540,7 +1540,7 @@
      "key": "pypi/httpx",
      "name": "httpx",
      "label": "httpx",
-     "popularity": 223705914.0,
+     "popularity": 227732522.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1551,7 +1551,7 @@
      "key": "pypi/aiohttp",
      "name": "aiohttp",
      "label": "aiohttp",
-     "popularity": 132227080.0,
+     "popularity": 130920897.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1562,7 +1562,7 @@
      "key": "pypi/pillow",
      "name": "pillow",
      "label": "pillow",
-     "popularity": 177017229.0,
+     "popularity": 178465778.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "MEDIUM",
@@ -1596,7 +1596,7 @@
      "key": "pypi/pyjwt",
      "name": "pyjwt",
      "label": "pyjwt",
-     "popularity": 186584569.0,
+     "popularity": 188069748.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1607,7 +1607,7 @@
      "key": "pypi/sqlalchemy",
      "name": "sqlalchemy",
      "label": "sqlalchemy",
-     "popularity": 105342655.0,
+     "popularity": 105661981.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1618,7 +1618,7 @@
      "key": "pypi/lxml",
      "name": "lxml",
      "label": "lxml",
-     "popularity": 104016897.0,
+     "popularity": 105964100.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1629,7 +1629,7 @@
      "key": "pypi/protobuf",
      "name": "protobuf",
      "label": "protobuf",
-     "popularity": 191567107.0,
+     "popularity": 190124117.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1640,7 +1640,7 @@
      "key": "pypi/transformers",
      "name": "transformers",
      "label": "transformers",
-     "popularity": 27844985.0,
+     "popularity": 27984319.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -1676,7 +1676,7 @@
      "key": "pypi/torch",
      "name": "torch",
      "label": "torch",
-     "popularity": 13289034.0,
+     "popularity": 13380488.0,
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": null,
      "worst_7d": "NONE",
@@ -2718,7 +2718,7 @@
      "key": "crates/axum",
      "name": "axum",
      "label": "axum",
-     "popularity": 221207371.0,
+     "popularity": 220874826.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": 3.6,
      "worst_7d": "NONE",
@@ -2729,7 +2729,7 @@
      "key": "crates/deno",
      "name": "deno",
      "label": "Deno",
-     "popularity": 2227.0,
+     "popularity": 2223.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": 4.0,
      "worst_7d": "NONE",
@@ -2740,7 +2740,7 @@
      "key": "crates/tokio",
      "name": "tokio",
      "label": "tokio",
-     "popularity": 408361394.0,
+     "popularity": 408082058.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2751,7 +2751,7 @@
      "key": "crates/hyper",
      "name": "hyper",
      "label": "hyper",
-     "popularity": 377301412.0,
+     "popularity": 376688149.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2762,7 +2762,7 @@
      "key": "crates/reqwest",
      "name": "reqwest",
      "label": "reqwest",
-     "popularity": 344244892.0,
+     "popularity": 343403178.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2773,7 +2773,7 @@
      "key": "crates/h2",
      "name": "h2",
      "label": "h2",
-     "popularity": 286195836.0,
+     "popularity": 285242054.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2784,7 +2784,7 @@
      "key": "crates/rustls",
      "name": "rustls",
      "label": "rustls",
-     "popularity": 374249386.0,
+     "popularity": 373969861.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2795,7 +2795,7 @@
      "key": "crates/openssl",
      "name": "openssl",
      "label": "openssl",
-     "popularity": 103815678.0,
+     "popularity": 103359941.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2806,7 +2806,7 @@
      "key": "crates/ring",
      "name": "ring",
      "label": "ring",
-     "popularity": 318773713.0,
+     "popularity": 318968928.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2817,7 +2817,7 @@
      "key": "crates/serde_json",
      "name": "serde_json",
      "label": "serde_json",
-     "popularity": 581495073.0,
+     "popularity": 581480141.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2889,7 +2889,7 @@
      "key": "crates/regex",
      "name": "regex",
      "label": "regex",
-     "popularity": 430240705.0,
+     "popularity": 429659891.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2900,7 +2900,7 @@
      "key": "crates/url",
      "name": "url",
      "label": "url",
-     "popularity": 362641298.0,
+     "popularity": 362569547.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2911,7 +2911,7 @@
      "key": "crates/sqlx",
      "name": "sqlx",
      "label": "sqlx",
-     "popularity": 76849768.0,
+     "popularity": 76758963.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2922,7 +2922,7 @@
      "key": "crates/zip",
      "name": "zip",
      "label": "zip",
-     "popularity": 138750336.0,
+     "popularity": 138613391.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2943,7 +2943,7 @@
      "key": "packagist/laravel/framework",
      "name": "laravel/framework",
      "label": "Laravel",
-     "popularity": 33837365.0,
+     "popularity": 33388517.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": 7.6,
      "worst_7d": "NONE",
@@ -3503,7 +3503,7 @@
      "key": "packagist/symfony/http-kernel",
      "name": "symfony/http-kernel",
      "label": "Symfony",
-     "popularity": 41290937.0,
+     "popularity": 40602663.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": 4.0,
      "worst_7d": "NONE",
@@ -3864,7 +3864,7 @@
      "key": "packagist/drupal/core",
      "name": "drupal/core",
      "label": "Drupal core",
-     "popularity": 1941237.0,
+     "popularity": 1892047.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": 2.0,
      "worst_7d": "NONE",
@@ -3934,7 +3934,7 @@
      "key": "packagist/guzzlehttp/guzzle",
      "name": "guzzlehttp/guzzle",
      "label": "Guzzle",
-     "popularity": 45364336.0,
+     "popularity": 44300655.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "MEDIUM",
@@ -3970,7 +3970,7 @@
      "key": "packagist/guzzlehttp/psr7",
      "name": "guzzlehttp/psr7",
      "label": "guzzle/psr7",
-     "popularity": 46560797.0,
+     "popularity": 45427955.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3981,7 +3981,7 @@
      "key": "packagist/monolog/monolog",
      "name": "monolog/monolog",
      "label": "Monolog",
-     "popularity": 42572526.0,
+     "popularity": 43002685.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3992,7 +3992,7 @@
      "key": "packagist/twig/twig",
      "name": "twig/twig",
      "label": "Twig",
-     "popularity": 16289839.0,
+     "popularity": 16001154.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4003,7 +4003,7 @@
      "key": "packagist/phpunit/phpunit",
      "name": "phpunit/phpunit",
      "label": "PHPUnit",
-     "popularity": 39355478.0,
+     "popularity": 38964719.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4014,7 +4014,7 @@
      "key": "packagist/league/flysystem",
      "name": "league/flysystem",
      "label": "Flysystem",
-     "popularity": 36811257.0,
+     "popularity": 36397177.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4025,7 +4025,7 @@
      "key": "packagist/league/commonmark",
      "name": "league/commonmark",
      "label": "CommonMark",
-     "popularity": 34904107.0,
+     "popularity": 34731840.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4036,7 +4036,7 @@
      "key": "packagist/nesbot/carbon",
      "name": "nesbot/carbon",
      "label": "Carbon",
-     "popularity": 37419406.0,
+     "popularity": 36513462.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4096,7 +4096,7 @@
      "key": "packagist/phpmailer/phpmailer",
      "name": "phpmailer/phpmailer",
      "label": "PHPMailer",
-     "popularity": 5186634.0,
+     "popularity": 5146471.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4107,7 +4107,7 @@
      "key": "packagist/firebase/php-jwt",
      "name": "firebase/php-jwt",
      "label": "php-jwt",
-     "popularity": 29437007.0,
+     "popularity": 28834895.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4118,7 +4118,7 @@
      "key": "packagist/phpseclib/phpseclib",
      "name": "phpseclib/phpseclib",
      "label": "phpseclib",
-     "popularity": 25925896.0,
+     "popularity": 25360607.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4559,7 +4559,7 @@
      "key": "rubygems/rails",
      "name": "rails",
      "label": "Ruby on Rails",
-     "popularity": 837658682.0,
+     "popularity": 837820983.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": 5.7,
      "worst_7d": "NONE",
@@ -4570,7 +4570,7 @@
      "key": "rubygems/rack",
      "name": "rack",
      "label": "rack",
-     "popularity": 1423598146.0,
+     "popularity": 1423864212.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4711,7 +4711,7 @@
      "key": "rubygems/nokogiri",
      "name": "nokogiri",
      "label": "nokogiri",
-     "popularity": 1330304135.0,
+     "popularity": 1330550913.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4722,7 +4722,7 @@
      "key": "rubygems/puma",
      "name": "puma",
      "label": "puma",
-     "popularity": 651496896.0,
+     "popularity": 651689733.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4733,7 +4733,7 @@
      "key": "rubygems/devise",
      "name": "devise",
      "label": "devise",
-     "popularity": 312884106.0,
+     "popularity": 312958811.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4744,7 +4744,7 @@
      "key": "rubygems/sidekiq",
      "name": "sidekiq",
      "label": "sidekiq",
-     "popularity": 357815509.0,
+     "popularity": 357889030.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4755,7 +4755,7 @@
      "key": "rubygems/faraday",
      "name": "faraday",
      "label": "faraday",
-     "popularity": 1330163665.0,
+     "popularity": 1330338018.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4766,7 +4766,7 @@
      "key": "rubygems/net-imap",
      "name": "net-imap",
      "label": "net-imap",
-     "popularity": 425804866.0,
+     "popularity": 425971021.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4787,7 +4787,7 @@
      "key": "hex/phoenix",
      "name": "phoenix",
      "label": "Phoenix",
-     "popularity": 704039.0,
+     "popularity": 724062.0,
      "popularity_source": "Hex downloads, last week",
      "survey": 2.5,
      "worst_7d": "NONE",
@@ -4827,7 +4827,7 @@
      "key": "hex/phoenix_live_view",
      "name": "phoenix_live_view",
      "label": "LiveView",
-     "popularity": 515274.0,
+     "popularity": 526338.0,
      "popularity_source": "Hex downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -4947,7 +4947,7 @@
      "key": "hex/plug",
      "name": "plug",
      "label": "plug",
-     "popularity": 847678.0,
+     "popularity": 873018.0,
      "popularity_source": "Hex downloads, last week",
      "survey": null,
      "worst_7d": "HIGH",
@@ -5034,7 +5034,7 @@
      "key": "hex/ecto",
      "name": "ecto",
      "label": "ecto",
-     "popularity": 663114.0,
+     "popularity": 681311.0,
      "popularity_source": "Hex downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -5045,7 +5045,7 @@
      "key": "hex/cowboy",
      "name": "cowboy",
      "label": "cowboy",
-     "popularity": 355025.0,
+     "popularity": 355877.0,
      "popularity_source": "Hex downloads, last week",
      "survey": null,
      "worst_7d": "NONE",
@@ -5056,7 +5056,7 @@
      "key": "hex/hackney",
      "name": "hackney",
      "label": "hackney",
-     "popularity": 283223.0,
+     "popularity": 281271.0,
      "popularity_source": "Hex downloads, last week",
      "survey": null,
      "worst_7d": "HIGH",
@@ -5620,504 +5620,6 @@
        "kev_date_added": null,
        "epss": 0.01944,
        "epss_percentile": 0.81383
-      },
-      {
-       "id": "BIT-libphp-2026-15353",
-       "aliases": [
-        "BIT-php-2026-15353",
-        "BIT-php-min-2026-15353",
-        "CVE-2026-15353",
-        "GHSA-q23r-hr55-xmpg"
-       ],
-       "cves": [
-        "CVE-2026-15353"
-       ],
-       "published": "2026-11-27T05:47:12Z",
-       "summary": "SOAP information disclosure through malformed array dimensions",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 6.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "8.2.36",
-        "8.3.37",
-        "8.4.28",
-        "8.5.13"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-libphp-2026-15353",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00839,
-       "epss_percentile": 0.59632
-      },
-      {
-       "id": "BIT-libphp-2026-129538",
-       "aliases": [
-        "BIT-php-2026-129538",
-        "BIT-php-min-2026-129538",
-        "CVE-2026-129538",
-        "GHSA-5j3f-64r7-f564"
-       ],
-       "cves": [
-        "CVE-2026-129538"
-       ],
-       "published": "2026-11-27T05:47:10Z",
-       "summary": "PHP-CGI out-of-bounds read and write during PATH_INFO correction",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 6.9,
-       "cvss_source": "NVD",
-       "fixed": [
-        "8.2.36",
-        "8.3.37",
-        "8.4.28",
-        "8.5.13"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-libphp-2026-129538",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.16452,
-       "epss_percentile": 0.9716
-      },
-      {
-       "id": "BIT-libphp-2026-129506",
-       "aliases": [
-        "BIT-php-2026-129506",
-        "BIT-php-min-2026-129506",
-        "CVE-2026-129506",
-        "GHSA-4646-p932-gw34"
-       ],
-       "cves": [
-        "CVE-2026-129506"
-       ],
-       "published": "2026-11-27T05:47:09Z",
-       "summary": "SOAP use-after-free when processing DTD entity references",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 6.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "8.2.36",
-        "8.3.37",
-        "8.4.28",
-        "8.5.13"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-libphp-2026-129506",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.02609,
-       "epss_percentile": 0.86283
-      },
-      {
-       "id": "BIT-libphp-2026-129501",
-       "aliases": [
-        "BIT-php-2026-129501",
-        "BIT-php-min-2026-129501",
-        "CVE-2026-129501",
-        "GHSA-x8r7-mg3g-74hg"
-       ],
-       "cves": [
-        "CVE-2026-129501"
-       ],
-       "published": "2026-11-27T05:47:08Z",
-       "summary": "Double free during DOM XML serialization",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 6.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "8.4.28",
-        "8.5.13"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-libphp-2026-129501",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.0065,
-       "epss_percentile": 0.5263
-      },
-      {
-       "id": "BIT-libphp-2026-129496",
-       "aliases": [
-        "BIT-php-2026-129496",
-        "BIT-php-min-2026-129496",
-        "CVE-2026-129496",
-        "GHSA-gr4f-wgx5-jpfv"
-       ],
-       "cves": [
-        "CVE-2026-129496"
-       ],
-       "published": "2026-11-27T05:47:07Z",
-       "summary": "Timezone cache use-after-free can lead to remote code execution",
-       "severity": "CRITICAL",
-       "severity_source": "Bitnami",
-       "cvss": 9.2,
-       "cvss_source": "NVD",
-       "fixed": [
-        "8.2.36",
-        "8.3.37",
-        "8.4.28",
-        "8.5.13"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-libphp-2026-129496",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.1474,
-       "epss_percentile": 0.96868
-      },
-      {
-       "id": "BIT-libphp-2026-129481",
-       "aliases": [
-        "BIT-php-2026-129481",
-        "BIT-php-min-2026-129481",
-        "CVE-2026-129481",
-        "GHSA-g3vh-838c-65v7"
-       ],
-       "cves": [
-        "CVE-2026-129481"
-       ],
-       "published": "2026-11-27T05:47:06Z",
-       "summary": "Use-after-free after interrupted session shutdown",
-       "severity": "CRITICAL",
-       "severity_source": "Bitnami",
-       "cvss": 9.2,
-       "cvss_source": "NVD",
-       "fixed": [
-        "8.3.37",
-        "8.4.28",
-        "8.5.13"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-libphp-2026-129481",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.08638,
-       "epss_percentile": 0.95376
-      },
-      {
-       "id": "BIT-libphp-2026-129474",
-       "aliases": [
-        "BIT-php-2026-129474",
-        "BIT-php-min-2026-129474",
-        "CVE-2026-129474",
-        "GHSA-8mjj-2r7p-4hg2"
-       ],
-       "cves": [
-        "CVE-2026-129474"
-       ],
-       "published": "2026-11-27T05:47:05Z",
-       "summary": "Use-after-free in magic method backtraces can lead to remote code execution",
-       "severity": "CRITICAL",
-       "severity_source": "Bitnami",
-       "cvss": 9.2,
-       "cvss_source": "NVD",
-       "fixed": [
-        "8.5.13"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-libphp-2026-129474",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.21169,
-       "epss_percentile": 0.97715
-      },
-      {
-       "id": "BIT-libphp-2026-129438",
-       "aliases": [
-        "BIT-php-2026-129438",
-        "BIT-php-min-2026-129438",
-        "CVE-2026-129438",
-        "GHSA-mg3p-mxj9-g2mm"
-       ],
-       "cves": [
-        "CVE-2026-129438"
-       ],
-       "published": "2026-11-27T05:47:04Z",
-       "summary": "Incorrect RFC 3986 URI serialization for oversized input",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 6.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "8.5.13"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-libphp-2026-129438",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00562,
-       "epss_percentile": 0.47982
-      },
-      {
-       "id": "BIT-libphp-2026-129292",
-       "aliases": [
-        "BIT-php-2026-129292",
-        "BIT-php-min-2026-129292",
-        "CVE-2026-129292",
-        "GHSA-3mg3-cr28-46gc"
-       ],
-       "cves": [
-        "CVE-2026-129292"
-       ],
-       "published": "2026-11-27T05:47:04Z",
-       "summary": "PHP-FPM status endpoint XSS via unescaped user and script fields",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 5.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "8.2.36",
-        "8.3.37",
-        "8.4.28",
-        "8.5.13"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-libphp-2026-129292",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.0107,
-       "epss_percentile": 0.66709
-      },
-      {
-       "id": "BIT-libphp-2026-129291",
-       "aliases": [
-        "BIT-php-2026-129291",
-        "BIT-php-min-2026-129291",
-        "CVE-2026-129291",
-        "GHSA-jm4m-qfqx-967m"
-       ],
-       "cves": [
-        "CVE-2026-129291"
-       ],
-       "published": "2026-11-27T05:47:03Z",
-       "summary": "PHP-FPM epoll use-after-free can lead to local privilege escalation",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "8.2.36",
-        "8.3.37",
-        "8.4.28",
-        "8.5.13"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-libphp-2026-129291",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.02365,
-       "epss_percentile": 0.84778
-      },
-      {
-       "id": "BIT-libphp-2026-129289",
-       "aliases": [
-        "BIT-php-2026-129289",
-        "BIT-php-min-2026-129289",
-        "CVE-2026-129289",
-        "GHSA-qc49-hpvq-g2w6"
-       ],
-       "cves": [
-        "CVE-2026-129289"
-       ],
-       "published": "2026-11-27T05:47:02Z",
-       "summary": "PHP-FPM request smuggling through an unread HTTP request body",
-       "severity": "CRITICAL",
-       "severity_source": "Bitnami",
-       "cvss": 9.2,
-       "cvss_source": "NVD",
-       "fixed": [
-        "8.2.36",
-        "8.3.37",
-        "8.4.28",
-        "8.5.13"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-libphp-2026-129289",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.52915,
-       "epss_percentile": 0.99028
-      },
-      {
-       "id": "BIT-libphp-2026-129182",
-       "aliases": [
-        "BIT-php-2026-129182",
-        "BIT-php-min-2026-129182",
-        "CVE-2026-129182",
-        "GHSA-2fjv-p558-g82m"
-       ],
-       "cves": [
-        "CVE-2026-129182"
-       ],
-       "published": "2026-11-27T05:47:01Z",
-       "summary": "Use-after-free via repopulation of last_fatal_error_backtrace global after shutdown",
-       "severity": "CRITICAL",
-       "severity_source": "Bitnami",
-       "cvss": 9.2,
-       "cvss_source": "NVD",
-       "fixed": [
-        "8.5.13"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-libphp-2026-129182",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.31249,
-       "epss_percentile": 0.98359
-      },
-      {
-       "id": "BIT-libphp-2026-128090",
-       "aliases": [
-        "BIT-php-2026-128090",
-        "BIT-php-min-2026-128090",
-        "CVE-2026-128090",
-        "GHSA-68fq-fh7h-f8gr"
-       ],
-       "cves": [
-        "CVE-2026-128090"
-       ],
-       "published": "2026-11-27T05:47:00Z",
-       "summary": "PHAR OpenSSL signature bypass via algorithm downgrade",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 7.7,
-       "cvss_source": "NVD",
-       "fixed": [
-        "8.2.36",
-        "8.3.37",
-        "8.4.28",
-        "8.5.13"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-libphp-2026-128090",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00318,
-       "epss_percentile": 0.2605
-      },
-      {
-       "id": "BIT-libphp-2026-128064",
-       "aliases": [
-        "BIT-php-2026-128064",
-        "BIT-php-min-2026-128064",
-        "CVE-2026-128064",
-        "GHSA-f6gg-rchx-xw8j"
-       ],
-       "cves": [
-        "CVE-2026-128064"
-       ],
-       "published": "2026-11-27T05:46:59Z",
-       "summary": "Mixed-case HTTPS and FTPS URLs can expose data in plaintext",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.2,
-       "cvss_source": "NVD",
-       "fixed": [
-        "8.2.36",
-        "8.3.37",
-        "8.4.28",
-        "8.5.13"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-libphp-2026-128064",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.003,
-       "epss_percentile": 0.23744
-      },
-      {
-       "id": "BIT-libphp-2026-127960",
-       "aliases": [
-        "BIT-php-2026-127960",
-        "BIT-php-min-2026-127960",
-        "CVE-2026-127960",
-        "GHSA-mmf9-xm3v-hg2x"
-       ],
-       "cves": [
-        "CVE-2026-127960"
-       ],
-       "published": "2026-11-27T05:46:58Z",
-       "summary": "Denial of service through folded HTTP response headers",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.7,
-       "cvss_source": "NVD",
-       "fixed": [
-        "8.2.36",
-        "8.3.37",
-        "8.4.28",
-        "8.5.13"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-libphp-2026-127960",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00429,
-       "epss_percentile": 0.38594
-      },
-      {
-       "id": "BIT-libphp-2026-126714",
-       "aliases": [
-        "BIT-php-2026-126714",
-        "BIT-php-min-2026-126714",
-        "CVE-2026-126714",
-        "GHSA-fm2m-fjf5-v3cp"
-       ],
-       "cves": [
-        "CVE-2026-126714"
-       ],
-       "published": "2026-11-27T05:46:57Z",
-       "summary": "Partially overwritten session files can lead to remote code execution",
-       "severity": "CRITICAL",
-       "severity_source": "Bitnami",
-       "cvss": 9.2,
-       "cvss_source": "NVD",
-       "fixed": [
-        "8.2.36",
-        "8.3.37",
-        "8.4.28",
-        "8.5.13"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-libphp-2026-126714",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.316,
-       "epss_percentile": 0.98377
-      },
-      {
-       "id": "BIT-libphp-2026-115560",
-       "aliases": [
-        "BIT-php-2026-115560",
-        "BIT-php-min-2026-115560",
-        "CVE-2026-115560",
-        "GHSA-658j-r8rw-q6mx"
-       ],
-       "cves": [
-        "CVE-2026-115560"
-       ],
-       "published": "2026-11-27T05:46:56Z",
-       "summary": "Session serializer mismatch can lead to remote code execution",
-       "severity": "CRITICAL",
-       "severity_source": "Bitnami",
-       "cvss": 9.2,
-       "cvss_source": "NVD",
-       "fixed": [
-        "8.2.36",
-        "8.3.37",
-        "8.4.28",
-        "8.5.13"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-libphp-2026-115560",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.88119,
-       "epss_percentile": 0.99772
       }
      ]
     },
@@ -6611,406 +6113,6 @@
        "kev_date_added": null,
        "epss": 0.00315,
        "epss_percentile": 0.25667
-      },
-      {
-       "id": "BIT-node-2026-126051",
-       "aliases": [
-        "BIT-node-min-2026-126051",
-        "CVE-2026-126051"
-       ],
-       "cves": [
-        "CVE-2026-126051"
-       ],
-       "published": "2026-11-27T05:50:54Z",
-       "summary": "Node.js is vulnerable to a remotely triggerable uncaught exception in TLS servers via deferred handshake callbacks",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 7.5,
-       "cvss_source": "NVD",
-       "fixed": [
-        "24.22.3",
-        "26.13.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-node-2026-126051",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.0145,
-       "epss_percentile": 0.74919
-      },
-      {
-       "id": "BIT-node-2026-123877",
-       "aliases": [
-        "BIT-node-min-2026-123877",
-        "CVE-2026-123877"
-       ],
-       "cves": [
-        "CVE-2026-123877"
-       ],
-       "published": "2026-11-27T05:50:53Z",
-       "summary": "Node.js is vulnerable to a certificate validation bypass in https.Agent via cross-policy TLS session reuse",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 6.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "22.23.5",
-        "24.22.3",
-        "26.13.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-node-2026-123877",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00285,
-       "epss_percentile": 0.21794
-      },
-      {
-       "id": "BIT-node-2026-123875",
-       "aliases": [
-        "BIT-node-min-2026-123875",
-        "CVE-2026-123875"
-       ],
-       "cves": [
-        "CVE-2026-123875"
-       ],
-       "published": "2026-11-27T05:50:52Z",
-       "summary": "Node.js is vulnerable to an HTTP/2 denial of service via a NULL pointer dereference when a respondWithFile() download is cancelled",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 5.9,
-       "cvss_source": "NVD",
-       "fixed": [
-        "22.23.5",
-        "24.22.3",
-        "26.13.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-node-2026-123875",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00575,
-       "epss_percentile": 0.48723
-      },
-      {
-       "id": "BIT-node-2026-123874",
-       "aliases": [
-        "BIT-node-min-2026-123874",
-        "CVE-2026-123874"
-       ],
-       "cves": [
-        "CVE-2026-123874"
-       ],
-       "published": "2026-11-27T05:50:51Z",
-       "summary": "Node.js is vulnerable to an HTTP/2 use-after-free via respondWithFile() stream reset during a pending write",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 7.5,
-       "cvss_source": "NVD",
-       "fixed": [
-        "24.22.3",
-        "26.13.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-node-2026-123874",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00684,
-       "epss_percentile": 0.54139
-      },
-      {
-       "id": "BIT-node-2026-123872",
-       "aliases": [
-        "BIT-node-min-2026-123872",
-        "CVE-2026-123872"
-       ],
-       "cves": [
-        "CVE-2026-123872"
-       ],
-       "published": "2026-11-27T05:50:50Z",
-       "summary": "Node.js is vulnerable to a client certificate authentication bypass via TLS 1.2 renegotiation servername change",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.1,
-       "cvss_source": "NVD",
-       "fixed": [
-        "22.23.5",
-        "24.22.3",
-        "26.13.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-node-2026-123872",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00845,
-       "epss_percentile": 0.59814
-      },
-      {
-       "id": "BIT-node-2026-123871",
-       "aliases": [
-        "BIT-node-min-2026-123871",
-        "CVE-2026-123871"
-       ],
-       "cves": [
-        "CVE-2026-123871"
-       ],
-       "published": "2026-11-27T05:50:49Z",
-       "summary": "Node.js is vulnerable to proxy credential disclosure via ERR_PROXY_INVALID_CONFIG error messages",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 6.2,
-       "cvss_source": "NVD",
-       "fixed": [
-        "22.23.5",
-        "24.22.3",
-        "26.13.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-node-2026-123871",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00384,
-       "epss_percentile": 0.34041
-      },
-      {
-       "id": "BIT-node-2026-123868",
-       "aliases": [
-        "BIT-node-min-2026-123868",
-        "CVE-2026-123868"
-       ],
-       "cves": [
-        "CVE-2026-123868"
-       ],
-       "published": "2026-11-27T05:50:48Z",
-       "summary": "Node.js is vulnerable to an HTTP/2 memory exhaustion denial of service via unaccounted inbound DATA on an undrained stream",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 5.9,
-       "cvss_source": "NVD",
-       "fixed": [
-        "24.22.3",
-        "26.13.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-node-2026-123868",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00922,
-       "epss_percentile": 0.62151
-      },
-      {
-       "id": "BIT-node-2026-123867",
-       "aliases": [
-        "BIT-node-min-2026-123867",
-        "CVE-2026-123867"
-       ],
-       "cves": [
-        "CVE-2026-123867"
-       ],
-       "published": "2026-11-27T05:50:47Z",
-       "summary": "Node.js is vulnerable to a per-host mTLS authorization bypass via a CA-only SNI context failing open to the default CA",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 4.2,
-       "cvss_source": "NVD",
-       "fixed": [
-        "22.23.5",
-        "24.22.3",
-        "26.13.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-node-2026-123867",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00307,
-       "epss_percentile": 0.24593
-      },
-      {
-       "id": "BIT-node-2026-123866",
-       "aliases": [
-        "BIT-node-min-2026-123866",
-        "CVE-2026-123866"
-       ],
-       "cves": [
-        "CVE-2026-123866"
-       ],
-       "published": "2026-11-27T05:50:46Z",
-       "summary": "Node.js is vulnerable to HTTP/2 response memory disclosure via a use-after-free during stream teardown",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 7.5,
-       "cvss_source": "NVD",
-       "fixed": [
-        "22.23.5",
-        "24.22.3",
-        "26.13.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-node-2026-123866",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00593,
-       "epss_percentile": 0.49685
-      },
-      {
-       "id": "BIT-node-2026-123865",
-       "aliases": [
-        "BIT-node-min-2026-123865",
-        "CVE-2026-123865"
-       ],
-       "cves": [
-        "CVE-2026-123865"
-       ],
-       "published": "2026-11-27T05:50:45Z",
-       "summary": "Node.js is vulnerable to an HTTP/2 memory and file-descriptor leak via a protocol error during session shutdown",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 7.5,
-       "cvss_source": "NVD",
-       "fixed": [
-        "22.23.5",
-        "24.22.3",
-        "26.13.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-node-2026-123865",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.01319,
-       "epss_percentile": 0.72483
-      },
-      {
-       "id": "BIT-node-2026-123864",
-       "aliases": [
-        "BIT-node-min-2026-123864",
-        "CVE-2026-123864"
-       ],
-       "cves": [
-        "CVE-2026-123864"
-       ],
-       "published": "2026-11-27T05:50:44Z",
-       "summary": "Node.js is vulnerable to cross-connection memory disclosure via TLS write re-entrancy in the HTTPS request parser",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.1,
-       "cvss_source": "NVD",
-       "fixed": [
-        "22.23.5",
-        "24.22.3",
-        "26.13.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-node-2026-123864",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00402,
-       "epss_percentile": 0.3605
-      },
-      {
-       "id": "BIT-node-2026-123863",
-       "aliases": [
-        "BIT-node-min-2026-123863",
-        "CVE-2026-123863"
-       ],
-       "cves": [
-        "CVE-2026-123863"
-       ],
-       "published": "2026-11-27T05:50:43Z",
-       "summary": "Node.js is vulnerable to a remote HTTP/2 denial of service via a reachable assertion in Http2Session teardown",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.2,
-       "cvss_source": "NVD",
-       "fixed": [
-        "24.22.3",
-        "26.13.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-node-2026-123863",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00567,
-       "epss_percentile": 0.48282
-      },
-      {
-       "id": "BIT-node-2026-123862",
-       "aliases": [
-        "BIT-node-min-2026-123862",
-        "CVE-2026-123862"
-       ],
-       "cves": [
-        "CVE-2026-123862"
-       ],
-       "published": "2026-11-27T05:50:42Z",
-       "summary": "Node.js is vulnerable to a zlib denial of service via a stream destroy during a pending params() call",
-       "severity": "LOW",
-       "severity_source": "Bitnami",
-       "cvss": 2.9,
-       "cvss_source": "NVD",
-       "fixed": [
-        "22.23.5",
-        "24.22.3",
-        "26.13.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-node-2026-123862",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00185,
-       "epss_percentile": 0.0792
-      },
-      {
-       "id": "BIT-node-2026-123829",
-       "aliases": [
-        "BIT-node-min-2026-123829",
-        "CVE-2026-123829"
-       ],
-       "cves": [
-        "CVE-2026-123829"
-       ],
-       "published": "2026-11-27T05:50:41Z",
-       "summary": "Node.js is vulnerable to Permission Model file-name disclosure via recursive fs.watch",
-       "severity": "LOW",
-       "severity_source": "Bitnami",
-       "cvss": 2.5,
-       "cvss_source": "NVD",
-       "fixed": [
-        "22.23.5",
-        "24.22.3",
-        "26.13.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-node-2026-123829",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00165,
-       "epss_percentile": 0.05502
-      },
-      {
-       "id": "BIT-node-2026-123828",
-       "aliases": [
-        "BIT-node-min-2026-123828",
-        "CVE-2026-123828"
-       ],
-       "cves": [
-        "CVE-2026-123828"
-       ],
-       "published": "2026-11-27T05:50:40Z",
-       "summary": "Node.js is vulnerable to a heap buffer overflow in HTTP/2 session.altsvc() via a long origin",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 5.9,
-       "cvss_source": "NVD",
-       "fixed": [
-        "24.22.3",
-        "26.13.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-node-2026-123828",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00757,
-       "epss_percentile": 0.5691
       }
      ]
     },
@@ -7105,112 +6207,6 @@
        "kev_date_added": null,
        "epss": 0.01593,
        "epss_percentile": 0.77143
-      },
-      {
-       "id": "BIT-libpython-2026-19552",
-       "aliases": [
-        "BIT-python-2026-19552",
-        "BIT-python-min-2026-19552",
-        "CVE-2026-19552",
-        "PSF-2026-56"
-       ],
-       "cves": [
-        "CVE-2026-19552"
-       ],
-       "published": "2026-11-27T05:46:27Z",
-       "summary": "ssl.get_server_certificate(addr, ca_certs=...) verifies the chain but never the identity",
-       "severity": "NONE",
-       "severity_source": "NVD",
-       "cvss": 0.0,
-       "cvss_source": "NVD",
-       "fixed": [],
-       "url": "https://osv.dev/vulnerability/BIT-libpython-2026-19552",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00341,
-       "epss_percentile": 0.2889
-      },
-      {
-       "id": "BIT-libpython-2026-16052",
-       "aliases": [
-        "BIT-python-2026-16052",
-        "BIT-python-min-2026-16052",
-        "CVE-2026-16052",
-        "PSF-2026-55"
-       ],
-       "cves": [
-        "CVE-2026-16052"
-       ],
-       "published": "2026-11-27T05:46:22Z",
-       "summary": "Cookie Attribute Injection via Unescaped Semicolons in http.cookies.Morsel",
-       "severity": "LOW",
-       "severity_source": "Bitnami",
-       "cvss": 2.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "3.16.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-libpython-2026-16052",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00478,
-       "epss_percentile": 0.42531
-      },
-      {
-       "id": "BIT-libpython-2026-115791",
-       "aliases": [
-        "BIT-python-2026-115791",
-        "BIT-python-min-2026-115791",
-        "CVE-2026-115791",
-        "PSF-2026-51"
-       ],
-       "cves": [
-        "CVE-2026-115791"
-       ],
-       "published": "2026-11-27T05:46:07Z",
-       "summary": "Prevent shadowing stdlib in gzip/tarfile/zipfile CLI during extraction",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 5.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "3.16.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-libpython-2026-115791",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00169,
-       "epss_percentile": 0.06089
-      },
-      {
-       "id": "BIT-libpython-2026-115559",
-       "aliases": [
-        "BIT-python-2026-115559",
-        "BIT-python-min-2026-115559",
-        "CVE-2026-115559",
-        "PSF-2026-50"
-       ],
-       "cves": [
-        "CVE-2026-115559"
-       ],
-       "published": "2026-11-27T05:46:06Z",
-       "summary": "imaplib STARTTLS serves plaintext bytes buffered before the handshake as if they came over TLS",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 6.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "3.16.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-libpython-2026-115559",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00315,
-       "epss_percentile": 0.25609
       }
      ]
     },
@@ -7290,1862 +6286,6 @@
        "kev_date_added": null,
        "epss": 0.0043,
        "epss_percentile": 0.38701
-      },
-      {
-       "id": "BIT-java-2026-91487",
-       "aliases": [
-        "BIT-java-min-2026-91487",
-        "BIT-jre-2026-91487",
-        "CVE-2026-91487"
-       ],
-       "cves": [
-        "CVE-2026-91487"
-       ],
-       "published": "2026-11-27T05:47:43Z",
-       "summary": "Vulnerability in Oracle Java SE (component: Compiler).  Supported versions that are affected are Oracle Java SE: 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27; Oracle GraalVM for JDK: 17.0.20.1 and  21.0.12.1; Oracle GraalVM Enterprise Edition: 21.3.19.1.1. Difficult to exploit vulnerabi",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 4.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511",
-        "11.0.33",
-        "17.0.21",
-        "21.0.13",
-        "25.0.5",
-        "27.0.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-91487",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00175,
-       "epss_percentile": 0.06765
-      },
-      {
-       "id": "BIT-java-2026-91484",
-       "aliases": [
-        "BIT-java-min-2026-91484",
-        "BIT-jre-2026-91484",
-        "CVE-2026-91484"
-       ],
-       "cves": [
-        "CVE-2026-91484"
-       ],
-       "published": "2026-11-27T05:47:42Z",
-       "summary": "Vulnerability in Oracle Java SE (component: Java plugin).  Supported versions that are affected are Oracle Java SE: 8u503 and  8u503-perf. Difficult to exploit vulnerability allows low privileged attacker with logon to the infrastructure where Oracle Java SE executes to compromise Oracle Java SE.  W",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 7.5,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-91484",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00123,
-       "epss_percentile": 0.02064
-      },
-      {
-       "id": "BIT-java-2026-91464",
-       "aliases": [
-        "BIT-java-min-2026-91464",
-        "BIT-jre-2026-91464",
-        "CVE-2026-91464"
-       ],
-       "cves": [
-        "CVE-2026-91464"
-       ],
-       "published": "2026-11-27T05:47:41Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: JGSS).  Supported versions that are affected are Oracle Java SE: 8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27; Oracle GraalVM for JDK: 17.0.20.1 an",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 5.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511",
-        "11.0.33",
-        "17.0.21",
-        "21.0.13",
-        "25.0.5",
-        "27.0.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-91464",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00337,
-       "epss_percentile": 0.28272
-      },
-      {
-       "id": "BIT-java-2026-91463",
-       "aliases": [
-        "BIT-java-min-2026-91463",
-        "BIT-jre-2026-91463",
-        "CVE-2026-91463"
-       ],
-       "cves": [
-        "CVE-2026-91463"
-       ],
-       "published": "2026-11-27T05:47:40Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: JGSS).  Supported versions that are affected are Oracle Java SE: 8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27; Oracle GraalVM for JDK: 17.0.20.1 an",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 5.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511",
-        "11.0.33",
-        "17.0.21",
-        "21.0.13",
-        "25.0.5",
-        "27.0.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-91463",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00269,
-       "epss_percentile": 0.1965
-      },
-      {
-       "id": "BIT-java-2026-91462",
-       "aliases": [
-        "BIT-java-min-2026-91462",
-        "BIT-jre-2026-91462",
-        "CVE-2026-91462"
-       ],
-       "cves": [
-        "CVE-2026-91462"
-       ],
-       "published": "2026-11-27T05:47:39Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: JGSS).  Supported versions that are affected are Oracle Java SE: 8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27;    Oracle GraalVM for JDK: 17.0.20.1",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 5.9,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511",
-        "11.0.33",
-        "17.0.21",
-        "21.0.13",
-        "25.0.5",
-        "27.0.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-91462",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.0028,
-       "epss_percentile": 0.21197
-      },
-      {
-       "id": "BIT-java-2026-91453",
-       "aliases": [
-        "BIT-java-min-2026-91453",
-        "BIT-jre-2026-91453",
-        "CVE-2026-91453"
-       ],
-       "cves": [
-        "CVE-2026-91453"
-       ],
-       "published": "2026-11-27T05:47:38Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Lightweight HTTP Server).  Supported versions that are affected are Oracle Java SE: 8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27; Oracle GraalVM fo",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 5.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511",
-        "11.0.33",
-        "17.0.21",
-        "21.0.13",
-        "25.0.5",
-        "27.0.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-91453",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00296,
-       "epss_percentile": 0.23228
-      },
-      {
-       "id": "BIT-java-2026-91461",
-       "aliases": [
-        "BIT-java-min-2026-91461",
-        "BIT-jre-2026-91461",
-        "CVE-2026-91461"
-       ],
-       "cves": [
-        "CVE-2026-91461"
-       ],
-       "published": "2026-11-27T05:47:38Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: JSSE).  Supported versions that are affected are Oracle Java SE: 8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27; Oracle GraalVM for JDK: 17.0.20.1 an",
-       "severity": "LOW",
-       "severity_source": "Bitnami",
-       "cvss": 3.7,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511",
-        "11.0.33",
-        "17.0.21",
-        "21.0.13",
-        "25.0.5",
-        "27.0.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-91461",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00195,
-       "epss_percentile": 0.09086
-      },
-      {
-       "id": "BIT-java-2026-91452",
-       "aliases": [
-        "BIT-java-min-2026-91452",
-        "BIT-jre-2026-91452",
-        "CVE-2026-91452"
-       ],
-       "cves": [
-        "CVE-2026-91452"
-       ],
-       "published": "2026-11-27T05:47:37Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Networking).  Supported versions that are affected are Oracle Java SE: 8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27; Oracle GraalVM for JDK: 17.0.2",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 5.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511",
-        "11.0.33",
-        "17.0.21",
-        "21.0.13",
-        "25.0.5",
-        "27.0.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-91452",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00296,
-       "epss_percentile": 0.23228
-      },
-      {
-       "id": "BIT-java-2026-91451",
-       "aliases": [
-        "BIT-java-min-2026-91451",
-        "BIT-jre-2026-91451",
-        "CVE-2026-91451"
-       ],
-       "cves": [
-        "CVE-2026-91451"
-       ],
-       "published": "2026-11-27T05:47:36Z",
-       "summary": "Vulnerability in Oracle Java SE (component: Networking).  Supported versions that are affected are Oracle Java SE: 8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1; Oracle GraalVM for JDK: 17.0.20.1 and  21.0.12.1; Oracle GraalVM Enterprise Edition: 21.3.19.1.1. Easily exploitable vulner",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 5.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511",
-        "11.0.33",
-        "17.0.21",
-        "21.0.13",
-        "25.0.5"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-91451",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00296,
-       "epss_percentile": 0.23228
-      },
-      {
-       "id": "BIT-java-2026-91418",
-       "aliases": [
-        "BIT-java-min-2026-91418",
-        "BIT-jre-2026-91418",
-        "CVE-2026-91418"
-       ],
-       "cves": [
-        "CVE-2026-91418"
-       ],
-       "published": "2026-11-27T05:47:35Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle JavaFX, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: ImageIO).  Supported versions that are affected are Oracle Java SE: 8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27; Oracle JavaFX: 21.",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 5.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511",
-        "11.0.33",
-        "17.0.21",
-        "21.0.13",
-        "25.0.5",
-        "27.0.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-91418",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00411,
-       "epss_percentile": 0.3698
-      },
-      {
-       "id": "BIT-java-2026-91417",
-       "aliases": [
-        "BIT-java-min-2026-91417",
-        "BIT-jre-2026-91417",
-        "CVE-2026-91417"
-       ],
-       "cves": [
-        "CVE-2026-91417"
-       ],
-       "published": "2026-11-27T05:47:34Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: CORBA).  Supported versions that are affected are Oracle Java SE: 8u503 and  8u503-perf; Oracle GraalVM Enterprise Edition: 21.3.19.1.1. Easily exploitable vulnerability allows unauthenticate",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 5.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-91417",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00306,
-       "epss_percentile": 0.24529
-      },
-      {
-       "id": "BIT-java-2026-91415",
-       "aliases": [
-        "BIT-java-min-2026-91415",
-        "BIT-jre-2026-91415",
-        "CVE-2026-91415"
-       ],
-       "cves": [
-        "CVE-2026-91415"
-       ],
-       "published": "2026-11-27T05:47:33Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: 2D).  Supported versions that are affected are Oracle Java SE: 8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27; Oracle GraalVM for JDK: 17.0.20.1 and ",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 7.0,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511",
-        "11.0.33",
-        "17.0.21",
-        "21.0.13",
-        "25.0.5",
-        "27.0.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-91415",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00249,
-       "epss_percentile": 0.16693
-      },
-      {
-       "id": "BIT-java-2026-91411",
-       "aliases": [
-        "BIT-java-min-2026-91411",
-        "BIT-jre-2026-91411",
-        "CVE-2026-91411"
-       ],
-       "cves": [
-        "CVE-2026-91411"
-       ],
-       "published": "2026-11-27T05:47:32Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: JGSS).  Supported versions that are affected are Oracle Java SE: 8u503, 8u503-perf, 11.0.32.1;    Oracle GraalVM for JDK: 17.0.20.1 and  21.0.12.1;   Oracle GraalVM En",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 6.5,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511",
-        "11.0.33"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-91411",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00267,
-       "epss_percentile": 0.19298
-      },
-      {
-       "id": "BIT-java-2026-91410",
-       "aliases": [
-        "BIT-java-min-2026-91410",
-        "BIT-jre-2026-91410",
-        "CVE-2026-91410"
-       ],
-       "cves": [
-        "CVE-2026-91410"
-       ],
-       "published": "2026-11-27T05:47:31Z",
-       "summary": "Vulnerability in Oracle Java SE (component: Libraries).  Supported versions that are affected are Oracle Java SE: 8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1; Oracle GraalVM for JDK: 17.0.20.1 and  21.0.12.1; Oracle GraalVM Enterprise Edition: 21.3.19.1.1. Easily exploitable vulnera",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 5.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511",
-        "11.0.33",
-        "17.0.21",
-        "21.0.13",
-        "25.0.5"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-91410",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00306,
-       "epss_percentile": 0.24529
-      },
-      {
-       "id": "BIT-java-2026-91409",
-       "aliases": [
-        "BIT-java-min-2026-91409",
-        "BIT-jre-2026-91409",
-        "CVE-2026-91409"
-       ],
-       "cves": [
-        "CVE-2026-91409"
-       ],
-       "published": "2026-11-27T05:47:30Z",
-       "summary": "Vulnerability in Oracle Java SE (component: Networking).   The supported version that is affected is Oracle Java SE: 27. Difficult to exploit vulnerability allows unauthenticated attacker with network access via multiple protocols to compromise Oracle Java SE.  Successful attacks of this vulnerabili",
-       "severity": "LOW",
-       "severity_source": "Bitnami",
-       "cvss": 3.7,
-       "cvss_source": "NVD",
-       "fixed": [
-        "27.0.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-91409",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00379,
-       "epss_percentile": 0.33438
-      },
-      {
-       "id": "BIT-java-2026-91402",
-       "aliases": [
-        "BIT-java-min-2026-91402",
-        "BIT-jre-2026-91402",
-        "CVE-2026-91402"
-       ],
-       "cves": [
-        "CVE-2026-91402"
-       ],
-       "published": "2026-11-27T05:47:29Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle JavaFX, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: JavaFX).  Supported versions that are affected are Oracle Java SE: 8u503; Oracle JavaFX: 21.0.12, 25.0.4 and  27; Oracle GraalVM Enterprise Edition: 21.3.19.1.1. Difficult to e",
-       "severity": "LOW",
-       "severity_source": "Bitnami",
-       "cvss": 3.1,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-91402",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00243,
-       "epss_percentile": 0.15855
-      },
-      {
-       "id": "BIT-java-2026-91400",
-       "aliases": [
-        "BIT-java-min-2026-91400",
-        "BIT-jre-2026-91400",
-        "CVE-2026-91400"
-       ],
-       "cves": [
-        "CVE-2026-91400"
-       ],
-       "published": "2026-11-27T05:47:28Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Sound).  Supported versions that are affected are Oracle Java SE: 8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27; Oracle GraalVM for JDK: 17.0.20.1 a",
-       "severity": "LOW",
-       "severity_source": "Bitnami",
-       "cvss": 3.1,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511",
-        "11.0.33",
-        "17.0.21",
-        "21.0.13",
-        "25.0.5",
-        "27.0.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-91400",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00323,
-       "epss_percentile": 0.26645
-      },
-      {
-       "id": "BIT-java-2026-91398",
-       "aliases": [
-        "BIT-java-min-2026-91398",
-        "BIT-jre-2026-91398",
-        "CVE-2026-91398"
-       ],
-       "cves": [
-        "CVE-2026-91398"
-       ],
-       "published": "2026-11-27T05:47:27Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Networking).  Supported versions that are affected are Oracle Java SE: 8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27;    Oracle GraalVM for JDK: 17.",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 6.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511",
-        "11.0.33",
-        "17.0.21",
-        "21.0.13",
-        "25.0.5",
-        "27.0.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-91398",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.0024,
-       "epss_percentile": 0.15535
-      },
-      {
-       "id": "BIT-java-2026-91397",
-       "aliases": [
-        "BIT-java-min-2026-91397",
-        "BIT-jre-2026-91397",
-        "CVE-2026-91397"
-       ],
-       "cves": [
-        "CVE-2026-91397"
-       ],
-       "published": "2026-11-27T05:47:26Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Serviceability).  Supported versions that are affected are Oracle Java SE: 8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27; Oracle GraalVM for JDK: 17",
-       "severity": "LOW",
-       "severity_source": "Bitnami",
-       "cvss": 3.6,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511",
-        "11.0.33",
-        "17.0.21",
-        "21.0.13",
-        "25.0.5",
-        "27.0.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-91397",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00106,
-       "epss_percentile": 0.01085
-      },
-      {
-       "id": "BIT-java-2026-91396",
-       "aliases": [
-        "BIT-java-min-2026-91396",
-        "BIT-jre-2026-91396",
-        "CVE-2026-91396"
-       ],
-       "cves": [
-        "CVE-2026-91396"
-       ],
-       "published": "2026-11-27T05:47:25Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Utility).  Supported versions that are affected are Oracle Java SE: 8u503, 8u503-perf, 11.0.32.1;    Oracle GraalVM for JDK: 17.0.20.1 and  21.0.12.1;   Oracle GraalVM",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 6.5,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511",
-        "11.0.33"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-91396",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00333,
-       "epss_percentile": 0.27823
-      },
-      {
-       "id": "BIT-java-2026-91395",
-       "aliases": [
-        "BIT-java-min-2026-91395",
-        "BIT-jre-2026-91395",
-        "CVE-2026-91395"
-       ],
-       "cves": [
-        "CVE-2026-91395"
-       ],
-       "published": "2026-11-27T05:47:24Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Utility).  Supported versions that are affected are Oracle Java SE: 8u503, 8u503-perf, 11.0.32.1;    Oracle GraalVM for JDK: 17.0.20.1 and  21.0.12.1;   Oracle GraalVM",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 6.5,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511",
-        "11.0.33"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-91395",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00253,
-       "epss_percentile": 0.17263
-      },
-      {
-       "id": "BIT-java-2026-91394",
-       "aliases": [
-        "BIT-java-min-2026-91394",
-        "BIT-jre-2026-91394",
-        "CVE-2026-91394"
-       ],
-       "cves": [
-        "CVE-2026-91394"
-       ],
-       "published": "2026-11-27T05:47:23Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK product of Oracle Java SE (component: Networking).  Supported versions that are affected are Oracle Java SE: 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27; Oracle GraalVM for JDK: 17.0.20.1 and  21.0.12.1. Difficult to exploit vulnerability",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 5.9,
-       "cvss_source": "NVD",
-       "fixed": [
-        "11.0.33",
-        "17.0.21",
-        "21.0.13",
-        "25.0.5",
-        "27.0.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-91394",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00433,
-       "epss_percentile": 0.38954
-      },
-      {
-       "id": "BIT-java-2026-91385",
-       "aliases": [
-        "BIT-java-min-2026-91385",
-        "BIT-jre-2026-91385",
-        "CVE-2026-91385"
-       ],
-       "cves": [
-        "CVE-2026-91385"
-       ],
-       "published": "2026-11-27T05:47:22Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle JavaFX, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: JavaFX).  Supported versions that are affected are Oracle Java SE: 8u503; Oracle JavaFX: 21.0.12, 25.0.4 and  27;  Oracle GraalVM Enterprise Edition: 21.3.19.1.1. Easily exploi",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 5.4,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-91385",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00181,
-       "epss_percentile": 0.07468
-      },
-      {
-       "id": "BIT-java-2026-91382",
-       "aliases": [
-        "BIT-java-min-2026-91382",
-        "BIT-jre-2026-91382",
-        "CVE-2026-91382"
-       ],
-       "cves": [
-        "CVE-2026-91382"
-       ],
-       "published": "2026-11-27T05:47:21Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: 2D).  Supported versions that are affected are Oracle Java SE: 8u503, 8u503-perf, 11.0.32.1, 17.0.20.1;    Oracle GraalVM for JDK: 17.0.20.1 and  21.0.12.1;   Oracle G",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 6.5,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511",
-        "11.0.33",
-        "17.0.21"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-91382",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00377,
-       "epss_percentile": 0.3317
-      },
-      {
-       "id": "BIT-java-2026-91381",
-       "aliases": [
-        "BIT-java-min-2026-91381",
-        "BIT-jre-2026-91381",
-        "CVE-2026-91381"
-       ],
-       "cves": [
-        "CVE-2026-91381"
-       ],
-       "published": "2026-11-27T05:47:20Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: 2D).  Supported versions that are affected are Oracle Java SE: 8u503 and  8u503-perf; Oracle GraalVM Enterprise Edition: 21.3.19.1.1. Difficult to exploit vulnerability allows unauthenticated",
-       "severity": "LOW",
-       "severity_source": "Bitnami",
-       "cvss": 3.7,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-91381",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00239,
-       "epss_percentile": 0.15328
-      },
-      {
-       "id": "BIT-java-2026-91380",
-       "aliases": [
-        "BIT-java-min-2026-91380",
-        "BIT-jre-2026-91380",
-        "CVE-2026-91380"
-       ],
-       "cves": [
-        "CVE-2026-91380"
-       ],
-       "published": "2026-11-27T05:47:19Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Utility).  Supported versions that are affected are Oracle Java SE: 8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27; Oracle GraalVM for JDK: 17.0.20.1",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 4.0,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511",
-        "11.0.33",
-        "17.0.21",
-        "21.0.13",
-        "25.0.5",
-        "27.0.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-91380",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00097,
-       "epss_percentile": 0.00681
-      },
-      {
-       "id": "BIT-java-2026-91379",
-       "aliases": [
-        "BIT-java-min-2026-91379",
-        "BIT-jre-2026-91379",
-        "CVE-2026-91379"
-       ],
-       "cves": [
-        "CVE-2026-91379"
-       ],
-       "published": "2026-11-27T05:47:18Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: JDK tools).  Supported versions that are affected are Oracle Java SE: 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27; Oracle GraalVM for JDK: 17.0.20.1 and ",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 4.7,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511",
-        "11.0.33",
-        "17.0.21",
-        "21.0.13",
-        "25.0.5",
-        "27.0.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-91379",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00122,
-       "epss_percentile": 0.01981
-      },
-      {
-       "id": "BIT-java-2026-91375",
-       "aliases": [
-        "BIT-java-min-2026-91375",
-        "BIT-jre-2026-91375",
-        "CVE-2026-91375"
-       ],
-       "cves": [
-        "CVE-2026-91375"
-       ],
-       "published": "2026-11-27T05:47:17Z",
-       "summary": "Vulnerability in Oracle Java SE (component: Libraries).  Supported versions that are affected are Oracle Java SE: 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27; Oracle GraalVM for JDK: 17.0.20.1 and  21.0.12.1; Oracle GraalVM Enterprise Edition: 21.3.19.1.1. Difficult to exploit vulnerab",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 4.7,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511",
-        "11.0.33",
-        "17.0.21",
-        "21.0.13",
-        "25.0.5",
-        "27.0.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-91375",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00104,
-       "epss_percentile": 0.00966
-      },
-      {
-       "id": "BIT-java-2026-91374",
-       "aliases": [
-        "BIT-java-min-2026-91374",
-        "BIT-jre-2026-91374",
-        "CVE-2026-91374"
-       ],
-       "cves": [
-        "CVE-2026-91374"
-       ],
-       "published": "2026-11-27T05:47:16Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Serviceability).  Supported versions that are affected are Oracle Java SE: 8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27; Oracle GraalVM for JDK: 17",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 4.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511",
-        "11.0.33",
-        "17.0.21",
-        "21.0.13",
-        "25.0.5",
-        "27.0.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-91374",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00175,
-       "epss_percentile": 0.06765
-      },
-      {
-       "id": "BIT-java-2026-91373",
-       "aliases": [
-        "BIT-java-min-2026-91373",
-        "BIT-jre-2026-91373",
-        "CVE-2026-91373"
-       ],
-       "cves": [
-        "CVE-2026-91373"
-       ],
-       "published": "2026-11-27T05:47:14Z",
-       "summary": "Vulnerability in Oracle Java SE (component: JSSE).  Supported versions that are affected are Oracle Java SE: 8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1; Oracle GraalVM for JDK: 17.0.20.1 and  21.0.12.1; Oracle GraalVM Enterprise Edition: 21.3.19.1.1. Easily exploitable vulnerabilit",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 5.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511",
-        "11.0.33",
-        "17.0.21",
-        "21.0.13",
-        "25.0.5"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-91373",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00441,
-       "epss_percentile": 0.39628
-      },
-      {
-       "id": "BIT-java-2026-91335",
-       "aliases": [
-        "BIT-java-min-2026-91335",
-        "BIT-jre-2026-91335",
-        "CVE-2026-91335"
-       ],
-       "cves": [
-        "CVE-2026-91335"
-       ],
-       "published": "2026-11-27T05:47:13Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: AWT).  Supported versions that are affected are Oracle Java SE: 8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27; Oracle GraalVM for JDK: 17.0.20.1 and",
-       "severity": "LOW",
-       "severity_source": "Bitnami",
-       "cvss": 2.6,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511",
-        "11.0.33",
-        "17.0.21",
-        "21.0.13",
-        "25.0.5",
-        "27.0.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-91335",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00238,
-       "epss_percentile": 0.15266
-      },
-      {
-       "id": "BIT-java-2026-91334",
-       "aliases": [
-        "BIT-java-min-2026-91334",
-        "BIT-jre-2026-91334",
-        "CVE-2026-91334"
-       ],
-       "cves": [
-        "CVE-2026-91334"
-       ],
-       "published": "2026-11-27T05:47:13Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: ImageIO).  Supported versions that are affected are Oracle Java SE: 8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27; Oracle GraalVM for JDK: 17.0.20.1",
-       "severity": "LOW",
-       "severity_source": "Bitnami",
-       "cvss": 3.7,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511",
-        "11.0.33",
-        "17.0.21",
-        "21.0.13",
-        "25.0.5",
-        "27.0.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-91334",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00208,
-       "epss_percentile": 0.10954
-      },
-      {
-       "id": "BIT-java-2026-91333",
-       "aliases": [
-        "BIT-java-min-2026-91333",
-        "BIT-jre-2026-91333",
-        "CVE-2026-91333"
-       ],
-       "cves": [
-        "CVE-2026-91333"
-       ],
-       "published": "2026-11-27T05:47:11Z",
-       "summary": "Vulnerability in Oracle Java SE (component: Security).  Supported versions that are affected are Oracle Java SE: 21.0.12.1, 25.0.4.1 and  27. Difficult to exploit vulnerability allows unauthenticated attacker with network access via multiple protocols to compromise Oracle Java SE.  Successful attack",
-       "severity": "LOW",
-       "severity_source": "Bitnami",
-       "cvss": 3.7,
-       "cvss_source": "NVD",
-       "fixed": [
-        "21.0.13",
-        "25.0.5",
-        "27.0.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-91333",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00272,
-       "epss_percentile": 0.20125
-      },
-      {
-       "id": "BIT-java-2026-91332",
-       "aliases": [
-        "BIT-java-min-2026-91332",
-        "BIT-jre-2026-91332",
-        "CVE-2026-91332"
-       ],
-       "cves": [
-        "CVE-2026-91332"
-       ],
-       "published": "2026-11-27T05:47:10Z",
-       "summary": "Vulnerability in Oracle Java SE (component: Networking).  Supported versions that are affected are Oracle Java SE: 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27; Oracle GraalVM for JDK: 17.0.20.1 and  21.0.12.1; Oracle GraalVM Enterprise Edition: 21.3.19.1.1. Easily exploitable vulnerabi",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 5.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511",
-        "11.0.33",
-        "17.0.21",
-        "21.0.13",
-        "25.0.5",
-        "27.0.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-91332",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00296,
-       "epss_percentile": 0.23228
-      },
-      {
-       "id": "BIT-java-2026-87367",
-       "aliases": [
-        "BIT-java-min-2026-87367",
-        "BIT-jre-2026-87367",
-        "CVE-2026-87367"
-       ],
-       "cves": [
-        "CVE-2026-87367"
-       ],
-       "published": "2026-11-27T05:47:09Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: JAXP).  Supported versions that are affected are Oracle Java SE: 8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27; Oracle GraalVM for JDK: 17.0.20.1 an",
-       "severity": "LOW",
-       "severity_source": "Bitnami",
-       "cvss": 3.7,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511",
-        "11.0.33",
-        "17.0.21",
-        "21.0.13",
-        "25.0.5",
-        "27.0.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-87367",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00257,
-       "epss_percentile": 0.1785
-      },
-      {
-       "id": "BIT-java-2026-87294",
-       "aliases": [
-        "BIT-java-min-2026-87294",
-        "BIT-jre-2026-87294",
-        "CVE-2026-87294"
-       ],
-       "cves": [
-        "CVE-2026-87294"
-       ],
-       "published": "2026-11-27T05:47:08Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Security).  Supported versions that are affected are Oracle Java SE: 8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27;    Oracle GraalVM for JDK: 17.0.",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 6.5,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511",
-        "11.0.33",
-        "17.0.21",
-        "21.0.13",
-        "25.0.5",
-        "27.0.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-87294",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00287,
-       "epss_percentile": 0.22102
-      },
-      {
-       "id": "BIT-java-2026-87293",
-       "aliases": [
-        "BIT-java-min-2026-87293",
-        "BIT-jre-2026-87293",
-        "CVE-2026-87293"
-       ],
-       "cves": [
-        "CVE-2026-87293"
-       ],
-       "published": "2026-11-27T05:47:07Z",
-       "summary": "Vulnerability in Oracle Java SE (component: RMI).  Supported versions that are affected are Oracle Java SE: 8u503 and  8u503-perf; Oracle GraalVM Enterprise Edition: 21.3.19.1.1. Difficult to exploit vulnerability allows unauthenticated attacker with network access via multiple protocols to compromi",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 5.4,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-87293",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00214,
-       "epss_percentile": 0.11826
-      },
-      {
-       "id": "BIT-java-2026-87292",
-       "aliases": [
-        "BIT-java-min-2026-87292",
-        "BIT-jre-2026-87292",
-        "CVE-2026-87292"
-       ],
-       "cves": [
-        "CVE-2026-87292"
-       ],
-       "published": "2026-11-27T05:47:06Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Networking).  Supported versions that are affected are Oracle Java SE: 8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27; Oracle GraalVM for JDK: 17.0.2",
-       "severity": "LOW",
-       "severity_source": "Bitnami",
-       "cvss": 3.7,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511",
-        "11.0.33",
-        "17.0.21",
-        "21.0.13",
-        "25.0.5",
-        "27.0.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-87292",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00244,
-       "epss_percentile": 0.15996
-      },
-      {
-       "id": "BIT-java-2026-87290",
-       "aliases": [
-        "BIT-java-min-2026-87290",
-        "BIT-jre-2026-87290",
-        "CVE-2026-87290"
-       ],
-       "cves": [
-        "CVE-2026-87290"
-       ],
-       "published": "2026-11-27T05:47:05Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: JAXP).  Supported versions that are affected are Oracle Java SE: 8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27; Oracle GraalVM for JDK: 17.0.20.1 an",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 5.9,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511",
-        "11.0.33",
-        "17.0.21",
-        "21.0.13",
-        "25.0.5",
-        "27.0.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-87290",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00344,
-       "epss_percentile": 0.29251
-      },
-      {
-       "id": "BIT-java-2026-87291",
-       "aliases": [
-        "BIT-java-min-2026-87291",
-        "BIT-jre-2026-87291",
-        "CVE-2026-87291"
-       ],
-       "cves": [
-        "CVE-2026-87291"
-       ],
-       "published": "2026-11-27T05:47:05Z",
-       "summary": "Vulnerability in Oracle Java SE (component: Networking).  Supported versions that are affected are Oracle Java SE: 21.0.12.1, 25.0.4.1 and  27. Easily exploitable vulnerability allows unauthenticated attacker with network access via multiple protocols to compromise Oracle Java SE.  Successful attack",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 5.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "21.0.13",
-        "25.0.5",
-        "27.0.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-87291",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00308,
-       "epss_percentile": 0.24742
-      },
-      {
-       "id": "BIT-java-2026-87255",
-       "aliases": [
-        "BIT-java-min-2026-87255",
-        "BIT-jre-2026-87255",
-        "CVE-2026-87255"
-       ],
-       "cves": [
-        "CVE-2026-87255"
-       ],
-       "published": "2026-11-27T05:47:04Z",
-       "summary": "Vulnerability in Oracle Java SE (component: Compiler).  Supported versions that are affected are Oracle Java SE: 25.0.4.1 and  27. Difficult to exploit vulnerability allows unauthenticated attacker with network access via multiple protocols to compromise Oracle Java SE.  Successful attacks of this v",
-       "severity": "LOW",
-       "severity_source": "Bitnami",
-       "cvss": 3.7,
-       "cvss_source": "NVD",
-       "fixed": [
-        "25.0.5",
-        "27.0.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-87255",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00308,
-       "epss_percentile": 0.24783
-      },
-      {
-       "id": "BIT-java-2026-83400",
-       "aliases": [
-        "BIT-java-min-2026-83400",
-        "BIT-jre-2026-83400",
-        "CVE-2026-83400"
-       ],
-       "cves": [
-        "CVE-2026-83400"
-       ],
-       "published": "2026-11-27T05:47:03Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: JAXP).  Supported versions that are affected are Oracle Java SE: 8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27;    Oracle GraalVM for JDK: 17.0.20.1",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 5.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511",
-        "11.0.33",
-        "17.0.21",
-        "21.0.13",
-        "25.0.5",
-        "27.0.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-83400",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00405,
-       "epss_percentile": 0.36303
-      },
-      {
-       "id": "BIT-java-2026-83395",
-       "aliases": [
-        "BIT-java-min-2026-83395",
-        "BIT-jre-2026-83395",
-        "CVE-2026-83395"
-       ],
-       "cves": [
-        "CVE-2026-83395"
-       ],
-       "published": "2026-11-27T05:47:02Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Networking).  Supported versions that are affected are Oracle Java SE: 8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27; Oracle GraalVM for JDK: 17.0.2",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 6.5,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511",
-        "11.0.33",
-        "17.0.21",
-        "21.0.13",
-        "25.0.5",
-        "27.0.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-83395",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00334,
-       "epss_percentile": 0.28027
-      },
-      {
-       "id": "BIT-java-2026-83387",
-       "aliases": [
-        "BIT-java-min-2026-83387",
-        "BIT-jre-2026-83387",
-        "CVE-2026-83387"
-       ],
-       "cves": [
-        "CVE-2026-83387"
-       ],
-       "published": "2026-11-27T05:47:01Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: JDBC).  Supported versions that are affected are Oracle Java SE: 8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27;    Oracle GraalVM for JDK: 17.0.20.1",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 5.9,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511",
-        "11.0.33",
-        "17.0.21",
-        "21.0.13",
-        "25.0.5",
-        "27.0.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-83387",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00344,
-       "epss_percentile": 0.29251
-      },
-      {
-       "id": "BIT-java-2026-83381",
-       "aliases": [
-        "BIT-java-min-2026-83381",
-        "BIT-jre-2026-83381",
-        "CVE-2026-83381"
-       ],
-       "cves": [
-        "CVE-2026-83381"
-       ],
-       "published": "2026-11-27T05:47:00Z",
-       "summary": "Vulnerability in Oracle Java SE (component: Security).  Supported versions that are affected are Oracle Java SE: 8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27; Oracle GraalVM for JDK: 17.0.20.1 and  21.0.12.1; Oracle GraalVM Enterprise Edition: 21.3.19.1.1. Difficult to exploit vu",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 4.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511",
-        "11.0.33",
-        "17.0.21",
-        "21.0.13",
-        "25.0.5",
-        "27.0.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-83381",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00231,
-       "epss_percentile": 0.14212
-      },
-      {
-       "id": "BIT-java-2026-83380",
-       "aliases": [
-        "BIT-java-min-2026-83380",
-        "BIT-jre-2026-83380",
-        "CVE-2026-83380"
-       ],
-       "cves": [
-        "CVE-2026-83380"
-       ],
-       "published": "2026-11-27T05:46:59Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: JAAS).  Supported versions that are affected are Oracle Java SE: 8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27;    Oracle GraalVM for JDK: 17.0.20.1",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 5.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511",
-        "11.0.33",
-        "17.0.21",
-        "21.0.13",
-        "25.0.5",
-        "27.0.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-83380",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00356,
-       "epss_percentile": 0.30679
-      },
-      {
-       "id": "BIT-java-2026-83378",
-       "aliases": [
-        "BIT-java-min-2026-83378",
-        "BIT-jre-2026-83378",
-        "CVE-2026-83378"
-       ],
-       "cves": [
-        "CVE-2026-83378"
-       ],
-       "published": "2026-11-27T05:46:58Z",
-       "summary": "Vulnerability in Oracle Java SE (component: Compiler).  Supported versions that are affected are Oracle Java SE: 21.0.12.1, 25.0.4.1 and  27. Difficult to exploit vulnerability allows unauthenticated attacker with network access via multiple protocols to compromise Oracle Java SE.  Successful attack",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 4.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "21.0.13",
-        "25.0.5",
-        "27.0.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-83378",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00214,
-       "epss_percentile": 0.11826
-      },
-      {
-       "id": "BIT-java-2026-83376",
-       "aliases": [
-        "BIT-java-min-2026-83376",
-        "BIT-jre-2026-83376",
-        "CVE-2026-83376"
-       ],
-       "cves": [
-        "CVE-2026-83376"
-       ],
-       "published": "2026-11-27T05:46:57Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: JSSE).  Supported versions that are affected are Oracle Java SE: 8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27; Oracle GraalVM for JDK: 17.0.20.1 an",
-       "severity": "LOW",
-       "severity_source": "Bitnami",
-       "cvss": 3.7,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511",
-        "11.0.33",
-        "17.0.21",
-        "21.0.13",
-        "25.0.5",
-        "27.0.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-83376",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00257,
-       "epss_percentile": 0.1785
-      },
-      {
-       "id": "BIT-java-2026-83374",
-       "aliases": [
-        "BIT-java-min-2026-83374",
-        "BIT-jre-2026-83374",
-        "CVE-2026-83374"
-       ],
-       "cves": [
-        "CVE-2026-83374"
-       ],
-       "published": "2026-11-27T05:46:56Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Security).  Supported versions that are affected are Oracle Java SE: 8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27;    Oracle GraalVM for JDK: 17.0.",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 5.9,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511",
-        "11.0.33",
-        "17.0.21",
-        "21.0.13",
-        "25.0.5",
-        "27.0.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-83374",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00295,
-       "epss_percentile": 0.2312
-      },
-      {
-       "id": "BIT-java-2026-114947",
-       "aliases": [
-        "BIT-java-min-2026-114947",
-        "BIT-jre-2026-114947",
-        "CVE-2026-114947"
-       ],
-       "cves": [
-        "CVE-2026-114947"
-       ],
-       "published": "2026-11-27T05:46:11Z",
-       "summary": "Vulnerability in Oracle Java SE (component: JSSE). Supported versions that are affected are Oracle Java SE: 25.0.5.0.3 and 27.0.1.0.3. Difficult to exploit vulnerability allows unauthenticated attacker with network access via TLS to compromise Oracle Java SE. Successful attacks of this vulnerability",
-       "severity": "LOW",
-       "severity_source": "Bitnami",
-       "cvss": 3.7,
-       "cvss_source": "NVD",
-       "fixed": [
-        "25.0.5-1",
-        "27.0.1-1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-114947",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.0013,
-       "epss_percentile": 0.026
-      },
-      {
-       "id": "BIT-java-2026-114946",
-       "aliases": [
-        "BIT-java-min-2026-114946",
-        "BIT-jre-2026-114946",
-        "CVE-2026-114946"
-       ],
-       "cves": [
-        "CVE-2026-114946"
-       ],
-       "published": "2026-11-27T05:46:10Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Compiler). Supported versions that are affected are Oracle Java SE: 8u511b33, 8u511b33-perf, 11.0.33.0.3, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle Graa",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 4.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.513",
-        "11.0.33-1",
-        "17.0.21-1",
-        "21.0.13-1",
-        "25.0.5-1",
-        "27.0.1-1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-114946",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00214,
-       "epss_percentile": 0.11826
-      },
-      {
-       "id": "BIT-java-2026-114945",
-       "aliases": [
-        "BIT-java-min-2026-114945",
-        "BIT-jre-2026-114945",
-        "CVE-2026-114945"
-       ],
-       "cves": [
-        "CVE-2026-114945"
-       ],
-       "published": "2026-11-27T05:46:09Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK product of Oracle Java SE (component: Libraries). Supported versions that are affected are Oracle Java SE: 21.0.13.0.3, 25.0.5.0.3 and 27.0.1.0.3; Oracle GraalVM for JDK: 21.0.13.0.3. Easily exploitable vulnerability allows unauthenticated ",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 5.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "21.0.13-1",
-        "25.0.5-1",
-        "27.0.1-1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-114945",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00214,
-       "epss_percentile": 0.11877
-      },
-      {
-       "id": "BIT-java-2026-114944",
-       "aliases": [
-        "BIT-java-min-2026-114944",
-        "BIT-jre-2026-114944",
-        "CVE-2026-114944"
-       ],
-       "cves": [
-        "CVE-2026-114944"
-       ],
-       "published": "2026-11-27T05:46:08Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Core Java Libraries). Supported versions that are affected are Oracle Java SE: 8u511b33, 8u511b33-perf, 11.0.33.0.3, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; ",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 5.9,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.513",
-        "11.0.33-1",
-        "17.0.21-1",
-        "21.0.13-1",
-        "25.0.5-1",
-        "27.0.1-1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-114944",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00215,
-       "epss_percentile": 0.11967
-      },
-      {
-       "id": "BIT-java-2026-114943",
-       "aliases": [
-        "BIT-java-min-2026-114943",
-        "BIT-jre-2026-114943",
-        "CVE-2026-114943"
-       ],
-       "cves": [
-        "CVE-2026-114943"
-       ],
-       "published": "2026-11-27T05:46:07Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Hotspot). Supported versions that are affected are Oracle Java SE: 8u511b33-perf, 11.0.33.0.3, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM for JDK",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 6.5,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.513",
-        "11.0.33-1",
-        "17.0.21-1",
-        "21.0.13-1",
-        "25.0.5-1",
-        "27.0.1-1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-114943",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00239,
-       "epss_percentile": 0.15411
-      },
-      {
-       "id": "BIT-java-2026-114942",
-       "aliases": [
-        "BIT-java-min-2026-114942",
-        "BIT-jre-2026-114942",
-        "CVE-2026-114942"
-       ],
-       "cves": [
-        "CVE-2026-114942"
-       ],
-       "published": "2026-11-27T05:46:06Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK product of Oracle Java SE (component: Libraries). Supported versions that are affected are Oracle Java SE: 21.0.13.0.3, 25.0.5.0.3 and 27.0.1.0.3; Oracle GraalVM for JDK: 21.0.13.0.3. Difficult to exploit vulnerability allows unauthenticate",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 7.0,
-       "cvss_source": "NVD",
-       "fixed": [
-        "21.0.13-1",
-        "25.0.5-1",
-        "27.0.1-1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-114942",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00215,
-       "epss_percentile": 0.11918
-      },
-      {
-       "id": "BIT-java-2026-114941",
-       "aliases": [
-        "BIT-java-min-2026-114941",
-        "BIT-jre-2026-114941",
-        "CVE-2026-114941"
-       ],
-       "cves": [
-        "CVE-2026-114941"
-       ],
-       "published": "2026-11-27T05:46:05Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK product of Oracle Java SE (component: Compiler). Supported versions that are affected are Oracle Java SE: 21.0.13.0.3, 25.0.5.0.3 and 27.0.1.0.3; Oracle GraalVM for JDK: 21.0.13.0.3. Difficult to exploit vulnerability allows unauthenticated",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 7.0,
-       "cvss_source": "NVD",
-       "fixed": [
-        "21.0.13-1",
-        "25.0.5-1",
-        "27.0.1-1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-114941",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00215,
-       "epss_percentile": 0.11918
-      },
-      {
-       "id": "BIT-java-2026-114940",
-       "aliases": [
-        "BIT-java-min-2026-114940",
-        "BIT-jre-2026-114940",
-        "CVE-2026-114940"
-       ],
-       "cves": [
-        "CVE-2026-114940"
-       ],
-       "published": "2026-11-27T05:46:04Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: JSSE). Supported versions that are affected are Oracle Java SE: 8u511b33, 8u511b33-perf, 11.0.33.0.3, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM ",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 7.4,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.513",
-        "11.0.33-1",
-        "17.0.21-1",
-        "21.0.13-1",
-        "25.0.5-1",
-        "27.0.1-1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-114940",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.0031,
-       "epss_percentile": 0.24995
-      },
-      {
-       "id": "BIT-java-2026-114939",
-       "aliases": [
-        "BIT-java-min-2026-114939",
-        "BIT-jre-2026-114939",
-        "CVE-2026-114939"
-       ],
-       "cves": [
-        "CVE-2026-114939"
-       ],
-       "published": "2026-11-27T05:46:03Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: JGSS). Supported versions that are affected are Oracle Java SE: 8u511b33, 8u511b33-perf, 11.0.33.0.3, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM ",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 7.4,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.513",
-        "11.0.33-1",
-        "17.0.21-1",
-        "21.0.13-1",
-        "25.0.5-1",
-        "27.0.1-1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-114939",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.0031,
-       "epss_percentile": 0.24995
-      },
-      {
-       "id": "BIT-java-2026-114938",
-       "aliases": [
-        "BIT-java-min-2026-114938",
-        "BIT-jre-2026-114938",
-        "CVE-2026-114938"
-       ],
-       "cves": [
-        "CVE-2026-114938"
-       ],
-       "published": "2026-11-27T05:46:02Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Compiler). Supported versions that are affected are Oracle Java SE: 8u511b33-perf, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM for JDK: 17.0.21.0.",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.1,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.513",
-        "11.0.33",
-        "17.0.21-1",
-        "21.0.13-1",
-        "25.0.5-1",
-        "27.0.1-1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-114938",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.86151,
-       "epss_percentile": 0.99738
-      },
-      {
-       "id": "BIT-java-2026-101737",
-       "aliases": [
-        "BIT-java-min-2026-101737",
-        "BIT-jre-2026-101737",
-        "CVE-2026-101737"
-       ],
-       "cves": [
-        "CVE-2026-101737"
-       ],
-       "published": "2026-11-27T05:46:01Z",
-       "summary": "Vulnerability in Oracle Java SE (component: Compiler).   The supported version that is affected is Oracle Java SE: 26.0.2. Difficult to exploit vulnerability allows unauthenticated attacker with network access via multiple protocols to compromise Oracle Java SE.  Successful attacks of this vulnerabi",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 5.9,
-       "cvss_source": "NVD",
-       "fixed": [
-        "27.0.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-101737",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00456,
-       "epss_percentile": 0.40885
-      },
-      {
-       "id": "BIT-java-2026-101516",
-       "aliases": [
-        "BIT-java-min-2026-101516",
-        "BIT-jre-2026-101516",
-        "CVE-2026-101516"
-       ],
-       "cves": [
-        "CVE-2026-101516"
-       ],
-       "published": "2026-11-27T05:46:00Z",
-       "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Libraries).  Supported versions that are affected are Oracle Java SE: 8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27; Oracle GraalVM for JDK: 17.0.20",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 6.5,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.8.0",
-        "8.0.511",
-        "11.0.33",
-        "17.0.21",
-        "21.0.13",
-        "25.0.5",
-        "27.0.1"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-java-2026-101516",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00325,
-       "epss_percentile": 0.26851
       }
      ]
     },
@@ -9157,37 +6297,8 @@
      "popularity_source": "fixed weight",
      "survey": null,
      "worst_7d": "NONE",
-     "worst_30d": "HIGH",
-     "vulns": [
-      {
-       "id": "BIT-ruby-2026-132825",
-       "aliases": [
-        "BIT-ruby-min-2026-132825",
-        "CVE-2026-132825",
-        "GHSA-34m4-m9fh-gqp5"
-       ],
-       "cves": [
-        "CVE-2026-132825"
-       ],
-       "published": "2026-11-27T05:53:14Z",
-       "summary": "Ruby before 3.3.14, 3.4.13, and 4.0.10 has a heap-based buffer overflow during case conversion. One byte can be written outside a buffer for, for example, ISO-8859-1 or Windows-1252.",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 7.4,
-       "cvss_source": "NVD",
-       "fixed": [
-        "3.3.14",
-        "3.4.13",
-        "4.0.10"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-ruby-2026-132825",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.01973,
-       "epss_percentile": 0.81655
-      }
-     ]
+     "worst_30d": "NONE",
+     "vulns": []
     },
     {
      "key": "runtimes/wordpress",
@@ -9208,7 +6319,7 @@
      "popularity_source": "fixed weight",
      "survey": null,
      "worst_7d": "MEDIUM",
-     "worst_30d": "CRITICAL",
+     "worst_30d": "MEDIUM",
      "vulns": [
       {
        "id": "BIT-nginx-2026-141138",
@@ -9392,189 +6503,6 @@
        "kev_date_added": null,
        "epss": 0.00861,
        "epss_percentile": 0.6036
-      },
-      {
-       "id": "BIT-nginx-2026-123634",
-       "aliases": [
-        "BIT-nginx-gateway-2026-123634",
-        "CVE-2026-123634"
-       ],
-       "cves": [
-        "CVE-2026-123634"
-       ],
-       "published": "2026-11-27T05:48:42Z",
-       "summary": "NGINX resolver vulnerability",
-       "severity": "CRITICAL",
-       "severity_source": "Bitnami",
-       "cvss": 8.1,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.30.7",
-        "1.31.9"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-nginx-2026-123634",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.25274,
-       "epss_percentile": 0.98045
-      },
-      {
-       "id": "BIT-nginx-2026-123633",
-       "aliases": [
-        "BIT-nginx-gateway-2026-123633",
-        "CVE-2026-123633",
-        "GHSA-7xxj-p8w5-434q"
-       ],
-       "cves": [
-        "CVE-2026-123633"
-       ],
-       "published": "2026-11-27T05:48:41Z",
-       "summary": "NGINX ngx_http_v2_module vulnerability",
-       "severity": "CRITICAL",
-       "severity_source": "Bitnami",
-       "cvss": 8.1,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.30.7",
-        "1.31.9"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-nginx-2026-123633",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.35162,
-       "epss_percentile": 0.98523
-      },
-      {
-       "id": "BIT-nginx-2026-123007",
-       "aliases": [
-        "BIT-nginx-gateway-2026-123007",
-        "CVE-2026-123007",
-        "GHSA-m4q8-cf44-f42r"
-       ],
-       "cves": [
-        "CVE-2026-123007"
-       ],
-       "published": "2026-11-27T05:48:40Z",
-       "summary": "NGINX ngx_http_v2_module vulnerability",
-       "severity": "CRITICAL",
-       "severity_source": "Bitnami",
-       "cvss": 8.1,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.30.7",
-        "1.31.9"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-nginx-2026-123007",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.9065,
-       "epss_percentile": 0.99806
-      },
-      {
-       "id": "BIT-nginx-2026-121810",
-       "aliases": [
-        "BIT-nginx-gateway-2026-121810",
-        "CVE-2026-121810"
-       ],
-       "cves": [
-        "CVE-2026-121810"
-       ],
-       "published": "2026-11-27T05:48:38Z",
-       "summary": "NGINX ngx_http_v3_module vulnerability",
-       "severity": "CRITICAL",
-       "severity_source": "Bitnami",
-       "cvss": 8.1,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.30.7",
-        "1.31.9"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-nginx-2026-121810",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.22867,
-       "epss_percentile": 0.97856
-      },
-      {
-       "id": "BIT-nginx-2026-120993",
-       "aliases": [
-        "BIT-nginx-gateway-2026-120993",
-        "CVE-2026-120993"
-       ],
-       "cves": [
-        "CVE-2026-120993"
-       ],
-       "published": "2026-11-27T05:48:37Z",
-       "summary": "NGINX ngx_stream_ssl_module vulnerability",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 5.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.31.9"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-nginx-2026-120993",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.01988,
-       "epss_percentile": 0.81808
-      },
-      {
-       "id": "BIT-nginx-2026-120967",
-       "aliases": [
-        "BIT-nginx-gateway-2026-120967",
-        "CVE-2026-120967"
-       ],
-       "cves": [
-        "CVE-2026-120967"
-       ],
-       "published": "2026-11-27T05:48:36Z",
-       "summary": "NGINX ngx_stream_ssl_module vulnerability",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 4.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.30.7",
-        "1.31.9"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-nginx-2026-120967",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00466,
-       "epss_percentile": 0.41676
-      },
-      {
-       "id": "BIT-nginx-2026-113425",
-       "aliases": [
-        "BIT-nginx-gateway-2026-113425",
-        "CVE-2026-113425"
-       ],
-       "cves": [
-        "CVE-2026-113425"
-       ],
-       "published": "2026-11-27T05:48:35Z",
-       "summary": "NGINX ngx_mail_proxy_module vulnerability",
-       "severity": "CRITICAL",
-       "severity_source": "Bitnami",
-       "cvss": 8.1,
-       "cvss_source": "NVD",
-       "fixed": [
-        "1.30.7",
-        "1.31.9"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-nginx-2026-113425",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.24075,
-       "epss_percentile": 0.9796
       }
      ]
     },
@@ -9923,54 +6851,6 @@
        "kev_date_added": null,
        "epss": 0.00618,
        "epss_percentile": 0.50989
-      },
-      {
-       "id": "BIT-apache-2026-109163",
-       "aliases": [
-        "CVE-2026-109163"
-       ],
-       "cves": [
-        "CVE-2026-109163"
-       ],
-       "published": "2026-11-27T05:38:51Z",
-       "summary": "Apache HTTP Server: mod_vhost_alias 1 byte stack buffer overwrite (after CVE-2026-63292)",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 5.9,
-       "cvss_source": "NVD",
-       "fixed": [
-        "2.4.71"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-apache-2026-109163",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00477,
-       "epss_percentile": 0.42483
-      },
-      {
-       "id": "BIT-apache-2026-106023",
-       "aliases": [
-        "CVE-2026-106023"
-       ],
-       "cves": [
-        "CVE-2026-106023"
-       ],
-       "published": "2026-11-27T05:38:50Z",
-       "summary": "Apache HTTP Server: mod_md NULL pointer dereference leads to child process crash",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 7.5,
-       "cvss_source": "NVD",
-       "fixed": [
-        "2.4.71"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-apache-2026-106023",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.16834,
-       "epss_percentile": 0.97217
       },
       {
        "id": "BIT-apache-2024-38474",
@@ -10458,428 +7338,6 @@
        "epss_percentile": 0.55646
       },
       {
-       "id": "BIT-tomcat-2026-95517",
-       "aliases": [
-        "CVE-2026-95517"
-       ],
-       "cves": [
-        "CVE-2026-95517"
-       ],
-       "published": "2026-11-27T09:04:19Z",
-       "summary": "Apache Tomcat: Multiple vulnerabilities in EncryptInterceptor",
-       "severity": "CRITICAL",
-       "severity_source": "Bitnami",
-       "cvss": 9.1,
-       "cvss_source": "NVD",
-       "fixed": [
-        "9.0.124",
-        "10.1.62",
-        "11.0.29"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-tomcat-2026-95517",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00132,
-       "epss_percentile": 0.02725
-      },
-      {
-       "id": "BIT-tomcat-2026-25854",
-       "aliases": [
-        "CVE-2026-25854",
-        "GHSA-9m3c-qcxr-9x87"
-       ],
-       "cves": [
-        "CVE-2026-25854"
-       ],
-       "published": "2026-11-27T09:03:09Z",
-       "summary": "Apache Tomcat: Occasionally open redirect",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 6.1,
-       "cvss_source": "NVD",
-       "fixed": [
-        "9.0.116",
-        "10.1.53",
-        "11.0.20"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-tomcat-2026-25854",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00648,
-       "epss_percentile": 0.52523
-      },
-      {
-       "id": "BIT-tomcat-2026-24880",
-       "aliases": [
-        "CVE-2026-24880",
-        "GHSA-563x-q5rq-57qp"
-       ],
-       "cves": [
-        "CVE-2026-24880"
-       ],
-       "published": "2026-11-27T09:03:07Z",
-       "summary": "Apache Tomcat: Request smuggling via invalid chunk extension",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 7.5,
-       "cvss_source": "NVD",
-       "fixed": [
-        "9.0.116",
-        "10.1.53",
-        "11.0.20"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-tomcat-2026-24880",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00793,
-       "epss_percentile": 0.58137
-      },
-      {
-       "id": "BIT-tomcat-2026-121649",
-       "aliases": [
-        "CVE-2026-121649"
-       ],
-       "cves": [
-        "CVE-2026-121649"
-       ],
-       "published": "2026-11-27T09:03:02Z",
-       "summary": "Apache Tomcat: ExpiresFilter removes existing Cache-Control: private header",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 5.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "9.0.124",
-        "10.1.62",
-        "11.0.29"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-tomcat-2026-121649",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00311,
-       "epss_percentile": 0.25101
-      },
-      {
-       "id": "BIT-tomcat-2026-118436",
-       "aliases": [
-        "CVE-2026-118436"
-       ],
-       "cves": [
-        "CVE-2026-118436"
-       ],
-       "published": "2026-11-27T09:03:01Z",
-       "summary": "Apache Tomcat: CGIServlet drops chunked POST body and can hang worker thread",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 7.5,
-       "cvss_source": "NVD",
-       "fixed": [
-        "9.0.124",
-        "10.1.62",
-        "11.0.29"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-tomcat-2026-118436",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00376,
-       "epss_percentile": 0.33037
-      },
-      {
-       "id": "BIT-tomcat-2026-118233",
-       "aliases": [
-        "CVE-2026-118233"
-       ],
-       "cves": [
-        "CVE-2026-118233"
-       ],
-       "published": "2026-11-27T09:02:59Z",
-       "summary": "Apache Tomcat: Memory leak on HTTP upgrade leads to DoS",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 7.5,
-       "cvss_source": "NVD",
-       "fixed": [
-        "9.0.124",
-        "10.1.62",
-        "11.0.29"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-tomcat-2026-118233",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.0039,
-       "epss_percentile": 0.34711
-      },
-      {
-       "id": "BIT-tomcat-2026-118028",
-       "aliases": [
-        "CVE-2026-118028",
-        "GHSA-hjgg-fgrg-v37h"
-       ],
-       "cves": [
-        "CVE-2026-118028"
-       ],
-       "published": "2026-11-27T09:02:58Z",
-       "summary": "Apache Tomcat: RewriteValve [F]/[G]/[R] rule matches do not stop processing",
-       "severity": "CRITICAL",
-       "severity_source": "Bitnami",
-       "cvss": 9.1,
-       "cvss_source": "NVD",
-       "fixed": [
-        "9.0.0",
-        "9.0.124",
-        "10.1.62",
-        "11.0.29"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-tomcat-2026-118028",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00523,
-       "epss_percentile": 0.45674
-      },
-      {
-       "id": "BIT-tomcat-2026-116830",
-       "aliases": [
-        "CVE-2026-116830"
-       ],
-       "cves": [
-        "CVE-2026-116830"
-       ],
-       "published": "2026-11-27T09:02:55Z",
-       "summary": "Apache Tomcat: HTTP/2 checks frame type before size leads to DoS",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 7.5,
-       "cvss_source": "NVD",
-       "fixed": [
-        "9.0.124",
-        "10.1.62",
-        "11.0.29"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-tomcat-2026-116830",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.0039,
-       "epss_percentile": 0.34711
-      },
-      {
-       "id": "BIT-tomcat-2026-116600",
-       "aliases": [
-        "CVE-2026-116600"
-       ],
-       "cves": [
-        "CVE-2026-116600"
-       ],
-       "published": "2026-11-27T09:02:54Z",
-       "summary": "Apache Tomcat: Memory leak with OWB integration leads to DoS",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 7.5,
-       "cvss_source": "NVD",
-       "fixed": [
-        "9.0.124",
-        "10.1.62",
-        "11.0.29"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-tomcat-2026-116600",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00412,
-       "epss_percentile": 0.37072
-      },
-      {
-       "id": "BIT-tomcat-2026-116561",
-       "aliases": [
-        "CVE-2026-116561"
-       ],
-       "cves": [
-        "CVE-2026-116561"
-       ],
-       "published": "2026-11-27T09:02:53Z",
-       "summary": "Apache Tomcat: Jakarta Authentication secureResponse AuthException sends unprotected HTTP 200 response",
-       "severity": "CRITICAL",
-       "severity_source": "Bitnami",
-       "cvss": 9.1,
-       "cvss_source": "NVD",
-       "fixed": [
-        "9.0.124",
-        "10.1.62",
-        "11.0.29"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-tomcat-2026-116561",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00625,
-       "epss_percentile": 0.51386
-      },
-      {
-       "id": "BIT-tomcat-2026-106012",
-       "aliases": [
-        "CVE-2026-106012"
-       ],
-       "cves": [
-        "CVE-2026-106012"
-       ],
-       "published": "2026-11-27T09:02:51Z",
-       "summary": "Apache Tomcat: Incorrect security-role-ref with RequestDispatcher.forward()",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 7.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "9.0.124",
-        "10.1.62",
-        "11.0.29"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-tomcat-2026-106012",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00232,
-       "epss_percentile": 0.14319
-      },
-      {
-       "id": "BIT-tomcat-2024-21733",
-       "aliases": [
-        "CVE-2024-21733",
-        "GHSA-f4qf-m5gf-8jm8"
-       ],
-       "cves": [
-        "CVE-2024-21733"
-       ],
-       "published": "2026-11-27T09:02:10Z",
-       "summary": "Apache Tomcat: Leaking of unrelated request bodies in default error page",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 5.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "8.5.64",
-        "9.0.45"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-tomcat-2024-21733",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.14286,
-       "epss_percentile": 0.96797
-      },
-      {
-       "id": "BIT-tomcat-2026-87022",
-       "aliases": [
-        "CVE-2026-87022"
-       ],
-       "cves": [
-        "CVE-2026-87022"
-       ],
-       "published": "2026-11-27T05:56:07Z",
-       "summary": "Apache Tomcat: WebSocket message smuggling with per-message-deflate",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 7.5,
-       "cvss_source": "NVD",
-       "fixed": [
-        "9.0.45",
-        "9.0.122",
-        "10.1.60",
-        "11.0.26"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-tomcat-2026-87022",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.0052,
-       "epss_percentile": 0.45445
-      },
-      {
-       "id": "BIT-tomcat-2026-75973",
-       "aliases": [
-        "CVE-2026-75973"
-       ],
-       "cves": [
-        "CVE-2026-75973"
-       ],
-       "published": "2026-11-27T05:55:56Z",
-       "summary": "Apache Tomcat: Cross-context authentication mix-up with Jakarta Authentication configured",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 7.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "9.0.45",
-        "9.0.122",
-        "10.1.60",
-        "11.0.26"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-tomcat-2026-75973",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00518,
-       "epss_percentile": 0.45285
-      },
-      {
-       "id": "BIT-tomcat-2026-133325",
-       "aliases": [
-        "CVE-2026-133325"
-       ],
-       "cves": [
-        "CVE-2026-133325"
-       ],
-       "published": "2026-11-27T05:55:12Z",
-       "summary": "Apache Tomcat: Cluster TLS-PSK configured to use TLS 1.3 does not validate peer",
-       "severity": "CRITICAL",
-       "severity_source": "Bitnami",
-       "cvss": 9.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "9.0.125",
-        "10.1.63",
-        "11.0.30"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-tomcat-2026-133325",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.0064,
-       "epss_percentile": 0.52116
-      },
-      {
-       "id": "BIT-tomcat-2026-117517",
-       "aliases": [
-        "CVE-2026-117517"
-       ],
-       "cves": [
-        "CVE-2026-117517"
-       ],
-       "published": "2026-11-27T05:55:07Z",
-       "summary": "Apache Tomcat: Fix for CVE-2026-25854 was incomplete",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 7.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "9.0.124",
-        "10.1.62",
-        "11.0.29"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-tomcat-2026-117517",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00307,
-       "epss_percentile": 0.24566
-      },
-      {
        "id": "BIT-tomcat-2023-45648",
        "aliases": [
         "CVE-2023-45648",
@@ -10916,1428 +7374,8 @@
      "popularity_source": "fixed weight",
      "survey": null,
      "worst_7d": "NONE",
-     "worst_30d": "HIGH",
-     "vulns": [
-      {
-       "id": "BIT-postgresql-2026-6467",
-       "aliases": [
-        "CVE-2026-6467"
-       ],
-       "cves": [
-        "CVE-2026-6467"
-       ],
-       "published": "2026-11-27T05:53:17Z",
-       "summary": "PostgreSQL extension script schema mishandling executes arbitrary SQL",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 7.2,
-       "cvss_source": "NVD",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-6467",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00534,
-       "epss_percentile": 0.46311
-      },
-      {
-       "id": "BIT-postgresql-2026-6460",
-       "aliases": [
-        "CVE-2026-6460"
-       ],
-       "cves": [
-        "CVE-2026-6460"
-       ],
-       "published": "2026-11-27T05:53:15Z",
-       "summary": "PostgreSQL type confusion after ALTER ... SET DATA TYPE executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-6460",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00635,
-       "epss_percentile": 0.51874
-      },
-      {
-       "id": "BIT-postgresql-2026-18447",
-       "aliases": [
-        "CVE-2026-18447"
-       ],
-       "cves": [
-        "CVE-2026-18447"
-       ],
-       "published": "2026-11-27T05:53:09Z",
-       "summary": "PostgreSQL output parameter type confusion executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-18447",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00572,
-       "epss_percentile": 0.48535
-      },
-      {
-       "id": "BIT-postgresql-2026-16240",
-       "aliases": [
-        "CVE-2026-16240"
-       ],
-       "cves": [
-        "CVE-2026-16240"
-       ],
-       "published": "2026-11-27T05:53:05Z",
-       "summary": "PostgreSQL pg_basebackup can use backup manifest content as a format string",
-       "severity": "LOW",
-       "severity_source": "Bitnami",
-       "cvss": 3.7,
-       "cvss_source": "NVD",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-16240",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00256,
-       "epss_percentile": 0.17731
-      },
-      {
-       "id": "BIT-postgresql-2026-16237",
-       "aliases": [
-        "CVE-2026-16237"
-       ],
-       "cves": [
-        "CVE-2026-16237"
-       ],
-       "published": "2026-11-27T05:53:02Z",
-       "summary": "PostgreSQL INSERT ... ON CONFLICT can read or modify rows despite auto-updatable view WHERE condition",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 5.4,
-       "cvss_source": "NVD",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-16237",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00251,
-       "epss_percentile": 0.1694
-      },
-      {
-       "id": "BIT-postgresql-2026-14661",
-       "aliases": [
-        "CVE-2026-14661"
-       ],
-       "cves": [
-        "CVE-2026-14661"
-       ],
-       "published": "2026-11-27T05:52:45Z",
-       "summary": "PostgreSQL dblink and subscriptions can append to arbitrary files",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.1,
-       "cvss_source": "NVD",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-14661",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00412,
-       "epss_percentile": 0.37036
-      },
-      {
-       "id": "BIT-postgresql-2026-120154",
-       "aliases": [
-        "CVE-2026-120154"
-       ],
-       "cves": [
-        "CVE-2026-120154"
-       ],
-       "published": "2026-11-27T05:52:44Z",
-       "summary": "PostgreSQL INSERT ... ON CONFLICT can read rows despite row security policies",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 4.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120154",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00285,
-       "epss_percentile": 0.21827
-      },
-      {
-       "id": "BIT-postgresql-2026-120153",
-       "aliases": [
-        "CVE-2026-120153"
-       ],
-       "cves": [
-        "CVE-2026-120153"
-       ],
-       "published": "2026-11-27T05:52:43Z",
-       "summary": "PostgreSQL extension-script substitutions allow SQL injection through object names",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 7.2,
-       "cvss_source": "NVD",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120153",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00436,
-       "epss_percentile": 0.39225
-      },
-      {
-       "id": "BIT-postgresql-2026-120152",
-       "aliases": [
-        "CVE-2026-120152"
-       ],
-       "cves": [
-        "CVE-2026-120152"
-       ],
-       "published": "2026-11-27T05:52:42Z",
-       "summary": "PostgreSQL pg_show_all_settings() use-after-free discloses memory",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 4.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120152",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00264,
-       "epss_percentile": 0.18847
-      },
-      {
-       "id": "BIT-postgresql-2026-120151",
-       "aliases": [
-        "CVE-2026-120151"
-       ],
-       "cves": [
-        "CVE-2026-120151"
-       ],
-       "published": "2026-11-27T05:52:41Z",
-       "summary": "PostgreSQL plpgsql record-field type confusion executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120151",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00572,
-       "epss_percentile": 0.48534
-      },
-      {
-       "id": "BIT-postgresql-2026-120150",
-       "aliases": [
-        "CVE-2026-120150"
-       ],
-       "cves": [
-        "CVE-2026-120150"
-       ],
-       "published": "2026-11-27T05:52:40Z",
-       "summary": "PostgreSQL expanded-record domain-check use-after-free executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120150",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00555,
-       "epss_percentile": 0.47581
-      },
-      {
-       "id": "BIT-postgresql-2026-120149",
-       "aliases": [
-        "CVE-2026-120149"
-       ],
-       "cves": [
-        "CVE-2026-120149"
-       ],
-       "published": "2026-11-27T05:52:39Z",
-       "summary": "PostgreSQL FDW batch-insert mismatch executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120149",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00556,
-       "epss_percentile": 0.47627
-      },
-      {
-       "id": "BIT-postgresql-2026-120148",
-       "aliases": [
-        "CVE-2026-120148"
-       ],
-       "cves": [
-        "CVE-2026-120148"
-       ],
-       "published": "2026-11-27T05:52:37Z",
-       "summary": "PostgreSQL extended-statistics pseudo-type confusion executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.1,
-       "cvss_source": "NVD",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120148",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.0044,
-       "epss_percentile": 0.39549
-      },
-      {
-       "id": "BIT-postgresql-2026-120147",
-       "aliases": [
-        "CVE-2026-120147"
-       ],
-       "cves": [
-        "CVE-2026-120147"
-       ],
-       "published": "2026-11-27T05:52:36Z",
-       "summary": "PostgreSQL dblink reentrant disconnect use-after-free executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120147",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00555,
-       "epss_percentile": 0.47581
-      },
-      {
-       "id": "BIT-postgresql-2026-120146",
-       "aliases": [
-        "CVE-2026-120146"
-       ],
-       "cves": [
-        "CVE-2026-120146"
-       ],
-       "published": "2026-11-27T05:52:35Z",
-       "summary": "PostgreSQL REASSIGN OWNED bypasses role SET and CREATEDB checks",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 4.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120146",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00211,
-       "epss_percentile": 0.11413
-      },
-      {
-       "id": "BIT-postgresql-2026-120145",
-       "aliases": [
-        "CVE-2026-120145"
-       ],
-       "cves": [
-        "CVE-2026-120145"
-       ],
-       "published": "2026-11-27T05:52:34Z",
-       "summary": "PostgreSQL logical replication can write to subscriber system catalogs, executing arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120145",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.005,
-       "epss_percentile": 0.44098
-      },
-      {
-       "id": "BIT-postgresql-2026-120144",
-       "aliases": [
-        "CVE-2026-120144"
-       ],
-       "cves": [
-        "CVE-2026-120144"
-       ],
-       "published": "2026-11-27T05:52:33Z",
-       "summary": "PostgreSQL type-cache invalidation gap executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120144",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00572,
-       "epss_percentile": 0.48535
-      },
-      {
-       "id": "BIT-postgresql-2026-120143",
-       "aliases": [
-        "CVE-2026-120143"
-       ],
-       "cves": [
-        "CVE-2026-120143"
-       ],
-       "published": "2026-11-27T05:52:32Z",
-       "summary": "PostgreSQL transition-table cursor use-after-free executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120143",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.0052,
-       "epss_percentile": 0.45475
-      },
-      {
-       "id": "BIT-postgresql-2026-120142",
-       "aliases": [
-        "CVE-2026-120142"
-       ],
-       "cves": [
-        "CVE-2026-120142"
-       ],
-       "published": "2026-11-27T05:52:31Z",
-       "summary": "PostgreSQL dropped-column type confusion executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120142",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.0052,
-       "epss_percentile": 0.45475
-      },
-      {
-       "id": "BIT-postgresql-2026-120141",
-       "aliases": [
-        "CVE-2026-120141"
-       ],
-       "cves": [
-        "CVE-2026-120141"
-       ],
-       "published": "2026-11-27T05:52:30Z",
-       "summary": "PostgreSQL materialized set-returning function type confusion executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120141",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00572,
-       "epss_percentile": 0.48535
-      },
-      {
-       "id": "BIT-postgresql-2026-120139",
-       "aliases": [
-        "CVE-2026-120139"
-       ],
-       "cves": [
-        "CVE-2026-120139"
-       ],
-       "published": "2026-11-27T05:52:29Z",
-       "summary": "PostgreSQL tuple-size integer wraparound executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-120139",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00572,
-       "epss_percentile": 0.48535
-      },
-      {
-       "id": "BIT-postgresql-2026-116336",
-       "aliases": [
-        "CVE-2026-116336"
-       ],
-       "cves": [
-        "CVE-2026-116336"
-       ],
-       "published": "2026-11-27T05:52:28Z",
-       "summary": "PostgreSQL REINDEX CONCURRENTLY does not block DROP INDEX during index functions",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116336",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00562,
-       "epss_percentile": 0.47987
-      },
-      {
-       "id": "BIT-postgresql-2026-116335",
-       "aliases": [
-        "CVE-2026-116335"
-       ],
-       "cves": [
-        "CVE-2026-116335"
-       ],
-       "published": "2026-11-27T05:52:27Z",
-       "summary": "PostgreSQL commutator or negator result-type confusion executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116335",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00532,
-       "epss_percentile": 0.46214
-      },
-      {
-       "id": "BIT-postgresql-2026-116333",
-       "aliases": [
-        "CVE-2026-116333"
-       ],
-       "cves": [
-        "CVE-2026-116333"
-       ],
-       "published": "2026-11-27T05:52:26Z",
-       "summary": "PostgreSQL parallel B-tree array scan reads beyond array bounds",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 6.5,
-       "cvss_source": "NVD",
-       "fixed": [
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116333",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00347,
-       "epss_percentile": 0.29652
-      },
-      {
-       "id": "BIT-postgresql-2026-116332",
-       "aliases": [
-        "CVE-2026-116332"
-       ],
-       "cves": [
-        "CVE-2026-116332"
-       ],
-       "published": "2026-11-27T05:52:26Z",
-       "summary": "PostgreSQL portal setup use-after-free executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116332",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.0052,
-       "epss_percentile": 0.45475
-      },
-      {
-       "id": "BIT-postgresql-2026-116331",
-       "aliases": [
-        "CVE-2026-116331"
-       ],
-       "cves": [
-        "CVE-2026-116331"
-       ],
-       "published": "2026-11-27T05:52:24Z",
-       "summary": "PostgreSQL min/max aggregate type confusion executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116331",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00736,
-       "epss_percentile": 0.56176
-      },
-      {
-       "id": "BIT-postgresql-2026-116330",
-       "aliases": [
-        "CVE-2026-116330"
-       ],
-       "cves": [
-        "CVE-2026-116330"
-       ],
-       "published": "2026-11-27T05:52:23Z",
-       "summary": "PostgreSQL pg_dump tar restore.sql fails to block psql command injection",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116330",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00456,
-       "epss_percentile": 0.40905
-      },
-      {
-       "id": "BIT-postgresql-2026-116328",
-       "aliases": [
-        "CVE-2026-116328"
-       ],
-       "cves": [
-        "CVE-2026-116328"
-       ],
-       "published": "2026-11-27T05:52:22Z",
-       "summary": "PostgreSQL generation memory context integer wraparound executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116328",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00532,
-       "epss_percentile": 0.46213
-      },
-      {
-       "id": "BIT-postgresql-2026-116329",
-       "aliases": [
-        "CVE-2026-116329"
-       ],
-       "cves": [
-        "CVE-2026-116329"
-       ],
-       "published": "2026-11-27T05:52:22Z",
-       "summary": "PostgreSQL statistics import type confusion executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116329",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00572,
-       "epss_percentile": 0.48534
-      },
-      {
-       "id": "BIT-postgresql-2026-116327",
-       "aliases": [
-        "CVE-2026-116327"
-       ],
-       "cves": [
-        "CVE-2026-116327"
-       ],
-       "published": "2026-11-27T05:52:21Z",
-       "summary": "PostgreSQL security_barrier analysis can expose hidden values through indirect expressions",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 4.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116327",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00274,
-       "epss_percentile": 0.20384
-      },
-      {
-       "id": "BIT-postgresql-2026-116326",
-       "aliases": [
-        "CVE-2026-116326"
-       ],
-       "cves": [
-        "CVE-2026-116326"
-       ],
-       "published": "2026-11-27T05:52:20Z",
-       "summary": "PostgreSQL plperl tied-object exceptions follow stale sigjmp_buf",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116326",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00504,
-       "epss_percentile": 0.44396
-      },
-      {
-       "id": "BIT-postgresql-2026-116325",
-       "aliases": [
-        "CVE-2026-116325"
-       ],
-       "cves": [
-        "CVE-2026-116325"
-       ],
-       "published": "2026-11-27T05:52:19Z",
-       "summary": "PostgreSQL reindexdb index name quoting allows SQL injection",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.0,
-       "cvss_source": "NVD",
-       "fixed": [
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116325",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00291,
-       "epss_percentile": 0.22617
-      },
-      {
-       "id": "BIT-postgresql-2026-116323",
-       "aliases": [
-        "CVE-2026-116323"
-       ],
-       "cves": [
-        "CVE-2026-116323"
-       ],
-       "published": "2026-11-27T05:52:18Z",
-       "summary": "PostgreSQL pltcl reentrant result conversion use-after-free executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116323",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00467,
-       "epss_percentile": 0.41709
-      },
-      {
-       "id": "BIT-postgresql-2026-116322",
-       "aliases": [
-        "CVE-2026-116322"
-       ],
-       "cves": [
-        "CVE-2026-116322"
-       ],
-       "published": "2026-11-27T05:52:17Z",
-       "summary": "PostgreSQL pre-authentication cancel request can leak a spinlock",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 5.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116322",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00358,
-       "epss_percentile": 0.30898
-      },
-      {
-       "id": "BIT-postgresql-2026-116321",
-       "aliases": [
-        "CVE-2026-116321"
-       ],
-       "cves": [
-        "CVE-2026-116321"
-       ],
-       "published": "2026-11-27T05:52:16Z",
-       "summary": "PostgreSQL unterminated name value discloses server memory",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 4.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116321",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00305,
-       "epss_percentile": 0.24401
-      },
-      {
-       "id": "BIT-postgresql-2026-116320",
-       "aliases": [
-        "CVE-2026-116320"
-       ],
-       "cves": [
-        "CVE-2026-116320"
-       ],
-       "published": "2026-11-27T05:52:15Z",
-       "summary": "PostgreSQL plperl array and hash conversion use-after-free executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116320",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00467,
-       "epss_percentile": 0.41709
-      },
-      {
-       "id": "BIT-postgresql-2026-116319",
-       "aliases": [
-        "CVE-2026-116319"
-       ],
-       "cves": [
-        "CVE-2026-116319"
-       ],
-       "published": "2026-11-27T05:52:14Z",
-       "summary": "PostgreSQL plperl reentrant return_next() use-after-free executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116319",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00532,
-       "epss_percentile": 0.46214
-      },
-      {
-       "id": "BIT-postgresql-2026-116317",
-       "aliases": [
-        "CVE-2026-116317"
-       ],
-       "cves": [
-        "CVE-2026-116317"
-       ],
-       "published": "2026-11-27T05:52:13Z",
-       "summary": "PostgreSQL ts_rank_cd() heap buffer overflow may execute arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116317",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00533,
-       "epss_percentile": 0.46267
-      },
-      {
-       "id": "BIT-postgresql-2026-116318",
-       "aliases": [
-        "CVE-2026-116318"
-       ],
-       "cves": [
-        "CVE-2026-116318"
-       ],
-       "published": "2026-11-27T05:52:13Z",
-       "summary": "PostgreSQL pg_dump not-null constraint name allows SQL injection",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116318",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00416,
-       "epss_percentile": 0.37411
-      },
-      {
-       "id": "BIT-postgresql-2026-116316",
-       "aliases": [
-        "CVE-2026-116316"
-       ],
-       "cves": [
-        "CVE-2026-116316"
-       ],
-       "published": "2026-11-27T05:52:12Z",
-       "summary": "PostgreSQL security-restricted operations can create types in pg_temp, which later queries of the session find",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116316",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00422,
-       "epss_percentile": 0.38009
-      },
-      {
-       "id": "BIT-postgresql-2026-116315",
-       "aliases": [
-        "CVE-2026-116315"
-       ],
-       "cves": [
-        "CVE-2026-116315"
-       ],
-       "published": "2026-11-27T05:52:11Z",
-       "summary": "PostgreSQL tsvector_delete() heap buffer overflow executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116315",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00521,
-       "epss_percentile": 0.45533
-      },
-      {
-       "id": "BIT-postgresql-2026-116314",
-       "aliases": [
-        "CVE-2026-116314"
-       ],
-       "cves": [
-        "CVE-2026-116314"
-       ],
-       "published": "2026-11-27T05:52:10Z",
-       "summary": "PostgreSQL pg_restore executes arbitrary code due to missing non-plain archive validation",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116314",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00487,
-       "epss_percentile": 0.43203
-      },
-      {
-       "id": "BIT-postgresql-2026-116313",
-       "aliases": [
-        "CVE-2026-116313"
-       ],
-       "cves": [
-        "CVE-2026-116313"
-       ],
-       "published": "2026-11-27T05:52:09Z",
-       "summary": "PostgreSQL \"vacuumdb --missing-stats-only\" lets a database owner execute code as the vacuumdb user",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 7.2,
-       "cvss_source": "NVD",
-       "fixed": [
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116313",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.0044,
-       "epss_percentile": 0.39547
-      },
-      {
-       "id": "BIT-postgresql-2026-116312",
-       "aliases": [
-        "CVE-2026-116312"
-       ],
-       "cves": [
-        "CVE-2026-116312"
-       ],
-       "published": "2026-11-27T05:52:08Z",
-       "summary": "PostgreSQL MERGE can place the wrong row in a trigger transition table",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 5.4,
-       "cvss_source": "NVD",
-       "fixed": [
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116312",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00254,
-       "epss_percentile": 0.1743
-      },
-      {
-       "id": "BIT-postgresql-2026-116311",
-       "aliases": [
-        "CVE-2026-116311"
-       ],
-       "cves": [
-        "CVE-2026-116311"
-       ],
-       "published": "2026-11-27T05:52:07Z",
-       "summary": "PostgreSQL DROP OWNED can remove restrictive row security policies from non-owned tables",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 5.4,
-       "cvss_source": "NVD",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116311",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00233,
-       "epss_percentile": 0.14546
-      },
-      {
-       "id": "BIT-postgresql-2026-116310",
-       "aliases": [
-        "CVE-2026-116310"
-       ],
-       "cves": [
-        "CVE-2026-116310"
-       ],
-       "published": "2026-11-27T05:52:06Z",
-       "summary": "PostgreSQL COPY error context uses freed field storage",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 4.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116310",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00298,
-       "epss_percentile": 0.23514
-      },
-      {
-       "id": "BIT-postgresql-2026-116309",
-       "aliases": [
-        "CVE-2026-116309"
-       ],
-       "cves": [
-        "CVE-2026-116309"
-       ],
-       "published": "2026-11-27T05:52:05Z",
-       "summary": "PostgreSQL plperl blessed-reference type confusion may execute arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116309",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00532,
-       "epss_percentile": 0.46214
-      },
-      {
-       "id": "BIT-postgresql-2026-116308",
-       "aliases": [
-        "CVE-2026-116308"
-       ],
-       "cves": [
-        "CVE-2026-116308"
-       ],
-       "published": "2026-11-27T05:52:04Z",
-       "summary": "PostgreSQL dict_int reads beyond zero-length tokens",
-       "severity": "MEDIUM",
-       "severity_source": "Bitnami",
-       "cvss": 4.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116308",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00298,
-       "epss_percentile": 0.23514
-      },
-      {
-       "id": "BIT-postgresql-2026-116307",
-       "aliases": [
-        "CVE-2026-116307"
-       ],
-       "cves": [
-        "CVE-2026-116307"
-       ],
-       "published": "2026-11-27T05:52:03Z",
-       "summary": "PostgreSQL plperl prepared-query use-after-free executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116307",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.0052,
-       "epss_percentile": 0.45474
-      },
-      {
-       "id": "BIT-postgresql-2026-116306",
-       "aliases": [
-        "CVE-2026-116306"
-       ],
-       "cves": [
-        "CVE-2026-116306"
-       ],
-       "published": "2026-11-27T05:52:02Z",
-       "summary": "PostgreSQL composite-type change during field assignment executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116306",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00532,
-       "epss_percentile": 0.46214
-      },
-      {
-       "id": "BIT-postgresql-2026-116304",
-       "aliases": [
-        "CVE-2026-116304"
-       ],
-       "cves": [
-        "CVE-2026-116304"
-       ],
-       "published": "2026-11-27T05:52:01Z",
-       "summary": "PostgreSQL parallel RECORD typmod use-after-free executes arbitrary code",
-       "severity": "HIGH",
-       "severity_source": "Bitnami",
-       "cvss": 8.8,
-       "cvss_source": "NVD",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116304",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00532,
-       "epss_percentile": 0.46214
-      },
-      {
-       "id": "BIT-postgresql-2026-116303",
-       "aliases": [
-        "CVE-2026-116303"
-       ],
-       "cves": [
-        "CVE-2026-116303"
-       ],
-       "published": "2026-11-27T05:52:00Z",
-       "summary": "PostgreSQL foreign key and JSON conversions bypass EXECUTE privilege on cast functions",
-       "severity": "LOW",
-       "severity_source": "Bitnami",
-       "cvss": 3.1,
-       "cvss_source": "NVD",
-       "fixed": [
-        "14.25.0",
-        "15.20.0",
-        "16.16.0",
-        "17.12.0",
-        "18.7.0"
-       ],
-       "url": "https://osv.dev/vulnerability/BIT-postgresql-2026-116303",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00237,
-       "epss_percentile": 0.15122
-      }
-     ]
+     "worst_30d": "NONE",
+     "vulns": []
     },
     {
      "key": "runtimes/mariadb",
