@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T14:58:05Z",
+ "generated_at": "2026-12-29T23:39:29Z",
  "window_days": 30,
  "survey": {
   "name": "Stack Overflow Developer Survey 2026",
@@ -57,12 +57,12 @@
   }
  },
  "summary": {
-  "today_cves": 393,
+  "today_cves": 789,
   "month": "2026-12",
-  "month_cves": 20038,
+  "month_cves": 20434,
   "month_cves_last_year": 5491,
-  "kev_new_7d": 9,
-  "affected_packages_7d": 8,
+  "kev_new_7d": 13,
+  "affected_packages_7d": 6,
   "tracked_packages": 149
  },
  "monthly": [
@@ -120,11 +120,39 @@
   },
   {
    "month": "2026-12",
-   "count": 20038
+   "count": 20434
   }
  ],
  "monthly_is_stale": false,
  "kev_recent": [
+  {
+   "cve": "CVE-2026-161211",
+   "vendor": "Validator",
+   "product": "Nu.Validator",
+   "name": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+   "date_added": "2026-12-29"
+  },
+  {
+   "cve": "CVE-2026-52728",
+   "vendor": "pluginsGLPI",
+   "product": "GenericObject",
+   "name": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+   "date_added": "2026-12-29"
+  },
+  {
+   "cve": "CVE-2020-15175",
+   "vendor": "GLPI Project / Teclib",
+   "product": "GLPI",
+   "name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+   "date_added": "2026-12-29"
+  },
+  {
+   "cve": "CVE-2026-149358",
+   "vendor": "CAREL",
+   "product": "boss Supervisors",
+   "name": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+   "date_added": "2026-12-29"
+  },
   {
    "cve": "CVE-2026-152654",
    "vendor": "SonicWall",
@@ -387,7 +415,7 @@
      "popularity": 128569713.0,
      "popularity_source": "npm downloads, last week",
      "survey": 2.8,
-     "worst_7d": "LOW",
+     "worst_7d": "NONE",
      "worst_30d": "LOW",
      "vulns": [
       {
@@ -423,7 +451,7 @@
      "popularity": 133329826.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
-     "worst_7d": "HIGH",
+     "worst_7d": "NONE",
      "worst_30d": "HIGH",
      "vulns": [
       {
@@ -642,9 +670,153 @@
      "popularity": 116805019.0,
      "popularity_source": "npm downloads, last week",
      "survey": null,
-     "worst_7d": "NONE",
+     "worst_7d": "HIGH",
      "worst_30d": "HIGH",
      "vulns": [
+      {
+       "id": "GHSA-qxp6-2fh7-hvwj",
+       "aliases": [
+        "CVE-2026-162048"
+       ],
+       "cves": [
+        "CVE-2026-162048"
+       ],
+       "published": "2026-12-29T20:14:48Z",
+       "summary": "node-tar: extract() from a gzip stream that fails partway throws from codecStream's 'data' handler and exits the process",
+       "severity": "HIGH",
+       "severity_source": "GitHub Advisory",
+       "cvss": 7.5,
+       "cvss_source": "advisory",
+       "fixed": [
+        "8.1.5"
+       ],
+       "url": "https://osv.dev/vulnerability/GHSA-qxp6-2fh7-hvwj",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": null,
+       "epss_percentile": null
+      },
+      {
+       "id": "GHSA-2h56-6pjq-xv8m",
+       "aliases": [
+        "CVE-2026-162021"
+       ],
+       "cves": [
+        "CVE-2026-162021"
+       ],
+       "published": "2026-12-29T20:11:29Z",
+       "summary": "node-tar: A header with a checksum of 8 digits fails, so the parser reads the body of the entry as headers and shows entries that other tar programs do not show",
+       "severity": "LOW",
+       "severity_source": "GitHub Advisory",
+       "cvss": 2.0,
+       "cvss_source": "NVD",
+       "fixed": [
+        "8.1.6"
+       ],
+       "url": "https://osv.dev/vulnerability/GHSA-2h56-6pjq-xv8m",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": null,
+       "epss_percentile": null
+      },
+      {
+       "id": "GHSA-5vw7-xqq4-x9hg",
+       "aliases": [
+        "CVE-2026-162093"
+       ],
+       "cves": [
+        "CVE-2026-162093"
+       ],
+       "published": "2026-12-29T20:03:51Z",
+       "summary": "node-tar: Quadratic splitPrefix() on header re-encode (delete / create @archive) enables O(N^2) CPU-amplification DoS from untrusted archive bytes",
+       "severity": "MEDIUM",
+       "severity_source": "GitHub Advisory",
+       "cvss": 6.8,
+       "cvss_source": "NVD",
+       "fixed": [
+        "8.1.4"
+       ],
+       "url": "https://osv.dev/vulnerability/GHSA-5vw7-xqq4-x9hg",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": null,
+       "epss_percentile": null
+      },
+      {
+       "id": "GHSA-q6pp-gp3x-fc7h",
+       "aliases": [
+        "CVE-2026-162092"
+       ],
+       "cves": [
+        "CVE-2026-162092"
+       ],
+       "published": "2026-12-29T20:03:27Z",
+       "summary": "node-tar: ReadEntry.arrayBuffer() returns the whole zlib output buffer or shared Buffer pool behind a small entry, disclosing other process memory",
+       "severity": "HIGH",
+       "severity_source": "GitHub Advisory",
+       "cvss": 7.1,
+       "cvss_source": "advisory",
+       "fixed": [
+        "8.1.4"
+       ],
+       "url": "https://osv.dev/vulnerability/GHSA-q6pp-gp3x-fc7h",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": null,
+       "epss_percentile": null
+      },
+      {
+       "id": "GHSA-hjrx-998g-jwmr",
+       "aliases": [
+        "CVE-2026-162095"
+       ],
+       "cves": [
+        "CVE-2026-162095"
+       ],
+       "published": "2026-12-29T19:44:34Z",
+       "summary": "node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-framing differential",
+       "severity": "LOW",
+       "severity_source": "GitHub Advisory",
+       "cvss": 2.0,
+       "cvss_source": "NVD",
+       "fixed": [
+        "8.1.1"
+       ],
+       "url": "https://osv.dev/vulnerability/GHSA-hjrx-998g-jwmr",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": null,
+       "epss_percentile": null
+      },
+      {
+       "id": "GHSA-9pfw-68pj-348w",
+       "aliases": [
+        "CVE-2026-162094"
+       ],
+       "cves": [
+        "CVE-2026-162094"
+       ],
+       "published": "2026-12-29T18:48:51Z",
+       "summary": "node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential",
+       "severity": "LOW",
+       "severity_source": "GitHub Advisory",
+       "cvss": 2.0,
+       "cvss_source": "NVD",
+       "fixed": [
+        "8.1.3"
+       ],
+       "url": "https://osv.dev/vulnerability/GHSA-9pfw-68pj-348w",
+       "malicious": false,
+       "kev": false,
+       "kev_date_added": null,
+       "epss": null,
+       "epss_percentile": null
+      },
       {
        "id": "GHSA-5qxq-cgm8-6j7r",
        "aliases": [
@@ -2739,7 +2911,7 @@
      "key": "crates/axum",
      "name": "axum",
      "label": "axum",
-     "popularity": 222269208.0,
+     "popularity": 223029881.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": 3.6,
      "worst_7d": "NONE",
@@ -2750,7 +2922,7 @@
      "key": "crates/deno",
      "name": "deno",
      "label": "Deno",
-     "popularity": 2218.0,
+     "popularity": 2224.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": 4.0,
      "worst_7d": "NONE",
@@ -2761,7 +2933,7 @@
      "key": "crates/tokio",
      "name": "tokio",
      "label": "tokio",
-     "popularity": 411509211.0,
+     "popularity": 413030393.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2772,7 +2944,7 @@
      "key": "crates/hyper",
      "name": "hyper",
      "label": "hyper",
-     "popularity": 378856519.0,
+     "popularity": 380128305.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2783,7 +2955,7 @@
      "key": "crates/reqwest",
      "name": "reqwest",
      "label": "reqwest",
-     "popularity": 344799129.0,
+     "popularity": 345945775.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2794,7 +2966,7 @@
      "key": "crates/h2",
      "name": "h2",
      "label": "h2",
-     "popularity": 285561112.0,
+     "popularity": 286409059.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2805,7 +2977,7 @@
      "key": "crates/rustls",
      "name": "rustls",
      "label": "rustls",
-     "popularity": 376831628.0,
+     "popularity": 378174717.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2816,7 +2988,7 @@
      "key": "crates/openssl",
      "name": "openssl",
      "label": "openssl",
-     "popularity": 103207568.0,
+     "popularity": 103490094.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2827,7 +2999,7 @@
      "key": "crates/ring",
      "name": "ring",
      "label": "ring",
-     "popularity": 322594236.0,
+     "popularity": 323848140.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2838,7 +3010,7 @@
      "key": "crates/serde_json",
      "name": "serde_json",
      "label": "serde_json",
-     "popularity": 587089219.0,
+     "popularity": 589305317.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2910,7 +3082,7 @@
      "key": "crates/regex",
      "name": "regex",
      "label": "regex",
-     "popularity": 432571158.0,
+     "popularity": 434077059.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2921,7 +3093,7 @@
      "key": "crates/url",
      "name": "url",
      "label": "url",
-     "popularity": 366099399.0,
+     "popularity": 367457983.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2932,7 +3104,7 @@
      "key": "crates/sqlx",
      "name": "sqlx",
      "label": "sqlx",
-     "popularity": 77264380.0,
+     "popularity": 77547113.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2943,7 +3115,7 @@
      "key": "crates/zip",
      "name": "zip",
      "label": "zip",
-     "popularity": 139586731.0,
+     "popularity": 140084364.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2964,7 +3136,7 @@
      "key": "packagist/laravel/framework",
      "name": "laravel/framework",
      "label": "Laravel",
-     "popularity": 34454301.0,
+     "popularity": 35007870.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": 7.6,
      "worst_7d": "NONE",
@@ -3524,7 +3696,7 @@
      "key": "packagist/symfony/http-kernel",
      "name": "symfony/http-kernel",
      "label": "Symfony",
-     "popularity": 42498638.0,
+     "popularity": 42063148.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": 4.0,
      "worst_7d": "NONE",
@@ -3885,7 +4057,7 @@
      "key": "packagist/drupal/core",
      "name": "drupal/core",
      "label": "Drupal core",
-     "popularity": 1944040.0,
+     "popularity": 1943313.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": 2.0,
      "worst_7d": "NONE",
@@ -3925,10 +4097,10 @@
      "key": "packagist/guzzlehttp/guzzle",
      "name": "guzzlehttp/guzzle",
      "label": "Guzzle",
-     "popularity": 46151472.0,
+     "popularity": 46514590.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
-     "worst_7d": "MEDIUM",
+     "worst_7d": "NONE",
      "worst_30d": "MEDIUM",
      "vulns": [
       {
@@ -3961,7 +4133,7 @@
      "key": "packagist/guzzlehttp/psr7",
      "name": "guzzlehttp/psr7",
      "label": "guzzle/psr7",
-     "popularity": 47368352.0,
+     "popularity": 48336669.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3972,7 +4144,7 @@
      "key": "packagist/monolog/monolog",
      "name": "monolog/monolog",
      "label": "Monolog",
-     "popularity": 43666626.0,
+     "popularity": 43628399.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3983,7 +4155,7 @@
      "key": "packagist/twig/twig",
      "name": "twig/twig",
      "label": "Twig",
-     "popularity": 16526685.0,
+     "popularity": 16547712.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3994,7 +4166,7 @@
      "key": "packagist/phpunit/phpunit",
      "name": "phpunit/phpunit",
      "label": "PHPUnit",
-     "popularity": 40352069.0,
+     "popularity": 40908235.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4005,7 +4177,7 @@
      "key": "packagist/league/flysystem",
      "name": "league/flysystem",
      "label": "Flysystem",
-     "popularity": 37973226.0,
+     "popularity": 37568639.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4016,7 +4188,7 @@
      "key": "packagist/league/commonmark",
      "name": "league/commonmark",
      "label": "CommonMark",
-     "popularity": 35724870.0,
+     "popularity": 36420395.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4027,7 +4199,7 @@
      "key": "packagist/nesbot/carbon",
      "name": "nesbot/carbon",
      "label": "Carbon",
-     "popularity": 38057653.0,
+     "popularity": 38807726.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4087,7 +4259,7 @@
      "key": "packagist/phpmailer/phpmailer",
      "name": "phpmailer/phpmailer",
      "label": "PHPMailer",
-     "popularity": 5348722.0,
+     "popularity": 5378308.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4098,7 +4270,7 @@
      "key": "packagist/firebase/php-jwt",
      "name": "firebase/php-jwt",
      "label": "php-jwt",
-     "popularity": 29644693.0,
+     "popularity": 30484281.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4109,7 +4281,7 @@
      "key": "packagist/phpseclib/phpseclib",
      "name": "phpseclib/phpseclib",
      "label": "phpseclib",
-     "popularity": 26195860.0,
+     "popularity": 26671469.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4550,7 +4722,7 @@
      "key": "rubygems/rails",
      "name": "rails",
      "label": "Ruby on Rails",
-     "popularity": 838725852.0,
+     "popularity": 838900760.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": 5.7,
      "worst_7d": "NONE",
@@ -4561,7 +4733,7 @@
      "key": "rubygems/rack",
      "name": "rack",
      "label": "rack",
-     "popularity": 1425265859.0,
+     "popularity": 1425524574.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4702,7 +4874,7 @@
      "key": "rubygems/nokogiri",
      "name": "nokogiri",
      "label": "nokogiri",
-     "popularity": 1331948051.0,
+     "popularity": 1332202559.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4713,7 +4885,7 @@
      "key": "rubygems/puma",
      "name": "puma",
      "label": "puma",
-     "popularity": 652737157.0,
+     "popularity": 652944025.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4724,7 +4896,7 @@
      "key": "rubygems/devise",
      "name": "devise",
      "label": "devise",
-     "popularity": 313329468.0,
+     "popularity": 313402879.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4735,7 +4907,7 @@
      "key": "rubygems/sidekiq",
      "name": "sidekiq",
      "label": "sidekiq",
-     "popularity": 358289556.0,
+     "popularity": 358366682.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4746,7 +4918,7 @@
      "key": "rubygems/faraday",
      "name": "faraday",
      "label": "faraday",
-     "popularity": 1331451615.0,
+     "popularity": 1331681994.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4757,7 +4929,7 @@
      "key": "rubygems/net-imap",
      "name": "net-imap",
      "label": "net-imap",
-     "popularity": 426862168.0,
+     "popularity": 427032404.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",

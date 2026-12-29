@@ -471,11 +471,21 @@
   },
   "2026-12-29": {
    "packages": {
+    "npm/tar": {
+     "h": 2,
+     "m": 1,
+     "l": 3
+    },
     "runtimes/redis": {
      "h": 1
     }
    },
    "ecosystems": {
+    "npm": {
+     "h": 2,
+     "m": 1,
+     "l": 3
+    },
     "runtimes": {
      "h": 1
     }

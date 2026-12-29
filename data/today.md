@@ -1,13 +1,13 @@
 # depweather forecast, 2026-12-29
 
-Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-29T14:58:05Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
+Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-29T23:39:29Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
 
 ## Numbers
 
-- Popular packages with a new advisory this week: 8 of 149
-- Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 9
-- New CVEs in NVD today (UTC): 393
-- CVEs published in 2026-12 so far: 20,038 (same month last year: 5,491)
+- Popular packages with a new advisory this week: 6 of 149
+- Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 13
+- New CVEs in NVD today (UTC): 789
+- CVEs published in 2026-12 so far: 20,434 (same month last year: 5,491)
 
 ## By ecosystem
 
@@ -21,12 +21,7 @@ Vulnerabilities published in the last 7 days for 149 popular open-source package
 
 ### npm
 
-- **axios**: 1 advisory, worst high; fixed in 1.21.0. Example: [GHSA-6746-99mh-37fc](https://osv.dev/vulnerability/GHSA-6746-99mh-37fc) axios: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup
-- **Hono**: 1 advisory, worst low or unrated; fixed in 4.13.26. Example: [GHSA-fchq-xxfc-3c5m](https://osv.dev/vulnerability/GHSA-fchq-xxfc-3c5m) Hono: AWS Lambda adapters put the `Host` header into the request URL without a check, leading to path confusion behind an Application Load Balancer
-
-### Packagist
-
-- **Guzzle (guzzlehttp/guzzle)**: 1 advisory, worst medium; fixed in 8.5.5. Example: [GHSA-2g6w-c7gx-fxj8](https://osv.dev/vulnerability/GHSA-2g6w-c7gx-fxj8) Guzzle: Reparsed URI string can bypass host-based checks
+- **tar**: 6 advisories, worst high; fixed in 8.1.5, 8.1.6, 8.1.4, 8.1.1 and more. Example: [GHSA-qxp6-2fh7-hvwj](https://osv.dev/vulnerability/GHSA-qxp6-2fh7-hvwj) node-tar: extract() from a gzip stream that fails partway throws from codecStream's 'data' handler and exits the process
 
 ### PyPI
 
@@ -44,6 +39,10 @@ No new advisories for the tracked packages.
 
 No new advisories for the tracked packages.
 
+### Packagist
+
+No new advisories for the tracked packages.
+
 ### Go
 
 No new advisories for the tracked packages.
@@ -58,6 +57,10 @@ No new advisories for the tracked packages.
 
 ## Added to CISA KEV this week (all vendors)
 
+- 2026-12-29: CVE-2026-161211, Validator Nu.Validator: Validator Nu.Validator Improper Control of Generation of Code Vulnerability
+- 2026-12-29: CVE-2026-52728, pluginsGLPI GenericObject: pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability
+- 2026-12-29: CVE-2020-15175, GLPI Project / Teclib GLPI: Teclib GLPI Files or Directories Accessible to External Parties Vulnerability
+- 2026-12-29: CVE-2026-149358, CAREL boss Supervisors: CAREL boss Supervisors Use of Weak Credentials Vulnerability
 - 2026-12-28: CVE-2026-152654, SonicWall SMA1000 Appliances: SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability
 - 2026-12-28: CVE-2026-139968, Six Apart Movable Type: Six Apart Movable Type Code Injection Vulnerability
 - 2026-12-28: CVE-2026-155261, Rocket Software Rocket Terminal Emulator: Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability

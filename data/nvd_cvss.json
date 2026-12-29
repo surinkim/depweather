@@ -674,6 +674,26 @@
   "severity": "MEDIUM",
   "checked": "2026-12-29"
  },
+ "CVE-2026-162021": {
+  "cvss": 2.0,
+  "severity": "LOW",
+  "checked": "2026-12-29"
+ },
+ "CVE-2026-162093": {
+  "cvss": 6.8,
+  "severity": "MEDIUM",
+  "checked": "2026-12-29"
+ },
+ "CVE-2026-162094": {
+  "cvss": 2.0,
+  "severity": "LOW",
+  "checked": "2026-12-29"
+ },
+ "CVE-2026-162095": {
+  "cvss": 2.0,
+  "severity": "LOW",
+  "checked": "2026-12-29"
+ },
  "CVE-2026-58577": {
   "cvss": 3.7,
   "severity": "LOW",
