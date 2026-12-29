@@ -669,6 +669,11 @@
   "severity": "LOW",
   "checked": "2026-12-22"
  },
+ "CVE-2026-156562": {
+  "cvss": 6.5,
+  "severity": "MEDIUM",
+  "checked": "2026-12-29"
+ },
  "CVE-2026-58577": {
   "cvss": 3.7,
   "severity": "LOW",

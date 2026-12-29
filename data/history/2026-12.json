@@ -468,6 +468,18 @@
      "m": 9
     }
    }
+  },
+  "2026-12-29": {
+   "packages": {
+    "runtimes/redis": {
+     "h": 1
+    }
+   },
+   "ecosystems": {
+    "runtimes": {
+     "h": 1
+    }
+   }
   }
  }
 }
