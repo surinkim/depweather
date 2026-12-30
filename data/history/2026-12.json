@@ -473,7 +473,7 @@
    "packages": {
     "npm/tar": {
      "h": 2,
-     "m": 1,
+     "m": 8,
      "l": 3
     },
     "runtimes/redis": {
@@ -483,11 +483,23 @@
    "ecosystems": {
     "npm": {
      "h": 2,
-     "m": 1,
+     "m": 8,
      "l": 3
     },
     "runtimes": {
      "h": 1
+    }
+   }
+  },
+  "2026-12-30": {
+   "packages": {
+    "npm/tar": {
+     "l": 2
+    }
+   },
+   "ecosystems": {
+    "npm": {
+     "l": 2
     }
    }
   }
