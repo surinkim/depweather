@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T21:32:19Z",
+ "generated_at": "2026-12-30T23:48:56Z",
  "summary": {
   "new_patches_7d": 0,
   "images_pending": 0,
@@ -2078,20 +2078,6 @@
    "kind": "patch",
    "text_en": "Python 3.15 3.15.3 released",
    "text_ko": "Python 3.15 3.15.3 배포"
-  },
-  {
-   "key": "patch:nodejs/24/official:24.23.0",
-   "at": "2026-11-30T23:07:40Z",
-   "kind": "patch",
-   "text_en": "Node.js 24 24.23.0 released",
-   "text_ko": "Node.js 24 24.23.0 배포"
-  },
-  {
-   "key": "patch:nodejs/26/official:26.14.0",
-   "at": "2026-11-30T23:07:33Z",
-   "kind": "patch",
-   "text_en": "Node.js 26 26.14.0 released",
-   "text_ko": "Node.js 26 26.14.0 배포"
   }
  ],
  "cve_definition": {
