@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T09:36:25Z",
+ "generated_at": "2026-12-30T21:32:19Z",
  "summary": {
   "new_patches_7d": 0,
   "images_pending": 0,
@@ -2092,20 +2092,6 @@
    "kind": "patch",
    "text_en": "Node.js 26 26.14.0 released",
    "text_ko": "Node.js 26 26.14.0 배포"
-  },
-  {
-   "key": "image:java/8/eclipse-temurin:8u514-b01",
-   "at": "2026-11-30T20:28:33.247392Z",
-   "kind": "image",
-   "text_en": "Java 8 Eclipse Temurin 8u514-b01: Docker Hub image updated",
-   "text_ko": "Java 8 Eclipse Temurin 8u514-b01: Docker Hub 이미지 반영"
-  },
-  {
-   "key": "image:java/11/eclipse-temurin:11.0.33.1+1",
-   "at": "2026-11-30T20:12:30.008621Z",
-   "kind": "image",
-   "text_en": "Java 11 Eclipse Temurin 11.0.33.1+1: Docker Hub image updated",
-   "text_ko": "Java 11 Eclipse Temurin 11.0.33.1+1: Docker Hub 이미지 반영"
   }
  ],
  "cve_definition": {
