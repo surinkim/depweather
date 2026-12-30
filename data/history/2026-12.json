@@ -495,10 +495,14 @@
    "packages": {
     "npm/tar": {
      "l": 2
+    },
+    "npm/ws": {
+     "h": 2
     }
    },
    "ecosystems": {
     "npm": {
+     "h": 2,
      "l": 2
     }
    }
