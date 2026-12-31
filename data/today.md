@@ -1,13 +1,13 @@
-# depweather forecast, 2026-12-30
+# depweather forecast, 2026-12-31
 
-Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-30T23:38:24Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
+Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-31T14:27:48Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
 
 ## Numbers
 
-- Popular packages with a new advisory this week: 5 of 149
-- Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 19
-- New CVEs in NVD today (UTC): 498
-- CVEs published in 2026-12 so far: 20,932 (same month last year: 5,491)
+- Popular packages with a new advisory this week: 6 of 149
+- Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 15
+- New CVEs in NVD today (UTC): 396
+- CVEs published in 2026-12 so far: 21,327 (same month last year: 5,491)
 
 ## By ecosystem
 
@@ -20,7 +20,11 @@ Vulnerabilities published in the last 7 days for 149 popular open-source package
 ### npm
 
 - **tar**: 15 advisories, worst high; fixed in 8.2.2, 8.2.1, 8.1.9, 8.0.0 and more. Example: [GHSA-qxp6-2fh7-hvwj](https://osv.dev/vulnerability/GHSA-qxp6-2fh7-hvwj) node-tar: extract() from a gzip stream that fails partway throws from codecStream's 'data' handler and exits the process
-- **ws**: 2 advisories, worst high; fixed in 5.2.9, 6.2.8, 7.5.15, 8.23.2. Example: [GHSA-w7p6-25gg-jppr](https://osv.dev/vulnerability/GHSA-w7p6-25gg-jppr) ws: DoS via uncaught TypeError when parsing WebSocket frames
+- **ws**: 4 advisories, worst high; fixed in 5.2.10, 6.2.9, 7.5.16, 8.23.4 and more. Example: [GHSA-8862-65x6-997w](https://osv.dev/vulnerability/GHSA-8862-65x6-997w) ws: DoS via unaborted decompression after payload limit exceeded
+
+### RubyGems
+
+- **puma**: 2 advisories, worst high; fixed in 7.2.3, 8.0.4, 8.1.2, 7.2.2 and more. Example: [GHSA-86xc-wrr9-xmmq](https://osv.dev/vulnerability/GHSA-86xc-wrr9-xmmq) Puma: pumactl does not verify the TLS identity of SSL control servers
 
 ### PyPI
 
@@ -46,10 +50,6 @@ No new advisories for the tracked packages.
 
 No new advisories for the tracked packages.
 
-### RubyGems
-
-No new advisories for the tracked packages.
-
 ### Hex
 
 No new advisories for the tracked packages.
@@ -71,9 +71,5 @@ No new advisories for the tracked packages.
 - 2026-12-28: CVE-2026-152654, SonicWall SMA1000 Appliances: SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability
 - 2026-12-28: CVE-2026-139968, Six Apart Movable Type: Six Apart Movable Type Code Injection Vulnerability
 - 2026-12-28: CVE-2026-155261, Rocket Software Rocket Terminal Emulator: Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability
-- 2026-12-23: CVE-2026-156442, Quantum CatDV: Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability
-- 2026-12-23: CVE-2026-156441, Quantum CatDV: Quantum CatDV Server Missing Authentication for Critical Function Vulnerability
-- 2026-12-23: CVE-2026-125615, Six Apart Movable Type: Six Apart Movable Type OS Command Injection Vulnerability
-- 2026-12-23: CVE-2026-144980, Six Apart Movable Type: Six Apart Movable Type Observable Discrepancy Vulnerability
 
 Full data: https://depweather.com/data/latest.json

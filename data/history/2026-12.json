@@ -380,10 +380,16 @@
    "packages": {
     "go/github.com/docker/docker": {
      "h": 1
+    },
+    "npm/angular": {
+     "h": 1
     }
    },
    "ecosystems": {
     "go": {
+     "h": 1
+    },
+    "npm": {
      "h": 1
     }
    }
@@ -504,6 +510,26 @@
     "npm": {
      "h": 2,
      "l": 2
+    }
+   }
+  },
+  "2026-12-31": {
+   "packages": {
+    "npm/ws": {
+     "h": 2
+    },
+    "rubygems/puma": {
+     "h": 1,
+     "m": 1
+    }
+   },
+   "ecosystems": {
+    "npm": {
+     "h": 2
+    },
+    "rubygems": {
+     "h": 1,
+     "m": 1
     }
    }
   }
