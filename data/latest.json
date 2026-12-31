@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T14:27:48Z",
+ "generated_at": "2026-12-31T23:37:26Z",
  "window_days": 30,
  "survey": {
   "name": "Stack Overflow Developer Survey 2026",
@@ -57,11 +57,11 @@
   }
  },
  "summary": {
-  "today_cves": 396,
+  "today_cves": 552,
   "month": "2026-12",
-  "month_cves": 21327,
+  "month_cves": 21482,
   "month_cves_last_year": 5491,
-  "kev_new_7d": 15,
+  "kev_new_7d": 16,
   "affected_packages_7d": 6,
   "tracked_packages": 149
  },
@@ -120,11 +120,18 @@
   },
   {
    "month": "2026-12",
-   "count": 21327
+   "count": 21482
   }
  ],
  "monthly_is_stale": false,
  "kev_recent": [
+  {
+   "cve": "CVE-2026-160777",
+   "vendor": "Halo Service Solutions",
+   "product": "HaloPSA",
+   "name": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "date_added": "2026-12-31"
+  },
   {
    "cve": "CVE-2026-107105",
    "vendor": "Trellix",
@@ -590,30 +597,6 @@
        "kev_date_added": "2026-12-11",
        "epss": 0.59478,
        "epss_percentile": 0.99172
-      },
-      {
-       "id": "GHSA-qppr-rxr4-jjq2",
-       "aliases": [
-        "CVE-2026-140098"
-       ],
-       "cves": [
-        "CVE-2026-140098"
-       ],
-       "published": "2026-12-01T19:02:48Z",
-       "summary": "Vite [beta only]: files otuside `server.fs.allow` and not included in `server.fs.deny` can be served by two requests using `?worker`",
-       "severity": "MEDIUM",
-       "severity_source": "GitHub Advisory",
-       "cvss": 6.9,
-       "cvss_source": "NVD",
-       "fixed": [
-        "8.4.0-beta.2"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-qppr-rxr4-jjq2",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.02188,
-       "epss_percentile": 0.83559
       }
      ]
     },
@@ -756,33 +739,6 @@
        "kev_date_added": null,
        "epss": 0.0097,
        "epss_percentile": 0.63874
-      },
-      {
-       "id": "GHSA-37g9-w4hg-h9qr",
-       "aliases": [
-        "CVE-2026-140009"
-       ],
-       "cves": [
-        "CVE-2026-140009"
-       ],
-       "published": "2026-12-01T18:12:48Z",
-       "summary": "ws: Memory exhaustion DoS via unbounded automatic pong responses",
-       "severity": "HIGH",
-       "severity_source": "GitHub Advisory",
-       "cvss": 7.5,
-       "cvss_source": "advisory",
-       "fixed": [
-        "5.2.8",
-        "6.2.7",
-        "7.5.14",
-        "8.23.0"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-37g9-w4hg-h9qr",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00994,
-       "epss_percentile": 0.64592
       }
      ]
     },
@@ -1705,30 +1661,6 @@
        "kev_date_added": null,
        "epss": 0.00579,
        "epss_percentile": 0.48961
-      },
-      {
-       "id": "GHSA-25mm-r35j-6hgm",
-       "aliases": [
-        "CVE-2026-140252"
-       ],
-       "cves": [
-        "CVE-2026-140252"
-       ],
-       "published": "2026-12-01T19:27:34Z",
-       "summary": "node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance)",
-       "severity": "HIGH",
-       "severity_source": "GitHub Advisory",
-       "cvss": 7.1,
-       "cvss_source": "NVD",
-       "fixed": [
-        "8.0.0"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-25mm-r35j-6hgm",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00659,
-       "epss_percentile": 0.53091
       }
      ]
     }
@@ -3272,7 +3204,7 @@
      "key": "crates/axum",
      "name": "axum",
      "label": "axum",
-     "popularity": 223953406.0,
+     "popularity": 224584996.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": 3.6,
      "worst_7d": "NONE",
@@ -3283,7 +3215,7 @@
      "key": "crates/deno",
      "name": "deno",
      "label": "Deno",
-     "popularity": 2216.0,
+     "popularity": 2217.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": 4.0,
      "worst_7d": "NONE",
@@ -3294,7 +3226,7 @@
      "key": "crates/tokio",
      "name": "tokio",
      "label": "tokio",
-     "popularity": 415293928.0,
+     "popularity": 416613810.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3305,7 +3237,7 @@
      "key": "crates/hyper",
      "name": "hyper",
      "label": "hyper",
-     "popularity": 381562350.0,
+     "popularity": 382635183.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3316,7 +3248,7 @@
      "key": "crates/reqwest",
      "name": "reqwest",
      "label": "reqwest",
-     "popularity": 346600992.0,
+     "popularity": 347544862.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3327,7 +3259,7 @@
      "key": "crates/h2",
      "name": "h2",
      "label": "h2",
-     "popularity": 286456847.0,
+     "popularity": 287149356.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3338,7 +3270,7 @@
      "key": "crates/rustls",
      "name": "rustls",
      "label": "rustls",
-     "popularity": 380017964.0,
+     "popularity": 381170509.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3349,7 +3281,7 @@
      "key": "crates/openssl",
      "name": "openssl",
      "label": "openssl",
-     "popularity": 103257125.0,
+     "popularity": 103483368.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3360,7 +3292,7 @@
      "key": "crates/ring",
      "name": "ring",
      "label": "ring",
-     "popularity": 326398308.0,
+     "popularity": 327476937.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3371,7 +3303,7 @@
      "key": "crates/serde_json",
      "name": "serde_json",
      "label": "serde_json",
-     "popularity": 593265528.0,
+     "popularity": 595246770.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3443,7 +3375,7 @@
      "key": "crates/regex",
      "name": "regex",
      "label": "regex",
-     "popularity": 435830377.0,
+     "popularity": 437116054.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3454,7 +3386,7 @@
      "key": "crates/url",
      "name": "url",
      "label": "url",
-     "popularity": 369885069.0,
+     "popularity": 371047205.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3465,7 +3397,7 @@
      "key": "crates/sqlx",
      "name": "sqlx",
      "label": "sqlx",
-     "popularity": 77792443.0,
+     "popularity": 78019741.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3476,7 +3408,7 @@
      "key": "crates/zip",
      "name": "zip",
      "label": "zip",
-     "popularity": 140566845.0,
+     "popularity": 140990043.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3497,7 +3429,7 @@
      "key": "packagist/laravel/framework",
      "name": "laravel/framework",
      "label": "Laravel",
-     "popularity": 34692779.0,
+     "popularity": 35327639.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": 7.6,
      "worst_7d": "NONE",
@@ -4057,368 +3989,18 @@
      "key": "packagist/symfony/http-kernel",
      "name": "symfony/http-kernel",
      "label": "Symfony",
-     "popularity": 41760523.0,
+     "popularity": 42690461.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": 4.0,
      "worst_7d": "NONE",
-     "worst_30d": "HIGH",
-     "vulns": [
-      {
-       "id": "GHSA-5jff-8h8q-r5qx",
-       "aliases": [
-        "CVE-2026-123824"
-       ],
-       "cves": [
-        "CVE-2026-123824"
-       ],
-       "published": "2026-12-01T23:04:16Z",
-       "summary": "Symfony: XXE (Local File Read) in Config XmlUtils::parse() via validateOnParse = true",
-       "severity": "LOW",
-       "severity_source": "GitHub Advisory",
-       "cvss": 6.3,
-       "cvss_source": "advisory",
-       "fixed": [
-        "5.4.56",
-        "6.4.50",
-        "7.4.23",
-        "8.1.11"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-5jff-8h8q-r5qx",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00288,
-       "epss_percentile": 0.22198
-      },
-      {
-       "id": "GHSA-8f57-m8wj-x65w",
-       "aliases": [
-        "CVE-2026-123746"
-       ],
-       "cves": [
-        "CVE-2026-123746"
-       ],
-       "published": "2026-12-01T21:45:52Z",
-       "summary": "Symfony: Programmatic Logins Skip the checkPostAuth() Method of User Checkers",
-       "severity": "LOW",
-       "severity_source": "GitHub Advisory",
-       "cvss": 2.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "5.4.56",
-        "6.4.50",
-        "7.4.23",
-        "8.1.11"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-8f57-m8wj-x65w",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00357,
-       "epss_percentile": 0.30734
-      },
-      {
-       "id": "GHSA-q8jq-xrf4-v5j8",
-       "aliases": [
-        "CVE-2026-121949"
-       ],
-       "cves": [
-        "CVE-2026-121949"
-       ],
-       "published": "2026-12-01T21:33:51Z",
-       "summary": "Symfony: HtmlSanitizer Does Not URL-Sanitize srcset and imagesrcset Leading to Media Scheme and Host Allow-List Bypass",
-       "severity": "LOW",
-       "severity_source": "GitHub Advisory",
-       "cvss": 5.4,
-       "cvss_source": "advisory",
-       "fixed": [
-        "6.4.50",
-        "7.4.23",
-        "8.1.11"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-q8jq-xrf4-v5j8",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00445,
-       "epss_percentile": 0.39958
-      },
-      {
-       "id": "GHSA-c76g-9c4c-gxrw",
-       "aliases": [
-        "CVE-2026-118517"
-       ],
-       "cves": [
-        "CVE-2026-118517"
-       ],
-       "published": "2026-12-01T21:31:08Z",
-       "summary": "Symfony: HtmlSanitizer allowLinkHosts() / allowMediaHosts() Bypass via URLs Without a Well-Formed Authority: Incomplete Fix for CVE-2026-45066",
-       "severity": "LOW",
-       "severity_source": "GitHub Advisory",
-       "cvss": 4.3,
-       "cvss_source": "advisory",
-       "fixed": [
-        "6.4.50",
-        "7.4.23",
-        "8.1.11"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-c76g-9c4c-gxrw",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00277,
-       "epss_percentile": 0.20755
-      },
-      {
-       "id": "GHSA-wm2w-4mgj-vw33",
-       "aliases": [
-        "CVE-2026-121373"
-       ],
-       "cves": [
-        "CVE-2026-121373"
-       ],
-       "published": "2026-12-01T21:30:04Z",
-       "summary": "Symfony: HtmlSanitizer MetaRefreshAttributeSanitizer Matches Only a Narrow Subset of the Browser Refresh Grammar: Incomplete Fix for CVE-2026-48761",
-       "severity": "MEDIUM",
-       "severity_source": "GitHub Advisory",
-       "cvss": 5.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "6.4.50",
-        "7.4.23",
-        "8.1.11"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-wm2w-4mgj-vw33",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.0085,
-       "epss_percentile": 0.60105
-      },
-      {
-       "id": "GHSA-5w3m-mfwg-9f8r",
-       "aliases": [
-        "CVE-2026-118513"
-       ],
-       "cves": [
-        "CVE-2026-118513"
-       ],
-       "published": "2026-12-01T21:28:47Z",
-       "summary": "Symfony: X509Authenticator and X509AuthenticationListener Read Escaped RFC 2253 Commas and Bare Slashes Inside a DN Value as RDN Boundaries",
-       "severity": "HIGH",
-       "severity_source": "GitHub Advisory",
-       "cvss": 7.7,
-       "cvss_source": "NVD",
-       "fixed": [
-        "5.4.56",
-        "6.4.50",
-        "7.4.23",
-        "8.1.11"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-5w3m-mfwg-9f8r",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00408,
-       "epss_percentile": 0.36619
-      },
-      {
-       "id": "GHSA-4qpf-57w4-m3wc",
-       "aliases": [
-        "CVE-2026-123125"
-       ],
-       "cves": [
-        "CVE-2026-123125"
-       ],
-       "published": "2026-12-01T21:26:51Z",
-       "summary": "Symfony: Ip Constraint public/private Modes Accept IPv4-Mapped and IPv4-Compatible IPv6 Addresses: SSRF Filter Bypass",
-       "severity": "MEDIUM",
-       "severity_source": "GitHub Advisory",
-       "cvss": 6.5,
-       "cvss_source": "advisory",
-       "fixed": [
-        "5.4.56",
-        "6.4.50",
-        "7.4.23",
-        "8.1.11"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-4qpf-57w4-m3wc",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00219,
-       "epss_percentile": 0.12446
-      },
-      {
-       "id": "GHSA-gq53-v8w2-gjhj",
-       "aliases": [
-        "CVE-2026-121971"
-       ],
-       "cves": [
-        "CVE-2026-121971"
-       ],
-       "published": "2026-12-01T21:25:28Z",
-       "summary": "Symfony: ScopingHttpClient Sends the Credentials of Its Default Scope to Other Origins Through Network-Path References",
-       "severity": "HIGH",
-       "severity_source": "GitHub Advisory",
-       "cvss": 8.2,
-       "cvss_source": "NVD",
-       "fixed": [
-        "5.4.56",
-        "6.4.50",
-        "7.4.23",
-        "8.1.11"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-gq53-v8w2-gjhj",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00393,
-       "epss_percentile": 0.34993
-      },
-      {
-       "id": "GHSA-hqp2-7rr8-hf26",
-       "aliases": [
-        "CVE-2026-122053"
-       ],
-       "cves": [
-        "CVE-2026-122053"
-       ],
-       "published": "2026-12-01T21:24:11Z",
-       "summary": "Symfony: ObjectNormalizer Dotted-Key Property-Path Traversal Bypasses #[Ignore] on Nested Objects",
-       "severity": "MEDIUM",
-       "severity_source": "GitHub Advisory",
-       "cvss": 6.5,
-       "cvss_source": "advisory",
-       "fixed": [
-        "5.4.56",
-        "6.4.50",
-        "7.1.0",
-        "7.4.23",
-        "8.1.11"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-hqp2-7rr8-hf26",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00327,
-       "epss_percentile": 0.2715
-      },
-      {
-       "id": "GHSA-wg5q-m2ww-f3c9",
-       "aliases": [
-        "CVE-2026-123339"
-       ],
-       "cves": [
-        "CVE-2026-123339"
-       ],
-       "published": "2026-12-01T21:22:18Z",
-       "summary": "Symfony: Inline Fragments Let Untrusted Forwarded Headers Set the Host, Scheme and Port of the URLs Generated for the Main Request",
-       "severity": "LOW",
-       "severity_source": "GitHub Advisory",
-       "cvss": 2.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "5.4.56",
-        "6.4.50",
-        "7.4.23",
-        "8.1.11"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-wg5q-m2ww-f3c9",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00421,
-       "epss_percentile": 0.37883
-      },
-      {
-       "id": "GHSA-c7hm-wqwp-f9v8",
-       "aliases": [
-        "CVE-2026-123119"
-       ],
-       "cves": [
-        "CVE-2026-123119"
-       ],
-       "published": "2026-12-01T21:21:00Z",
-       "summary": "Symfony: NoPrivateNetworkHttpClient Does Not Pin the Checked IP of Cached Hosts, Letting DNS Rebinding Enumerate Internal Ports: Incomplete Fix for CVE-2024-50342",
-       "severity": "LOW",
-       "severity_source": "GitHub Advisory",
-       "cvss": 2.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "5.4.56",
-        "6.4.50",
-        "7.4.23",
-        "8.1.11"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-c7hm-wqwp-f9v8",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00246,
-       "epss_percentile": 0.16206
-      },
-      {
-       "id": "GHSA-h38r-xrmh-cwhr",
-       "aliases": [
-        "CVE-2026-118515"
-       ],
-       "cves": [
-        "CVE-2026-118515"
-       ],
-       "published": "2026-12-01T21:17:23Z",
-       "summary": "Symfony: The Serializer Builds UploadedFile Objects From Request Data, Letting a Client Point an Upload at Any Server File",
-       "severity": "HIGH",
-       "severity_source": "GitHub Advisory",
-       "cvss": 8.4,
-       "cvss_source": "NVD",
-       "fixed": [
-        "5.4.56",
-        "6.4.50",
-        "7.4.23",
-        "8.1.11"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-h38r-xrmh-cwhr",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00713,
-       "epss_percentile": 0.55369
-      },
-      {
-       "id": "GHSA-xqw3-x93m-887x",
-       "aliases": [
-        "CVE-2026-118516"
-       ],
-       "cves": [
-        "CVE-2026-118516"
-       ],
-       "published": "2026-12-01T21:13:26Z",
-       "summary": "Symfony: Host Placeholders Can Match the Start of the Path in Compiled URL Matchers, Bypassing Path-Based Access Control",
-       "severity": "MEDIUM",
-       "severity_source": "GitHub Advisory",
-       "cvss": 6.3,
-       "cvss_source": "NVD",
-       "fixed": [
-        "5.4.56",
-        "6.4.50",
-        "7.4.23",
-        "8.1.11"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-xqw3-x93m-887x",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00472,
-       "epss_percentile": 0.42063
-      }
-     ]
+     "worst_30d": "NONE",
+     "vulns": []
     },
     {
      "key": "packagist/drupal/core",
      "name": "drupal/core",
      "label": "Drupal core",
-     "popularity": 1851151.0,
+     "popularity": 1875167.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": 2.0,
      "worst_7d": "NONE",
@@ -4458,7 +4040,7 @@
      "key": "packagist/guzzlehttp/guzzle",
      "name": "guzzlehttp/guzzle",
      "label": "Guzzle",
-     "popularity": 46788369.0,
+     "popularity": 46386409.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4494,7 +4076,7 @@
      "key": "packagist/guzzlehttp/psr7",
      "name": "guzzlehttp/psr7",
      "label": "guzzle/psr7",
-     "popularity": 46750068.0,
+     "popularity": 47675597.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4505,7 +4087,7 @@
      "key": "packagist/monolog/monolog",
      "name": "monolog/monolog",
      "label": "Monolog",
-     "popularity": 43196298.0,
+     "popularity": 43699251.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4516,7 +4098,7 @@
      "key": "packagist/twig/twig",
      "name": "twig/twig",
      "label": "Twig",
-     "popularity": 15941148.0,
+     "popularity": 16113693.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4527,7 +4109,7 @@
      "key": "packagist/phpunit/phpunit",
      "name": "phpunit/phpunit",
      "label": "PHPUnit",
-     "popularity": 39932833.0,
+     "popularity": 40975934.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4538,7 +4120,7 @@
      "key": "packagist/league/flysystem",
      "name": "league/flysystem",
      "label": "Flysystem",
-     "popularity": 37311968.0,
+     "popularity": 38090011.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4549,7 +4131,7 @@
      "key": "packagist/league/commonmark",
      "name": "league/commonmark",
      "label": "CommonMark",
-     "popularity": 36237902.0,
+     "popularity": 36217511.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4560,7 +4142,7 @@
      "key": "packagist/nesbot/carbon",
      "name": "nesbot/carbon",
      "label": "Carbon",
-     "popularity": 37733781.0,
+     "popularity": 38131875.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4620,7 +4202,7 @@
      "key": "packagist/phpmailer/phpmailer",
      "name": "phpmailer/phpmailer",
      "label": "PHPMailer",
-     "popularity": 5199986.0,
+     "popularity": 5237685.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4631,7 +4213,7 @@
      "key": "packagist/firebase/php-jwt",
      "name": "firebase/php-jwt",
      "label": "php-jwt",
-     "popularity": 29409890.0,
+     "popularity": 29787254.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4642,7 +4224,7 @@
      "key": "packagist/phpseclib/phpseclib",
      "name": "phpseclib/phpseclib",
      "label": "phpseclib",
-     "popularity": 25605182.0,
+     "popularity": 25992708.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -5083,7 +4665,7 @@
      "key": "rubygems/rails",
      "name": "rails",
      "label": "Ruby on Rails",
-     "popularity": 839569283.0,
+     "popularity": 839716663.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": 5.7,
      "worst_7d": "NONE",
@@ -5094,7 +4676,7 @@
      "key": "rubygems/rack",
      "name": "rack",
      "label": "rack",
-     "popularity": 1426587525.0,
+     "popularity": 1426822425.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -5235,7 +4817,7 @@
      "key": "rubygems/nokogiri",
      "name": "nokogiri",
      "label": "nokogiri",
-     "popularity": 1333231067.0,
+     "popularity": 1333437098.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -5246,7 +4828,7 @@
      "key": "rubygems/puma",
      "name": "puma",
      "label": "puma",
-     "popularity": 653710839.0,
+     "popularity": 653889034.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "HIGH",
@@ -5309,7 +4891,7 @@
      "key": "rubygems/devise",
      "name": "devise",
      "label": "devise",
-     "popularity": 313676516.0,
+     "popularity": 313745545.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -5320,7 +4902,7 @@
      "key": "rubygems/sidekiq",
      "name": "sidekiq",
      "label": "sidekiq",
-     "popularity": 358656411.0,
+     "popularity": 358721920.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -5331,7 +4913,7 @@
      "key": "rubygems/faraday",
      "name": "faraday",
      "label": "faraday",
-     "popularity": 1332531351.0,
+     "popularity": 1332712641.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -5342,7 +4924,7 @@
      "key": "rubygems/net-imap",
      "name": "net-imap",
      "label": "net-imap",
-     "popularity": 427707481.0,
+     "popularity": 427857051.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",

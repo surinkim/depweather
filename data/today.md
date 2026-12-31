@@ -1,13 +1,13 @@
 # depweather forecast, 2026-12-31
 
-Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-31T14:27:48Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
+Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-31T23:37:26Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
 
 ## Numbers
 
 - Popular packages with a new advisory this week: 6 of 149
-- Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 15
-- New CVEs in NVD today (UTC): 396
-- CVEs published in 2026-12 so far: 21,327 (same month last year: 5,491)
+- Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 16
+- New CVEs in NVD today (UTC): 552
+- CVEs published in 2026-12 so far: 21,482 (same month last year: 5,491)
 
 ## By ecosystem
 
@@ -56,6 +56,7 @@ No new advisories for the tracked packages.
 
 ## Added to CISA KEV this week (all vendors)
 
+- 2026-12-31: CVE-2026-160777, Halo Service Solutions HaloPSA: Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability
 - 2026-12-30: CVE-2026-107105, Trellix Trellix HX Console: Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability
 - 2026-12-30: CVE-2026-149566, Broadcom VMware vCenter: Broadcom VMware vCenter OS Command Injection Vulnerability
 - 2026-12-30: CVE-2026-13403, Trellix Trellix HX Console: Trellix HX Console Server-Side Request Forgery Vulnerability
