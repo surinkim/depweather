@@ -1,21 +1,15 @@
-# depweather forecast, 2026-12-31
+# depweather forecast, 2027-01-01
 
-Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2026-12-31T23:37:26Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
+Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2027-01-01T14:55:04Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
 
 ## Numbers
 
-- Popular packages with a new advisory this week: 6 of 149
+- Popular packages with a new advisory this week: 5 of 149
 - Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 16
-- New CVEs in NVD today (UTC): 552
-- CVEs published in 2026-12 so far: 21,482 (same month last year: 5,491)
+- New CVEs in NVD today (UTC): 122
+- CVEs published in 2027-01 so far: 122 (same month last year: 4,302)
 
 ## By ecosystem
-
-### Runtimes & servers
-
-- **PHP**: 15 advisories, worst critical; fixed in 8.2.37, 8.3.38, 8.4.29, 8.5.14 and more. Example: [BIT-libphp-2026-151113](https://osv.dev/vulnerability/BIT-libphp-2026-151113) PHP Apache module use-after-free during internal redirects
-- **Redis**: 1 advisory, worst high. Example: [BIT-redis-2026-156562](https://osv.dev/vulnerability/BIT-redis-2026-156562) Redis 8.0.0 through 8.12.2 Use-After-Free via Vector Set RESTORE
-- **MongoDB**: 2 advisories, worst medium; fixed in 7.0.45, 8.0.34, 8.3.13, 9.0.2 and more. Example: [BIT-mongodb-2026-96297](https://osv.dev/vulnerability/BIT-mongodb-2026-96297) MongoDB Server may disclose process memory via a crafted `$_internalApplyOplogUpdate` aggregation pipeline
 
 ### npm
 
@@ -25,6 +19,11 @@ Vulnerabilities published in the last 7 days for 149 popular open-source package
 ### RubyGems
 
 - **puma**: 2 advisories, worst high; fixed in 7.2.3, 8.0.4, 8.1.2, 7.2.2 and more. Example: [GHSA-86xc-wrr9-xmmq](https://osv.dev/vulnerability/GHSA-86xc-wrr9-xmmq) Puma: pumactl does not verify the TLS identity of SSL control servers
+
+### Runtimes & servers
+
+- **Redis**: 1 advisory, worst high. Example: [BIT-redis-2026-156562](https://osv.dev/vulnerability/BIT-redis-2026-156562) Redis 8.0.0 through 8.12.2 Use-After-Free via Vector Set RESTORE
+- **MongoDB**: 2 advisories, worst medium; fixed in 7.0.45, 8.0.34, 8.3.13, 9.0.2 and more. Example: [BIT-mongodb-2026-96297](https://osv.dev/vulnerability/BIT-mongodb-2026-96297) MongoDB Server may disclose process memory via a crafted `$_internalApplyOplogUpdate` aggregation pipeline
 
 ### PyPI
 
