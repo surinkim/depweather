@@ -1,13 +1,13 @@
 # depweather forecast, 2027-01-01
 
-Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2027-01-01T14:55:04Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
+Vulnerabilities published in the last 7 days for 149 popular open-source packages, generated 2027-01-01T23:38:32Z by https://depweather.com from OSV, CISA KEV, FIRST EPSS and NVD data. Severity comes from the upstream advisory.
 
 ## Numbers
 
-- Popular packages with a new advisory this week: 5 of 149
+- Popular packages with a new advisory this week: 4 of 149
 - Added to the CISA Known Exploited Vulnerabilities catalog this week (all vendors): 16
-- New CVEs in NVD today (UTC): 122
-- CVEs published in 2027-01 so far: 122 (same month last year: 4,302)
+- New CVEs in NVD today (UTC): 252
+- CVEs published in 2027-01 so far: 252 (same month last year: 4,302)
 
 ## By ecosystem
 
@@ -23,7 +23,6 @@ Vulnerabilities published in the last 7 days for 149 popular open-source package
 ### Runtimes & servers
 
 - **Redis**: 1 advisory, worst high. Example: [BIT-redis-2026-156562](https://osv.dev/vulnerability/BIT-redis-2026-156562) Redis 8.0.0 through 8.12.2 Use-After-Free via Vector Set RESTORE
-- **MongoDB**: 2 advisories, worst medium; fixed in 7.0.45, 8.0.34, 8.3.13, 9.0.2 and more. Example: [BIT-mongodb-2026-96297](https://osv.dev/vulnerability/BIT-mongodb-2026-96297) MongoDB Server may disclose process memory via a crafted `$_internalApplyOplogUpdate` aggregation pipeline
 
 ### PyPI
 

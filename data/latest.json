@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T14:55:04Z",
+ "generated_at": "2027-01-01T23:38:32Z",
  "window_days": 30,
  "survey": {
   "name": "Stack Overflow Developer Survey 2026",
@@ -49,7 +49,6 @@
     "NuGet: fixed weight",
     "Packagist: Packagist downloads, last 30 days",
     "PyPI: PyPI downloads, last week (pypistats)",
-    "PyPI: fixed weight",
     "RubyGems: RubyGems downloads, all time",
     "Runtimes & servers: fixed weight",
     "crates.io: crates.io downloads, last 90 days",
@@ -58,12 +57,12 @@
   }
  },
  "summary": {
-  "today_cves": 122,
+  "today_cves": 252,
   "month": "2027-01",
-  "month_cves": 122,
+  "month_cves": 252,
   "month_cves_last_year": 4302,
   "kev_new_7d": 16,
-  "affected_packages_7d": 5,
+  "affected_packages_7d": 4,
   "tracked_packages": 149
  },
  "monthly": [
@@ -117,11 +116,11 @@
   },
   {
    "month": "2026-12",
-   "count": 21482
+   "count": 21480
   },
   {
    "month": "2027-01",
-   "count": 122
+   "count": 252
   }
  ],
  "monthly_is_stale": false,
@@ -1206,54 +1205,6 @@
        "kev_date_added": null,
        "epss": 0.00854,
        "epss_percentile": 0.60272
-      },
-      {
-       "id": "GHSA-xm6h-2993-3ch9",
-       "aliases": [
-        "CVE-2026-140230"
-       ],
-       "cves": [
-        "CVE-2026-140230"
-       ],
-       "published": "2026-12-02T18:33:13Z",
-       "summary": "node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth — uncatchable OOM process kill",
-       "severity": "HIGH",
-       "severity_source": "GitHub Advisory",
-       "cvss": 7.1,
-       "cvss_source": "NVD",
-       "fixed": [
-        "8.0.0"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-xm6h-2993-3ch9",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00877,
-       "epss_percentile": 0.60987
-      },
-      {
-       "id": "GHSA-9hmx-4f52-v64x",
-       "aliases": [
-        "CVE-2026-140231"
-       ],
-       "cves": [
-        "CVE-2026-140231"
-       ],
-       "published": "2026-12-02T18:28:28Z",
-       "summary": "node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound",
-       "severity": "HIGH",
-       "severity_source": "GitHub Advisory",
-       "cvss": 7.1,
-       "cvss_source": "NVD",
-       "fixed": [
-        "8.0.0"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-9hmx-4f52-v64x",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00691,
-       "epss_percentile": 0.54557
       }
      ]
     }
@@ -1282,8 +1233,8 @@
      "key": "pypi/flask",
      "name": "flask",
      "label": "Flask",
-     "popularity": 1.0,
-     "popularity_source": "fixed weight",
+     "popularity": 29538934.0,
+     "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": 12.5,
      "worst_7d": "NONE",
      "worst_30d": "NONE",
@@ -1297,191 +1248,8 @@
      "popularity_source": "PyPI downloads, last week (pypistats)",
      "survey": 11.3,
      "worst_7d": "NONE",
-     "worst_30d": "CRITICAL",
-     "vulns": [
-      {
-       "id": "GHSA-6v66-qxmf-99r3",
-       "aliases": [
-        "CVE-2026-125673"
-       ],
-       "cves": [
-        "CVE-2026-125673"
-       ],
-       "published": "2026-12-02T15:32:19Z",
-       "summary": "Django cache poisoning via incorrect normalization of dot-segment request paths",
-       "severity": "MEDIUM",
-       "severity_source": "GitHub Advisory",
-       "cvss": 3.7,
-       "cvss_source": "advisory",
-       "fixed": [
-        "5.2.20",
-        "6.0.11",
-        "6.1.4"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-6v66-qxmf-99r3",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.01121,
-       "epss_percentile": 0.68104
-      },
-      {
-       "id": "GHSA-hp5x-9rj6-742r",
-       "aliases": [
-        "CVE-2026-132809"
-       ],
-       "cves": [
-        "CVE-2026-132809"
-       ],
-       "published": "2026-12-02T15:32:19Z",
-       "summary": "Django’s OGRGeometry.wkb allocates an undersized buffer for geometries larger than 4 GB",
-       "severity": "MEDIUM",
-       "severity_source": "GitHub Advisory",
-       "cvss": 5.3,
-       "cvss_source": "advisory",
-       "fixed": [
-        "5.2.20",
-        "6.0.11",
-        "6.1.4"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-hp5x-9rj6-742r",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.02441,
-       "epss_percentile": 0.85338
-      },
-      {
-       "id": "GHSA-863v-qwvv-xg3r",
-       "aliases": [
-        "CVE-2026-127929"
-       ],
-       "cves": [
-        "CVE-2026-127929"
-       ],
-       "published": "2026-12-02T15:32:18Z",
-       "summary": "Django admin changelist allows staff users to enumerate model values via reverse-relation lookups",
-       "severity": "MEDIUM",
-       "severity_source": "GitHub Advisory",
-       "cvss": 2.7,
-       "cvss_source": "advisory",
-       "fixed": [
-        "5.2.20",
-        "6.0.11",
-        "6.1.4"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-863v-qwvv-xg3r",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.01107,
-       "epss_percentile": 0.67786
-      },
-      {
-       "id": "GHSA-2q44-jvmf-fqjp",
-       "aliases": [
-        "CVE-2026-115868"
-       ],
-       "cves": [
-        "CVE-2026-115868"
-       ],
-       "published": "2026-12-02T15:32:18Z",
-       "summary": "Django’s truncatechars_html and Truncator.chars() are vulnerable to cross-site scripting in HTML attributes",
-       "severity": "MEDIUM",
-       "severity_source": "GitHub Advisory",
-       "cvss": 6.1,
-       "cvss_source": "advisory",
-       "fixed": [
-        "5.2.20",
-        "6.0.11",
-        "6.1.4"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-2q44-jvmf-fqjp",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.00824,
-       "epss_percentile": 0.59311
-      },
-      {
-       "id": "GHSA-q4vj-h54x-h77f",
-       "aliases": [
-        "CVE-2026-119642"
-       ],
-       "cves": [
-        "CVE-2026-119642"
-       ],
-       "published": "2026-12-02T15:32:18Z",
-       "summary": "Django admin changelist allows related model data enumeration through pk alias lookups",
-       "severity": "MEDIUM",
-       "severity_source": "GitHub Advisory",
-       "cvss": 2.7,
-       "cvss_source": "advisory",
-       "fixed": [
-        "5.2.20",
-        "6.0.11",
-        "6.1.4"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-q4vj-h54x-h77f",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.01033,
-       "epss_percentile": 0.65717
-      },
-      {
-       "id": "GHSA-fh3p-824r-m74q",
-       "aliases": [
-        "CVE-2026-124827"
-       ],
-       "cves": [
-        "CVE-2026-124827"
-       ],
-       "published": "2026-12-02T15:32:18Z",
-       "summary": "Django GIS RasterField allows arbitrary file creation at attacker-controlled locations",
-       "severity": "HIGH",
-       "severity_source": "GitHub Advisory",
-       "cvss": 8.8,
-       "cvss_source": "advisory",
-       "fixed": [
-        "5.2.20",
-        "6.0.11",
-        "6.1.4"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-fh3p-824r-m74q",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.03348,
-       "epss_percentile": 0.89427
-      },
-      {
-       "id": "GHSA-c7wh-8726-4mmj",
-       "aliases": [
-        "CVE-2026-132092"
-       ],
-       "cves": [
-        "CVE-2026-132092"
-       ],
-       "published": "2026-12-02T15:32:18Z",
-       "summary": "Django vulnerable to SQL injection in range and in lookups involving percent signs",
-       "severity": "CRITICAL",
-       "severity_source": "GitHub Advisory",
-       "cvss": 9.8,
-       "cvss_source": "advisory",
-       "fixed": [
-        "5.2.20",
-        "6.0.11",
-        "6.1.4"
-       ],
-       "url": "https://osv.dev/vulnerability/GHSA-c7wh-8726-4mmj",
-       "malicious": false,
-       "kev": false,
-       "kev_date_added": null,
-       "epss": 0.01939,
-       "epss_percentile": 0.81434
-      }
-     ]
+     "worst_30d": "NONE",
+     "vulns": []
     },
     {
      "key": "pypi/requests",
@@ -2771,7 +2539,7 @@
      "key": "crates/axum",
      "name": "axum",
      "label": "axum",
-     "popularity": 225187240.0,
+     "popularity": 225770246.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": 3.6,
      "worst_7d": "NONE",
@@ -2782,7 +2550,7 @@
      "key": "crates/deno",
      "name": "deno",
      "label": "Deno",
-     "popularity": 2208.0,
+     "popularity": 2215.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": 4.0,
      "worst_7d": "NONE",
@@ -2793,7 +2561,7 @@
      "key": "crates/tokio",
      "name": "tokio",
      "label": "tokio",
-     "popularity": 417891797.0,
+     "popularity": 419160356.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2804,7 +2572,7 @@
      "key": "crates/hyper",
      "name": "hyper",
      "label": "hyper",
-     "popularity": 383493022.0,
+     "popularity": 384502664.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2815,7 +2583,7 @@
      "key": "crates/reqwest",
      "name": "reqwest",
      "label": "reqwest",
-     "popularity": 348132379.0,
+     "popularity": 348994340.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2826,7 +2594,7 @@
      "key": "crates/h2",
      "name": "h2",
      "label": "h2",
-     "popularity": 287506388.0,
+     "popularity": 288152730.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2837,7 +2605,7 @@
      "key": "crates/rustls",
      "name": "rustls",
      "label": "rustls",
-     "popularity": 382212468.0,
+     "popularity": 383304951.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2848,7 +2616,7 @@
      "key": "crates/openssl",
      "name": "openssl",
      "label": "openssl",
-     "popularity": 103448172.0,
+     "popularity": 103643734.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2859,7 +2627,7 @@
      "key": "crates/ring",
      "name": "ring",
      "label": "ring",
-     "popularity": 328619087.0,
+     "popularity": 329652005.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2870,7 +2638,7 @@
      "key": "crates/serde_json",
      "name": "serde_json",
      "label": "serde_json",
-     "popularity": 597255918.0,
+     "popularity": 599163770.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2942,7 +2710,7 @@
      "key": "crates/regex",
      "name": "regex",
      "label": "regex",
-     "popularity": 438085822.0,
+     "popularity": 439292495.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2953,7 +2721,7 @@
      "key": "crates/url",
      "name": "url",
      "label": "url",
-     "popularity": 372146335.0,
+     "popularity": 373259885.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2964,7 +2732,7 @@
      "key": "crates/sqlx",
      "name": "sqlx",
      "label": "sqlx",
-     "popularity": 78177271.0,
+     "popularity": 78388361.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2975,7 +2743,7 @@
      "key": "crates/zip",
      "name": "zip",
      "label": "zip",
-     "popularity": 141242220.0,
+     "popularity": 141663706.0,
      "popularity_source": "crates.io downloads, last 90 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -2996,7 +2764,7 @@
      "key": "packagist/laravel/framework",
      "name": "laravel/framework",
      "label": "Laravel",
-     "popularity": 34096853.0,
+     "popularity": 34327741.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": 7.6,
      "worst_7d": "NONE",
@@ -3556,7 +3324,7 @@
      "key": "packagist/symfony/http-kernel",
      "name": "symfony/http-kernel",
      "label": "Symfony",
-     "popularity": 41258711.0,
+     "popularity": 42038402.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": 4.0,
      "worst_7d": "NONE",
@@ -3567,7 +3335,7 @@
      "key": "packagist/drupal/core",
      "name": "drupal/core",
      "label": "Drupal core",
-     "popularity": 1801360.0,
+     "popularity": 1804000.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": 2.0,
      "worst_7d": "NONE",
@@ -3607,7 +3375,7 @@
      "key": "packagist/guzzlehttp/guzzle",
      "name": "guzzlehttp/guzzle",
      "label": "Guzzle",
-     "popularity": 44905763.0,
+     "popularity": 45602839.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3643,7 +3411,7 @@
      "key": "packagist/guzzlehttp/psr7",
      "name": "guzzlehttp/psr7",
      "label": "guzzle/psr7",
-     "popularity": 45976472.0,
+     "popularity": 46121808.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3654,7 +3422,7 @@
      "key": "packagist/monolog/monolog",
      "name": "monolog/monolog",
      "label": "Monolog",
-     "popularity": 42198497.0,
+     "popularity": 43070701.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3665,7 +3433,7 @@
      "key": "packagist/twig/twig",
      "name": "twig/twig",
      "label": "Twig",
-     "popularity": 15740726.0,
+     "popularity": 15798458.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3676,7 +3444,7 @@
      "key": "packagist/phpunit/phpunit",
      "name": "phpunit/phpunit",
      "label": "PHPUnit",
-     "popularity": 39925026.0,
+     "popularity": 40369007.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3687,7 +3455,7 @@
      "key": "packagist/league/flysystem",
      "name": "league/flysystem",
      "label": "Flysystem",
-     "popularity": 36956703.0,
+     "popularity": 37661275.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3698,7 +3466,7 @@
      "key": "packagist/league/commonmark",
      "name": "league/commonmark",
      "label": "CommonMark",
-     "popularity": 35671654.0,
+     "popularity": 35640620.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3709,7 +3477,7 @@
      "key": "packagist/nesbot/carbon",
      "name": "nesbot/carbon",
      "label": "Carbon",
-     "popularity": 37294689.0,
+     "popularity": 37566404.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3769,7 +3537,7 @@
      "key": "packagist/phpmailer/phpmailer",
      "name": "phpmailer/phpmailer",
      "label": "PHPMailer",
-     "popularity": 5129143.0,
+     "popularity": 5147861.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3780,7 +3548,7 @@
      "key": "packagist/firebase/php-jwt",
      "name": "firebase/php-jwt",
      "label": "php-jwt",
-     "popularity": 28999258.0,
+     "popularity": 29322574.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -3791,7 +3559,7 @@
      "key": "packagist/phpseclib/phpseclib",
      "name": "phpseclib/phpseclib",
      "label": "phpseclib",
-     "popularity": 25315078.0,
+     "popularity": 25584602.0,
      "popularity_source": "Packagist downloads, last 30 days",
      "survey": null,
      "worst_7d": "NONE",
@@ -4232,7 +4000,7 @@
      "key": "rubygems/rails",
      "name": "rails",
      "label": "Ruby on Rails",
-     "popularity": 839901301.0,
+     "popularity": 839999634.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": 5.7,
      "worst_7d": "NONE",
@@ -4243,7 +4011,7 @@
      "key": "rubygems/rack",
      "name": "rack",
      "label": "rack",
-     "popularity": 1427126639.0,
+     "popularity": 1427296884.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4384,7 +4152,7 @@
      "key": "rubygems/nokogiri",
      "name": "nokogiri",
      "label": "nokogiri",
-     "popularity": 1333724663.0,
+     "popularity": 1333865625.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4395,7 +4163,7 @@
      "key": "rubygems/puma",
      "name": "puma",
      "label": "puma",
-     "popularity": 654106603.0,
+     "popularity": 654233252.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "HIGH",
@@ -4458,7 +4226,7 @@
      "key": "rubygems/devise",
      "name": "devise",
      "label": "devise",
-     "popularity": 313823581.0,
+     "popularity": 313866057.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4469,7 +4237,7 @@
      "key": "rubygems/sidekiq",
      "name": "sidekiq",
      "label": "sidekiq",
-     "popularity": 358789771.0,
+     "popularity": 358830712.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4480,7 +4248,7 @@
      "key": "rubygems/faraday",
      "name": "faraday",
      "label": "faraday",
-     "popularity": 1332927089.0,
+     "popularity": 1333042625.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -4491,7 +4259,7 @@
      "key": "rubygems/net-imap",
      "name": "net-imap",
      "label": "net-imap",
-     "popularity": 428041764.0,
+     "popularity": 428146974.0,
      "popularity_source": "RubyGems downloads, all time",
      "survey": null,
      "worst_7d": "NONE",
@@ -7155,7 +6923,7 @@
      "popularity": 1.0,
      "popularity_source": "fixed weight",
      "survey": null,
-     "worst_7d": "MEDIUM",
+     "worst_7d": "NONE",
      "worst_30d": "CRITICAL",
      "vulns": [
       {
